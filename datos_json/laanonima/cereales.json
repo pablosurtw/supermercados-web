@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Maíz Inflado Dulce Capullitos Flor x 80 g.",
+    "price": 820.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/maiz_inflado_dulce_capullitos_flor_x_80_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2600.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Trigo Inflado Dulce Capullitos Flor x 80 g.",
+    "price": 860.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/trigo_inflado_dulce_capullitos_flor_x_80_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3807.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Inflado Dulce Capullitos Flor x 80 g.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/arroz_inflado_dulce_capullitos_flor_x_80_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3808.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereales sabor Chocolate Tortuga Formis x 145 g.",
+    "price": 1325.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/cereales_sabor_chocolate_tortuga_formis_x_145_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27348.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Barra de Cereal Almendras y Maní Cereal Mix x 33 g.",
+    "price": 1450.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/barra_de_cereal_almendras_y_mani_cereal_mix_x_33_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000028000/28590.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Maíz Inflado Acaramelado Egran con Maní x 80 g.",
+    "price": 1500.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/maiz_inflado_acaramelado_egran_con_mani_x_80_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000004000/4259.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal en Barra con Chocolate Pasion Cereal Mix x 26 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/cereal_en_barra_con_chocolate_pasion_cereal_mix_x_26_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000037000/37565.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal en Barra Proteína Cereal Mix Yogur Frutilla y Frutos Rojos x 26 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/cereal_en_barra_proteina_cereal_mix_yogur_frutilla_y_frutos.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1695.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal en barra light Yogur Frutilla Cereal Mix x 26 g.",
+    "price": 1600.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/cereal_en_barra_light_yogur_frutilla_cereal_mix_x_26_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000006000/6583.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Avena Instántanea Mix Manzana Granix x 60 g.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/avena_instantanea_mix_manzana_granix_x_60_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000038000/38022.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

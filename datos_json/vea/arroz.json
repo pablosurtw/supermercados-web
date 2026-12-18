@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Arroz Blanco Largo Fino 500 Grs Vanguardia",
+    "price": 890.0,
+    "market": "lumina",
+    "category": "arroz",
+    "image": "images/vea/arroz_blanco_largo_fino_500_grs_vanguardia.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/663538-230-138?v=637666365965530000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Grano Largo Fino 500 Grs Lucchetti",
+    "price": 1290.0,
+    "market": "lumina",
+    "category": "arroz",
+    "image": "images/vea/arroz_grano_largo_fino_500_grs_lucchetti.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/818209-230-138?v=638482955199370000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Molinos Ala Integral X500g",
+    "price": 1390.0,
+    "market": "lumina",
+    "category": "arroz",
+    "image": "images/vea/arroz_molinos_ala_integral_x500g.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/610911-230-138?v=637394520368630000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Blanco Largo Fino 1 Kg Vanguardia",
+    "price": 1490.0,
+    "market": "lumina",
+    "category": "arroz",
+    "image": "images/vea/arroz_blanco_largo_fino_1_kg_vanguardia.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/808868-230-138?v=638428306432170000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Maiz Egran Pisingallo X400g",
+    "price": 1490.0,
+    "market": "lumina",
+    "category": "arroz",
+    "image": "images/vea/maiz_egran_pisingallo_x400g.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/696114-230-138?v=637854610565500000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Parboil 500 Grs Lucchetti",
+    "price": 1490.0,
+    "market": "lumina",
+    "category": "arroz",
+    "image": "images/vea/arroz_parboil_500_grs_lucchetti.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/818536-230-138?v=638484681657170000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Soja Texturizada 350 Grs Dicomere",
+    "price": 1690.0,
+    "market": "lumina",
+    "category": "arroz",
+    "image": "images/vea/soja_texturizada_350_grs_dicomere.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/684546-230-138?v=637777822125270000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Ala Grano Largo Fino - 1 Kg",
+    "price": 1890.0,
+    "market": "lumina",
+    "category": "arroz",
+    "image": "images/vea/arroz_ala_grano_largo_fino_1_kg.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/625788-230-138?v=637528440071470000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Largo Fino 1 Kg Cuisine y Co",
+    "price": 1890.0,
+    "market": "lumina",
+    "category": "arroz",
+    "image": "images/vea/arroz_largo_fino_1_kg_cuisine_y_co.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/651432-230-138?v=637600153509230000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Integral Selección 500 Grs Gallo",
+    "price": 1890.0,
+    "market": "lumina",
+    "category": "arroz",
+    "image": "images/vea/arroz_integral_seleccion_500_grs_gallo.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/853988-230-138?v=638733300161670000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

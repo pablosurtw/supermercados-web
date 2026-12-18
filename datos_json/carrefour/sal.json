@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Sal fina Bulnez en bolsa 500 g.",
+    "price": 849.0,
+    "market": "zenith",
+    "category": "sal",
+    "image": "images/carrefour/sal_fina_bulnez_en_bolsa_500_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/537927-170-170?v=638551138759800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal fina Dos Estrellas 500 g.",
+    "price": 905.0,
+    "market": "zenith",
+    "category": "sal",
+    "image": "images/carrefour/sal_fina_dos_estrellas_500_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896816-170-170?v=639184489254130000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal gruesa Dos Anclas paquete 500 grs",
+    "price": 1495.0,
+    "market": "zenith",
+    "category": "sal",
+    "image": "images/carrefour/sal_gruesa_dos_anclas_paquete_500_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/918393-170-170?v=639231953501070000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal entrefina Bulnez en bolsa 1 kg.",
+    "price": 1550.0,
+    "market": "zenith",
+    "category": "sal",
+    "image": "images/carrefour/sal_entrefina_bulnez_en_bolsa_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/537928-170-170?v=638551139067800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal fina Dos Anclas en paquete 500 grs",
+    "price": 1560.0,
+    "market": "zenith",
+    "category": "sal",
+    "image": "images/carrefour/sal_fina_dos_anclas_en_paquete_500_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896829-170-170?v=639184491517470000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal gruesa Dos Estrellas 1 kg.",
+    "price": 1600.0,
+    "market": "zenith",
+    "category": "sal",
+    "image": "images/carrefour/sal_gruesa_dos_estrellas_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896815-170-170?v=639184489103730000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal gruesa Celusal 500 g.",
+    "price": 1700.0,
+    "market": "zenith",
+    "category": "sal",
+    "image": "images/carrefour/sal_gruesa_celusal_500_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896838-170-170?v=639184495089530000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal fina Dos Anclas caja 500 g.",
+    "price": 1759.0,
+    "market": "zenith",
+    "category": "sal",
+    "image": "images/carrefour/sal_fina_dos_anclas_caja_500_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896775-170-170?v=639184465585000000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal fina Celusal paquete 500 g.",
+    "price": 1800.0,
+    "market": "zenith",
+    "category": "sal",
+    "image": "images/carrefour/sal_fina_celusal_paquete_500_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896776-170-170?v=639184470999800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal fina Celusal caja 500 g.",
+    "price": 2000.0,
+    "market": "zenith",
+    "category": "sal",
+    "image": "images/carrefour/sal_fina_celusal_caja_500_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896786-170-170?v=639184478592900000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

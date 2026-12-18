@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Papel higiénico hoja simple Carrefour Essential 4 x 30 mts",
+    "price": 1992.9,
+    "market": "zenith",
+    "category": "papeles",
+    "image": "images/carrefour/papel_higienico_hoja_simple_carrefour_essential_4_x_30_mts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/599022-170-170?v=638685086369070000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel higiénico Higienol Fresh hoja simple 30 mts 4 uni",
+    "price": 2649.0,
+    "market": "zenith",
+    "category": "papeles",
+    "image": "images/carrefour/papel_higienico_higienol_fresh_hoja_simple_30_mts_4_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971329-170-170?v=639283778859270000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel higiénico doble hoja Carrefour Essential 4 x 30 mts",
+    "price": 3142.5,
+    "market": "zenith",
+    "category": "papeles",
+    "image": "images/carrefour/papel_higienico_doble_hoja_carrefour_essential_4_x_30_mts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/599025-170-170?v=638685087277870000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel higiénico hoja simple Carrefour Essential x4 80 mts.",
+    "price": 3990.0,
+    "market": "zenith",
+    "category": "papeles",
+    "image": "images/carrefour/papel_higienico_hoja_simple_carrefour_essential_x4_80_mts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/537492-170-170?v=638549454512000000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel higiénico doble hoja Elegante 4 x 30 m.",
+    "price": 3999.0,
+    "market": "zenith",
+    "category": "papeles",
+    "image": "images/carrefour/papel_higienico_doble_hoja_elegante_4_x_30_m.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/913204-170-170?v=639221425818900000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel higiénico doble hoja Higienol plus x4 30 mts",
+    "price": 4939.0,
+    "market": "zenith",
+    "category": "papeles",
+    "image": "images/carrefour/papel_higienico_doble_hoja_higienol_plus_x4_30_mts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971334-170-170?v=639283779612300000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel higiénico Higienol Premium doble hoja 30 mts 4 uni",
+    "price": 5429.0,
+    "market": "zenith",
+    "category": "papeles",
+    "image": "images/carrefour/papel_higienico_higienol_premium_doble_hoja_30_mts_4_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971336-170-170?v=639283779886670000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel higiénico Elite Ultra Suave doble hoja 30 mts 4 uni",
+    "price": 5500.0,
+    "market": "zenith",
+    "category": "papeles",
+    "image": "images/carrefour/papel_higienico_elite_ultra_suave_doble_hoja_30_mts_4_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971325-170-170?v=639283772953070000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel higiénico Elegante 4 u. x 80 m.",
+    "price": 5899.0,
+    "market": "zenith",
+    "category": "papeles",
+    "image": "images/carrefour/papel_higienico_elegante_4_u_x_80_m.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971309-170-170?v=639283759445330000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel higiénico Felpita blanquísimo hoja simple 4 x 80 m.",
+    "price": 6345.0,
+    "market": "zenith",
+    "category": "papeles",
+    "image": "images/carrefour/papel_higienico_felpita_blanquisimo_hoja_simple_4_x_80_m.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971308-170-170?v=639283759156900000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

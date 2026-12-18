@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Antitranspirante Barra V8 Rexona x 53 g.",
+    "price": 5100.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/antitranspirante_barra_v8_rexona_x_53_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40229.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Antitranspirante Crema Serum Reparación Diaria Dove x 50 g.",
+    "price": 6900.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/antitranspirante_crema_serum_reparacion_diaria_dove_x_50_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40226.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Antitranspirante Barra Active Emotion Rexona x 53 g.",
+    "price": 7300.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/antitranspirante_barra_active_emotion_rexona_x_53_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40227.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Antitranspirante Barra Powder Rexona x 53 g.",
+    "price": 7300.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/antitranspirante_barra_powder_rexona_x_53_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40228.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Antitranspirante Barra Comfort Protection Dove Men x 53 g.",
+    "price": 9450.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/antitranspirante_barra_comfort_protection_dove_men_x_53_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40230.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Traje de Baño Descartable Voy al Agua G/Xg Babysec x 8 Un.",
+    "price": 10800.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/traje_de_bano_descartable_voy_al_agua_g_xg_babysec_x_8_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000043000/43657.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pañales Babysec Super Premium Recien Nacido 20 Un.",
+    "price": 15500.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/panales_babysec_super_premium_recien_nacido_20_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000028000/28978.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Traje de Baño Descremado Splashers P-M Pampers x 12 un.",
+    "price": 16350.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/traje_de_bano_descremado_splashers_p_m_pampers_x_12_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000016000/16433.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Traje Baño M Little Swimm Huggies x 11 un.",
+    "price": 16650.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/traje_bano_m_little_swimm_huggies_x_11_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13032.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pañal XXXG Babydry Pampers x 14 Un.",
+    "price": 17850.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/panal_xxxg_babydry_pampers_x_14_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40234.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

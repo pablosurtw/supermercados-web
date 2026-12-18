@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Aceite Mezcla Siglo De Oro 900 Ml",
+    "price": 2879.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_mezcla_siglo_de_oro_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/246440-230-230?v=637884526065900000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite Mezcla Cocinero 900 Ml",
+    "price": 3469.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_mezcla_cocinero_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/383814-230-230?v=639125697762770000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rocío Vegetal Check A Base De Aceite De Girasol 120 G",
+    "price": 3999.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/rocio_vegetal_check_a_base_de_aceite_de_girasol_120_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/316717-230-230?v=638448285726400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite De Girasol Legítimo 900 Ml",
+    "price": 4239.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_de_girasol_legitimo_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/257423-230-230?v=637975678495370000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite De Girasol Cocinero 900 Ml",
+    "price": 4369.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_de_girasol_cocinero_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/230977-230-230?v=639088363881930000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite De Girasol Cañuelas 900 Ml",
+    "price": 4399.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_de_girasol_canuelas_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/164672-230-230?v=637835136050230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite En Aerosol Natura Con Aceite De Girasol 120 Ml",
+    "price": 4649.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_en_aerosol_natura_con_aceite_de_girasol_120_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/163516-230-230?v=637835134295600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite De Girasol Natural 900 Ml",
+    "price": 4719.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_de_girasol_natural_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/163521-230-230?v=637835134300600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite Mezcla Natura Girasol Y Oliva 900 Ml",
+    "price": 4949.25,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_mezcla_natura_girasol_y_oliva_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307862-230-230?v=638363830096570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite En Aerosol Cañuelas Oliva 187 Ml",
+    "price": 5529.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_en_aerosol_canuelas_oliva_187_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/181108-230-230?v=637841618956530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

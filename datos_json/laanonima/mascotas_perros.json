@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Palito Saludable Dentastix Raza Pequeña Pedigree x 1 Un.",
+    "price": 1000.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/palito_saludable_dentastix_raza_pequena_pedigree_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23706.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Palito Saludable Dentastix Raza Mediana Pedigree x 1 Un.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/palito_saludable_dentastix_raza_mediana_pedigree_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23709.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pouch Perro Adulto Pouch Pollo Pets Class x 100 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/pouch_perro_adulto_pouch_pollo_pets_class_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000020000/20415.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pouch Gatito Pollo y Leche Pets Class x 85 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/pouch_gatito_pollo_y_leche_pets_class_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23773.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento para Gato Pouch Frutos De Mar Pets Class x 85 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/alimento_para_gato_pouch_frutos_de_mar_pets_class_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23769.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pouch Gato Adulto Salmon Rosado Pets Class x 85 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/pouch_gato_adulto_salmon_rosado_pets_class_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23770.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pouch Perros Cachorros Pollo & Leche Pets Class x 85 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/pouch_perros_cachorros_pollo_leche_pets_class_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000020000/20414.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Tiritas Grill De Asado Dr. Zoo x 50 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/tiritas_grill_de_asado_dr_zoo_x_50_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30749.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Galletas Perro Sabores Surtidos Pets Class x 50 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/galletas_perro_sabores_surtidos_pets_class_x_50_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23776.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Galletas Perro Sabor Carne Asada Pets Class x 50 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/galletas_perro_sabor_carne_asada_pets_class_x_50_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23774.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

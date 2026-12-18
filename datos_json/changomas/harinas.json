@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Harina Check 000 1 Kg",
+    "price": 939.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_check_000_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/315875-230-230?v=638841300270070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Polenta Instantánea Molinos Ala 500 G",
+    "price": 1069.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/polenta_instantanea_molinos_ala_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/365615-230-230?v=638978772704370000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina De Trigo Caserita Tipo 000 1 Kg",
+    "price": 1129.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_de_trigo_caserita_tipo_000_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/322371-230-230?v=638506389921230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 0000 Check 1 Kg",
+    "price": 1159.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_0000_check_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/279655-230-230?v=638938926468100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 000 Morixe X 1 Kg",
+    "price": 1209.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_000_morixe_x_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/224837-230-230?v=637855393322070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina Leudante Check Para Repostería 1 Kg",
+    "price": 1219.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_leudante_check_para_reposteria_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/304918-230-230?v=638342877773100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina De Trigo Favorita 000 1 Kg",
+    "price": 1299.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_de_trigo_favorita_000_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/321532-230-230?v=638500125672330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 0000 Chacabuco 1 Kg",
+    "price": 1419.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_0000_chacabuco_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/275529-230-230?v=638648635127500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina De Trigo Caserita Tipo 0000 1 Kg",
+    "price": 1599.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_de_trigo_caserita_tipo_0000_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/322372-230-230?v=638506389924500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina Leudante Chacabuco 1 Kg",
+    "price": 1639.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_leudante_chacabuco_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/356361-230-230?v=638851686447700000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -1,0 +1,1973 @@
+[
+  {
+    "name": "Aceite Mezcla Siglo De Oro 900 Ml",
+    "price": 2879.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_mezcla_siglo_de_oro_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/246440-230-230?v=637884526065900000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite Mezcla Cocinero 900 Ml",
+    "price": 3469.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_mezcla_cocinero_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/383814-230-230?v=639125697762770000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rocío Vegetal Check A Base De Aceite De Girasol 120 G",
+    "price": 3999.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/rocio_vegetal_check_a_base_de_aceite_de_girasol_120_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/316717-230-230?v=638448285726400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite De Girasol Legítimo 900 Ml",
+    "price": 4239.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_de_girasol_legitimo_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/257423-230-230?v=637975678495370000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite De Girasol Cocinero 900 Ml",
+    "price": 4369.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_de_girasol_cocinero_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/230977-230-230?v=639088363881930000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite De Girasol Cañuelas 900 Ml",
+    "price": 4399.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_de_girasol_canuelas_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/164672-230-230?v=637835136050230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite En Aerosol Natura Con Aceite De Girasol 120 Ml",
+    "price": 4649.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_en_aerosol_natura_con_aceite_de_girasol_120_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/163516-230-230?v=637835134295600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite De Girasol Natural 900 Ml",
+    "price": 4719.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_de_girasol_natural_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/163521-230-230?v=637835134300600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite Mezcla Natura Girasol Y Oliva 900 Ml",
+    "price": 4949.25,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_mezcla_natura_girasol_y_oliva_900_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307862-230-230?v=638363830096570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite En Aerosol Cañuelas Oliva 187 Ml",
+    "price": 5529.0,
+    "market": "terra",
+    "category": "aceite",
+    "image": "images/changomas/aceite_en_aerosol_canuelas_oliva_187_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/181108-230-230?v=637841618956530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral Sin Gas Check 2 L",
+    "price": 1279.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_mineral_sin_gas_check_2_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307156-230-230?v=638361993819300000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Soda Ivess 2,25 L",
+    "price": 1599.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/soda_ivess_2_25_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/326219-230-230?v=638536521988900000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineralizada Cellier 2 Lts",
+    "price": 1639.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_mineralizada_cellier_2_lts.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/172778-230-230?v=637835147076200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Sin Gas Pureza Vital Nestle Pureza Vital 2.25cc",
+    "price": 1699.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_sin_gas_pureza_vital_nestle_pureza_vital_2_25cc.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/177061-230-230?v=637835154217330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Soda Ivess 1.75l",
+    "price": 1799.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/soda_ivess_1_75l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388504-230-230?v=639191270565500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sifón De Soda Check 2 L",
+    "price": 1869.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/sifon_de_soda_check_2_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307154-230-230?v=638361993813200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Silva Bajo En Sodio 5 L",
+    "price": 2099.3,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_silva_bajo_en_sodio_5_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/384639-230-230?v=639135888329230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral Sin Gas Villa Del Sur 2.25l",
+    "price": 2199.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_mineral_sin_gas_villa_del_sur_2_25l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/393219-230-230?v=639257653454600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral Villavicencio Sin Gas 2 L",
+    "price": 2499.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_mineral_villavicencio_sin_gas_2_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392900-230-230?v=639252546163570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Saborizada Levite Pomelo 2.25l",
+    "price": 3199.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_saborizada_levite_pomelo_2_25l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/320806-230-230?v=638490837770200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Largo Fino Lucchetti 500 G",
+    "price": 1309.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_largo_fino_lucchetti_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302291-230-230?v=638316093744370000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Check Largo Fino 1 Kg",
+    "price": 1399.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_check_largo_fino_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/324167-230-230?v=639293949832600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Lucchetti Parboil 500 G",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_lucchetti_parboil_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/304407-230-230?v=638337801742600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Molinos Ala Integral 500 Gr",
+    "price": 1619.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_molinos_ala_integral_500_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207138-230-230?v=637850837768600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Largo Fino Dos Hermanos 1 Kg",
+    "price": 1784.15,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_largo_fino_dos_hermanos_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/225426-230-230?v=637855396563700000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Parboil Gallo Oro Selección 500 G",
+    "price": 1859.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_parboil_gallo_oro_seleccion_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313922-230-230?v=638416533797070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Gallo Integral 500 G",
+    "price": 1889.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_gallo_integral_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313926-230-230?v=638416533814470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Dos Hermanos Doble Carolina 500 G",
+    "price": 1969.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_dos_hermanos_doble_carolina_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/211400-230-230?v=637853214546170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Integral Dos Hermanos Non Gmo 1kg",
+    "price": 2099.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_integral_dos_hermanos_non_gmo_1kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207097-230-230?v=637850837030100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Blanco Largo Fino Molinos Ala 1 Kg",
+    "price": 2239.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_blanco_largo_fino_molinos_ala_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/235317-230-230?v=637860986983070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Carne Picada Swift Congelada 500g",
+    "price": 7789.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/carne_picada_swift_congelada_500g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/293360-230-230?v=638985564381800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pechito De Cerdo Congelado 1,2kg",
+    "price": 8999.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/pechito_de_cerdo_congelado_1_2kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392152-230-230?v=639243799588100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bondiola Congelada 2.5 Kg",
+    "price": 11490.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/bondiola_congelada_2_5_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/354369-230-230?v=638836183300400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Chorizo Tradicional Campo Austral Tradicional Al Vacio 400 Gr",
+    "price": 12589.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/chorizo_tradicional_campo_austral_tradicional_al_vacio_400_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/201548-230-230?v=637844815064400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Vacio Congelado Envasado Al Vacío 1,8 Kg",
+    "price": 15389.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/vacio_congelado_envasado_al_vacio_1_8_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/317822-230-230?v=639120237399500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Picada Especial 800g",
+    "price": 15799.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/picada_especial_800g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392044-230-230?v=639237882940100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Carne Picada Magra 800g",
+    "price": 16399.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/carne_picada_magra_800g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392042-230-230?v=639237882205100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Asado De Tira Congelado 1,2 Kg",
+    "price": 16599.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/asado_de_tira_congelado_1_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/259576-230-230?v=638926776426700000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Peceto Entero De Novillito Envasado Al Vacío 1.2 Kg",
+    "price": 16999.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/peceto_entero_de_novillito_envasado_al_vacio_1_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/334889-230-230?v=638629941744000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Tortuguita De Novillo Envasado Al Vacío 900 G",
+    "price": 17199.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/tortuguita_de_novillo_envasado_al_vacio_900_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/367313-230-230?v=638985720054000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia Quilmes Bajocero 473 Ml",
+    "price": 1749.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_quilmes_bajocero_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373209-230-230?v=639021097284000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia Quilmes Sin Alcohol 473 Ml",
+    "price": 2219.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_quilmes_sin_alcohol_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/222431-230-230?v=639009943956470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Clásica Quilmes 473ml",
+    "price": 2799.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_clasica_quilmes_473ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/371835-230-230?v=639009944052830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Lata Stout Quilmes 473 Cc",
+    "price": 2799.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_lata_stout_quilmes_473_cc.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/371726-230-230?v=639009768623330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia Quilmes Ipa 473 Ml",
+    "price": 2799.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_quilmes_ipa_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/284003-230-230?v=639009786442330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia Amstel Lager 473 Ml",
+    "price": 2829.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_amstel_lager_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/312614-230-230?v=638406165697370000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Michelob Ultra Bajas Calorías 473 Ml",
+    "price": 3289.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_michelob_ultra_bajas_calorias_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/308082-230-230?v=639009870207700000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia Stella Artois Sin Alcohol 473 Ml",
+    "price": 3509.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_stella_artois_sin_alcohol_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/322836-230-230?v=639009871060130000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia Heineken Sin Alcohol 473 Cc",
+    "price": 3589.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_heineken_sin_alcohol_473_cc.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/353493-230-230?v=638823362864430000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia Warsteiner 473 Ml",
+    "price": 3699.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_warsteiner_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/222330-230-230?v=637855154094400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Mirinda Naranja 2.25l",
+    "price": 2449.0,
+    "market": "terra",
+    "category": "gaseosas",
+    "image": "images/changomas/gaseosa_mirinda_naranja_2_25l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/235539-230-230?v=637860988576370000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Mirinda Sabor Manzana 2.25 L",
+    "price": 2449.0,
+    "market": "terra",
+    "category": "gaseosas",
+    "image": "images/changomas/gaseosa_mirinda_sabor_manzana_2_25_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/299206-230-230?v=638301622085230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Crush Sin Azúcar Lima-Limón 2,25 L",
+    "price": 2659.0,
+    "market": "terra",
+    "category": "gaseosas",
+    "image": "images/changomas/gaseosa_crush_sin_azucar_lima_limon_2_25_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273235-230-230?v=638924436350070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Limón Pritty 2,25 Lt",
+    "price": 2799.0,
+    "market": "terra",
+    "category": "gaseosas",
+    "image": "images/changomas/gaseosa_limon_pritty_2_25_lt.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/155573-230-230?v=637835119753430000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Coca Cola Original 354ml",
+    "price": 2809.0,
+    "market": "terra",
+    "category": "gaseosas",
+    "image": "images/changomas/gaseosa_coca_cola_original_354ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/287178-230-230?v=638229801808970000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Coca Cola Zero 354ml",
+    "price": 2809.0,
+    "market": "terra",
+    "category": "gaseosas",
+    "image": "images/changomas/gaseosa_coca_cola_zero_354ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/296109-230-230?v=638291901736670000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Tónica Cunnington 2.25 L",
+    "price": 3019.0,
+    "market": "terra",
+    "category": "gaseosas",
+    "image": "images/changomas/agua_tonica_cunnington_2_25_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/306438-230-230?v=638355837996400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Coca Cola Original Menos Azúcares 1,25l",
+    "price": 3549.0,
+    "market": "terra",
+    "category": "gaseosas",
+    "image": "images/changomas/gaseosa_coca_cola_original_menos_azucares_1_25l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/342363-230-230?v=638697040144930000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Coca Cola Zero 1.25 L",
+    "price": 3559.0,
+    "market": "terra",
+    "category": "gaseosas",
+    "image": "images/changomas/gaseosa_coca_cola_zero_1_25_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/296114-230-230?v=638291901754330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Lima Limón 7up Sin Azúcar 1.5 L",
+    "price": 3999.0,
+    "market": "terra",
+    "category": "gaseosas",
+    "image": "images/changomas/gaseosa_lima_limon_7up_sin_azucar_1_5_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/329238-230-230?v=638573889705600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones De Carne Aliada 2 U 110 G",
+    "price": 2439.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/medallones_de_carne_aliada_2_u_110_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/337842-230-230?v=638658345694070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallon De Carne Vacuna Express 110 G 2u",
+    "price": 2619.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/medallon_de_carne_vacuna_express_110_g_2u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/328665-230-230?v=638566113660570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesas De Carne Vacuna Check 110 G 2 U",
+    "price": 3299.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/hamburguesas_de_carne_vacuna_check_110_g_2_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307550-230-230?v=638938172325100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesas Paty 2u 160g",
+    "price": 3799.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/hamburguesas_paty_2u_160g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/399723-230-230?v=639318972717470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallón De Pollo Jamón Y Queso Paladini 170 Gr",
+    "price": 3879.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/medallon_de_pollo_jamon_y_queso_paladini_170_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/201489-230-230?v=637844814848930000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallón Green Life De Espinaca Y Pimiento 380 G 4u",
+    "price": 5769.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/medallon_green_life_de_espinaca_y_pimiento_380_g_4u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/339079-230-230?v=638665065634070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones De Carne Express 4u 276g",
+    "price": 6379.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/medallones_de_carne_express_4u_276g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313008-230-230?v=638410377803930000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesas Swift Tipo Casera 240g 2u",
+    "price": 8019.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/hamburguesas_swift_tipo_casera_240g_2u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273578-230-230?v=638120938314170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesas Paty 72 4u 288g",
+    "price": 8919.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/hamburguesas_paty_72_4u_288g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/287353-230-230?v=639318972302170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones De Carne Vacuna Goodmark Classic 320 G 4u",
+    "price": 9319.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/medallones_de_carne_vacuna_goodmark_classic_320_g_4u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/310556-230-230?v=638385429819170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina Check 000 1 Kg",
+    "price": 939.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_check_000_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/315875-230-230?v=638841300270070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Polenta Instantánea Molinos Ala 500 G",
+    "price": 1069.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/polenta_instantanea_molinos_ala_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/365615-230-230?v=638978772704370000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina De Trigo Caserita Tipo 000 1 Kg",
+    "price": 1129.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_de_trigo_caserita_tipo_000_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/322371-230-230?v=638506389921230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 0000 Check 1 Kg",
+    "price": 1159.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_0000_check_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/279655-230-230?v=638938926468100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 000 Morixe X 1 Kg",
+    "price": 1209.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_000_morixe_x_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/224837-230-230?v=637855393322070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina Leudante Check Para Repostería 1 Kg",
+    "price": 1219.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_leudante_check_para_reposteria_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/304918-230-230?v=638342877773100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina De Trigo Favorita 000 1 Kg",
+    "price": 1299.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_de_trigo_favorita_000_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/321532-230-230?v=638500125672330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 0000 Chacabuco 1 Kg",
+    "price": 1419.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_0000_chacabuco_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/275529-230-230?v=638648635127500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina De Trigo Caserita Tipo 0000 1 Kg",
+    "price": 1599.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_de_trigo_caserita_tipo_0000_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/322372-230-230?v=638506389924500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina Leudante Chacabuco 1 Kg",
+    "price": 1639.0,
+    "market": "terra",
+    "category": "harinas",
+    "image": "images/changomas/harina_leudante_chacabuco_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/356361-230-230?v=638851686447700000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Manzana Roja 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_manzana_roja_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218315-230-230?v=637854287006100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Mango Y Naranja 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_mango_y_naranja_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218317-230-230?v=637854287013470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Naranja 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_naranja_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/217813-230-230?v=637854086543670000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Naranja Dulce 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_naranja_dulce_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218316-230-230?v=637854287010630000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Pomelo Rosado 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_pomelo_rosado_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218320-230-230?v=637854287023500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Mix Frutal 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_mix_frutal_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218324-230-230?v=637854287036600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Pomelo Amarillo 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_pomelo_amarillo_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218323-230-230?v=637854287033000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Frutilla Y Limón 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_frutilla_y_limon_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218321-230-230?v=637854287026300000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Limonada 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_limonada_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218318-230-230?v=637854287017230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Tang Naranja Dulce 15 G",
+    "price": 599.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_tang_naranja_dulce_15_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313507-230-230?v=638412970013970000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Chocolatada Tutti 200ml",
+    "price": 1019.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_chocolatada_tutti_200ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/306588-230-230?v=639280992229730000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Entera La Serenisima Fort C 200 Cc",
+    "price": 1409.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_entera_la_serenisima_fort_c_200_cc.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307824-230-230?v=638363829965170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Descremada Check Larga Vida 1l",
+    "price": 1599.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_descremada_check_larga_vida_1l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/315951-230-230?v=638884572394570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Entera Check Larga Vida 1 L",
+    "price": 1599.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_entera_check_larga_vida_1_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/355416-230-230?v=638841438251530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Uat Check 0% Lactosa 1l",
+    "price": 1599.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_uat_check_0_lactosa_1l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388325-230-230?v=639190270687070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Entera Casanto 1 L",
+    "price": 2019.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_entera_casanto_1_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/311669-230-230?v=638774892436500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Entera La Serenísima Multivitaminas 3% 1 L",
+    "price": 2229.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_entera_la_serenisima_multivitaminas_3_1_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/266127-230-230?v=638736045324530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Descremada La Serenísima Multivitaminas 1% 1 L",
+    "price": 2229.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_descremada_la_serenisima_multivitaminas_1_1_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/266097-230-230?v=638736079225830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Fresca La Serenisima Protein 1l",
+    "price": 2479.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_fresca_la_serenisima_protein_1l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/390421-230-230?v=639228498140930000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Fresca La Serenisima Zero Lactosa 1l",
+    "price": 2479.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_fresca_la_serenisima_zero_lactosa_1l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/390407-230-230?v=639306024146270000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Toallitas Húmedas Q-Soft Premium 25u",
+    "price": 1999.0,
+    "market": "terra",
+    "category": "pañales",
+    "image": "images/changomas/toallitas_humedas_q_soft_premium_25u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/240876-230-230?v=639244746085570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Toallitas Humedas Antibacterial Q-Soft 30 Un",
+    "price": 2361.75,
+    "market": "terra",
+    "category": "pañales",
+    "image": "images/changomas/toallitas_humedas_antibacterial_q_soft_30_un.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/240932-230-230?v=637867895339730000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Toallitas Húmedas Ideal Aloe Vera Doy Pack 50 U",
+    "price": 2409.0,
+    "market": "terra",
+    "category": "pañales",
+    "image": "images/changomas/toallitas_humedas_ideal_aloe_vera_doy_pack_50_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/318165-230-230?v=638457897888000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jabón En Barra Baby Dove Humectación Sensible 75 G",
+    "price": 2519.0,
+    "market": "terra",
+    "category": "pañales",
+    "image": "images/changomas/jabon_en_barra_baby_dove_humectacion_sensible_75_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325497-230-230?v=638528097818370000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jabón En Barra Dove Humectación 75g",
+    "price": 2519.0,
+    "market": "terra",
+    "category": "pañales",
+    "image": "images/changomas/jabon_en_barra_dove_humectacion_75g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325494-230-230?v=639305424472130000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Toallitas Húmedas Con Q-Soft Aloe Y Vitamina E 50 U",
+    "price": 2879.0,
+    "market": "terra",
+    "category": "pañales",
+    "image": "images/changomas/toallitas_humedas_con_q_soft_aloe_y_vitamina_e_50_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/360218-230-230?v=638918970050070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Toallitas Húmedas Ideal Con Aloe Vera 40 U",
+    "price": 3199.0,
+    "market": "terra",
+    "category": "pañales",
+    "image": "images/changomas/toallitas_humedas_ideal_con_aloe_vera_40_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/385287-230-230?v=639141969052270000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Toallas Humedas Soul Baby Con Aloe Y Vit E 50un",
+    "price": 3499.0,
+    "market": "terra",
+    "category": "pañales",
+    "image": "images/changomas/toallas_humedas_soul_baby_con_aloe_y_vit_e_50un.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/270913-230-230?v=638895882201400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Toallitas Húmedas Duffy Ultra Suaves 48 U",
+    "price": 4049.0,
+    "market": "terra",
+    "category": "pañales",
+    "image": "images/changomas/toallitas_humedas_duffy_ultra_suaves_48_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/360745-230-230?v=638926776575000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jabón Líquido Corporal Dove Humectación 180ml",
+    "price": 4659.0,
+    "market": "terra",
+    "category": "pañales",
+    "image": "images/changomas/jabon_liquido_corporal_dove_humectacion_180ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325493-230-230?v=639305432865430000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pollo Entero Fresco 2.700kg",
+    "price": 3789.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/pollo_entero_fresco_2_700kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/394790-230-230?v=639280129323530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pollo Entero Congelado 2,700kg",
+    "price": 3789.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/pollo_entero_congelado_2_700kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/394793-230-230?v=639280129466530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pollo 1/4 Trasero Congelado 2 Kg",
+    "price": 3999.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/pollo_1_4_trasero_congelado_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/361019-230-230?v=638931894079800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pata Congelada 600g",
+    "price": 6989.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/pata_congelada_600g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/397758-230-230?v=639304488234400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Muslo De Pollo 1 Kg",
+    "price": 7289.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/muslo_de_pollo_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/333685-230-230?v=638931324323200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Suprema De Pollo Congelada 2 Kg",
+    "price": 7699.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/suprema_de_pollo_congelada_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/245187-230-230?v=638931324041930000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Filet De Pechuga Sin Hueso 1,5 Kg",
+    "price": 7699.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/filet_de_pechuga_sin_hueso_1_5_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/333198-230-230?v=638931324507270000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Patas De Pollo 1,5 Kg",
+    "price": 8289.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/patas_de_pollo_1_5_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/333683-230-230?v=638931324388370000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pavita Sadia 4kg",
+    "price": 13599.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/pavita_sadia_4kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/399978-230-230?v=639319814307130000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Rallado La Serenísima Reggianito 35 G",
+    "price": 1969.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_rallado_la_serenisima_reggianito_35_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273109-230-230?v=639123022571970000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Untable Tonadita Gruyere 180 G",
+    "price": 2199.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_untable_tonadita_gruyere_180_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/283915-230-230?v=638206474567500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Rallado La Paulina 40g",
+    "price": 2209.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_rallado_la_paulina_40g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/395270-230-230?v=639283573360070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Rallado La Quesera 100 G",
+    "price": 2449.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_rallado_la_quesera_100_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/329186-230-230?v=638573457679600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Crema Check 290 G",
+    "price": 2999.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_crema_check_290_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/320418-230-230?v=638884573770600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Crema Check Descremado 290 G",
+    "price": 2999.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_crema_check_descremado_290_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/320419-230-230?v=638884573697830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Crema La Paulina Tradicional 290 G",
+    "price": 3829.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_crema_la_paulina_tradicional_290_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/242213-230-230?v=639008950450030000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Crema La Paulina Light 290 G",
+    "price": 3829.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_crema_la_paulina_light_290_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/242234-230-230?v=639008950700000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Ricotta Tregar Light 290 G",
+    "price": 3999.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/ricotta_tregar_light_290_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/287053-230-230?v=638225481693630000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Untable La Serenísima Cremón Light 280 G",
+    "price": 4329.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_untable_la_serenisima_cremon_light_280_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273078-230-230?v=639119623362830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Galletita Pizza Saladix 100 Gr",
+    "price": 2109.0,
+    "market": "terra",
+    "category": "snacks",
+    "image": "images/changomas/galletita_pizza_saladix_100_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/224780-230-230?v=637855393136900000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Galletita Jamon Saladix 100 Gr",
+    "price": 2109.0,
+    "market": "terra",
+    "category": "snacks",
+    "image": "images/changomas/galletita_jamon_saladix_100_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/224759-230-230?v=637855393061300000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Batatas Fritas Quento 75 G",
+    "price": 2639.0,
+    "market": "terra",
+    "category": "snacks",
+    "image": "images/changomas/batatas_fritas_quento_75_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302998-230-230?v=638322249842230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Maní Salado Maní King Sin Piel 350 G",
+    "price": 3111.75,
+    "market": "terra",
+    "category": "snacks",
+    "image": "images/changomas/mani_salado_mani_king_sin_piel_350_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/311819-230-230?v=638402493856030000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Galletita Club Social Original 144g",
+    "price": 3469.0,
+    "market": "terra",
+    "category": "snacks",
+    "image": "images/changomas/galletita_club_social_original_144g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/316415-230-230?v=638441589895030000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Galletitas Snacks Kesitas Queso 250 G",
+    "price": 3799.0,
+    "market": "terra",
+    "category": "snacks",
+    "image": "images/changomas/galletitas_snacks_kesitas_queso_250_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325520-230-230?v=638530365666630000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Galletitas Snacks Rex Sabor Original 225 G",
+    "price": 3799.0,
+    "market": "terra",
+    "category": "snacks",
+    "image": "images/changomas/galletitas_snacks_rex_sabor_original_225_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325521-230-230?v=638530365669300000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Palitos Pehuamar Queso 165g",
+    "price": 3799.0,
+    "market": "terra",
+    "category": "snacks",
+    "image": "images/changomas/palitos_pehuamar_queso_165g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290288-230-230?v=638247729894230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Chizitos De Maíz Pehuamar Maicitos 125 G",
+    "price": 3949.0,
+    "market": "terra",
+    "category": "snacks",
+    "image": "images/changomas/chizitos_de_maiz_pehuamar_maicitos_125_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/272851-230-230?v=638115862170930000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papas Fritas Tubo Aliada Sabor Original 140 G",
+    "price": 3999.0,
+    "market": "terra",
+    "category": "snacks",
+    "image": "images/changomas/papas_fritas_tubo_aliada_sabor_original_140_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373173-230-230?v=639021066149230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Copos De Maíz Granix Tradicionales 160 G",
+    "price": 1749.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/copos_de_maiz_granix_tradicionales_160_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/206441-230-230?v=639130843707300000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereales Naturitos Granix Sabor Dulce De Leche 90 G",
+    "price": 2249.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/cereales_naturitos_granix_sabor_dulce_de_leche_90_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325523-230-230?v=638530365677100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal Check Anillos De Colores Frutal 200 G",
+    "price": 2289.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/cereal_check_anillos_de_colores_frutal_200_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307069-230-230?v=638841300042500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal Azucarado Skarchitos 240 Gr",
+    "price": 2299.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/cereal_azucarado_skarchitos_240_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/304044-230-230?v=638334237727170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal Bolitas Check Chocolate 200 G",
+    "price": 2319.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/cereal_bolitas_check_chocolate_200_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307063-230-230?v=638361885896300000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Barra Proteica Integra De Pasta De Maní Y Arándanos 43 G",
+    "price": 2509.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/barra_proteica_integra_de_pasta_de_mani_y_arandanos_43_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/342374-230-230?v=638697043020230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Copos De Cereal Granix 400 Gr",
+    "price": 3299.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/copos_de_cereal_granix_400_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/300707-230-230?v=638307669743470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal Avena Y Trigo Con Frutilla Granix 180 Gr",
+    "price": 3399.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/cereal_avena_y_trigo_con_frutilla_granix_180_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/164302-230-230?v=637835135365130000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Granola Kos Berries 400g",
+    "price": 4124.25,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/granola_kos_berries_400g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/389136-230-230?v=639198986599830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Granola Kos Energética 400g",
+    "price": 4124.25,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/granola_kos_energetica_400g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/389134-230-230?v=639198986512800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Humedo Perro Carne Pets Class X 100 Grs",
+    "price": 1399.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_humedo_perro_carne_pets_class_x_100_grs.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/191936-230-230?v=637841673450400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Perro Razas Grandes Carne Pedigree 100 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_perro_razas_grandes_carne_pedigree_100_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289920-230-230?v=638242762701270000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Perro Razas Grandes Pollo Pedigree 100 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_perro_razas_grandes_pollo_pedigree_100_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289910-230-230?v=638242762659100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Adulto Raza Peq Carne Pouch Pedigree 100 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_adulto_raza_peq_carne_pouch_pedigree_100_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289916-230-230?v=638242762684400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Adulto Raza Peq Pollo Pedigree Pouch 100 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_adulto_raza_peq_pollo_pedigree_pouch_100_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289917-230-230?v=638242762688000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Humedo Perro Pouch Adulto Pedigree 100 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_humedo_perro_pouch_adulto_pedigree_100_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289914-230-230?v=638242762677200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Perro Pedigree Adultos Salmón 100g",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_perro_pedigree_adultos_salmon_100g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/391509-230-230?v=639232692491000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Snack Dentastix Razas Medianas Pedigree X 7un",
+    "price": 5399.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/snack_dentastix_razas_medianas_pedigree_x_7un.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/236388-230-230?v=637861308075830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Snack Biscrok Multi Pedigree X 500gr",
+    "price": 8369.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/snack_biscrok_multi_pedigree_x_500gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/236392-230-230?v=637861308103800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Perro Raza Adultos Carne 3kg",
+    "price": 8499.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_perro_raza_adultos_carne_3kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/283230-230-230?v=638198805897570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Humedo Gato Salmon Rosado Pets Class X85gr",
+    "price": 1349.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_humedo_gato_salmon_rosado_pets_class_x85gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/191930-230-230?v=637841673434400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Adulto Salmon Pouch Whiskas 85 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_adulto_salmon_pouch_whiskas_85_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290887-230-230?v=638249889979630000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Adulto Carne Pouch Whiskas 85 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_adulto_carne_pouch_whiskas_85_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290890-230-230?v=638249889991270000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Adulto Sardina Pouch Whiskas 85 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_adulto_sardina_pouch_whiskas_85_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290886-230-230?v=638249889975600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Gato Pavo Pocuh Whiskas 85 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_gato_pavo_pocuh_whiskas_85_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290885-230-230?v=638249889969800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Humedo Pouch Pescado Souffle Whiskas 85gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_humedo_pouch_pescado_souffle_whiskas_85gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/236337-230-230?v=637861306709200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Adulto Pollo Pouch Whiskas 85 Gr",
+    "price": 1529.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_adulto_pollo_pouch_whiskas_85_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290884-230-230?v=638249889965600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Húmedo Adultos Pollo Cat Chow X85gr",
+    "price": 1809.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_humedo_adultos_pollo_cat_chow_x85gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/255416-230-230?v=637952567266070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Piedras Sanitarias Aliada 2 Kg",
+    "price": 2999.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/piedras_sanitarias_aliada_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/276531-230-230?v=638938027616800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Piedras Sanitarias Pets Class 2 Kg",
+    "price": 3289.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/piedras_sanitarias_pets_class_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302952-230-230?v=638322141969230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Aliada Simple Hoja 30 M 4u",
+    "price": 2149.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_aliada_simple_hoja_30_m_4u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/265426-230-230?v=638938026698470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Boral Hoja Simple 30m 4u",
+    "price": 2399.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_boral_hoja_simple_30m_4u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388098-230-230?v=639179101131630000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Elegante Doble Hoka 20 M 4 U",
+    "price": 2499.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_elegante_doble_hoka_20_m_4_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/369786-230-230?v=638997552103170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higienico Campanita Soft Simple Hoja 4 U 30 Mt",
+    "price": 2499.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_campanita_soft_simple_hoja_4_u_30_mt.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/258260-230-230?v=638735905708600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Higienol Fresh Hoja Simple 30 M 4 U",
+    "price": 2649.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_higienol_fresh_hoja_simple_30_m_4_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/298987-230-230?v=638779842298700000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higienico Elegante Simple Hoja 30 M 6 U",
+    "price": 2699.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_elegante_simple_hoja_30_m_6_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/280451-230-230?v=638883570044270000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Felpita Hoja Simple 30 M 4 U",
+    "price": 2799.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_felpita_hoja_simple_30_m_4_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/321957-230-230?v=638893068192330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Elegante Doble Hoja 30m 4u",
+    "price": 2799.3,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_elegante_doble_hoja_30m_4u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/213229-230-230?v=639249972290700000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Elegante Aloe Vera 6x30mts",
+    "price": 2999.25,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_elegante_aloe_vera_6x30mts.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/213220-230-230?v=637853430196900000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Felpita Premium Doble Hoja 4 U 20 M",
+    "price": 3199.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_felpita_premium_doble_hoja_4_u_20_m.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/339786-230-230?v=638743747016570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Fina Aliada 500 G",
+    "price": 1139.0,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/sal_fina_aliada_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307163-230-230?v=638884410575000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Check Fina 500 G",
+    "price": 1249.0,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/sal_check_fina_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/315876-230-230?v=638888989507530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Entrefina Parrillera Dos Anclas 500 Gr",
+    "price": 1489.0,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/sal_entrefina_parrillera_dos_anclas_500_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/381069-230-230?v=639096247000570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Gruesa Dos Anclas 500g",
+    "price": 1489.0,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/sal_gruesa_dos_anclas_500g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/390934-230-230?v=639226544021230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Gruesa Dos Anclas 500 Gr",
+    "price": 1529.0,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/sal_gruesa_dos_anclas_500_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/381071-230-230?v=639096247100800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Fina Dos Anclas Repuesto 500g",
+    "price": 1569.0,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/sal_fina_dos_anclas_repuesto_500g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/380633-230-230?v=639092887221270000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pimienta Negra Alicante Molida Sin Tacc 25gr",
+    "price": 1609.0,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/pimienta_negra_alicante_molida_sin_tacc_25gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207142-230-230?v=637850837778130000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Gruesa Paquete Celusal 500 Gr",
+    "price": 1699.0,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/sal_gruesa_paquete_celusal_500_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/184708-230-230?v=637841630992630000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Entrefina Celusal Para Parrilla Paquete 500gr",
+    "price": 1699.0,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/sal_entrefina_celusal_para_parrilla_paquete_500gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/206455-230-230?v=637850833965270000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Gruesa Aliada 1 Kg",
+    "price": 1739.0,
+    "market": "terra",
+    "category": "sal",
+    "image": "images/changomas/sal_gruesa_aliada_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/275199-230-230?v=638884410723530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichas Aliada 6u 190g",
+    "price": 1399.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/salchichas_aliada_6u_190g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388812-230-230?v=639197167031730000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jamón Cocido Nuestra Fiambrería Campo Austral Trozado 150 G",
+    "price": 2719.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/jamon_cocido_nuestra_fiambreria_campo_austral_trozado_150_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/384749-230-230?v=639136029726030000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichas Swift Clásicas 6 U 225 G",
+    "price": 2919.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/salchichas_swift_clasicas_6_u_225_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273561-230-230?v=638120938256430000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichas Unión Ganadera Cortas 6 U 190 G",
+    "price": 2939.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/salchichas_union_ganadera_cortas_6_u_190_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/331378-230-230?v=638593545937200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichas Paty Viena Clásica 230 G 6u",
+    "price": 2999.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/salchichas_paty_viena_clasica_230_g_6u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/310555-230-230?v=638665052424770000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Cheddar Check 8 Fetas 120 G",
+    "price": 3129.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_cheddar_check_8_fetas_120_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373719-230-230?v=639033918062830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichas Vienissima 6 U 230 G",
+    "price": 3379.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/salchichas_vienissima_6_u_230_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/311636-230-230?v=638665063315470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Cheddar Tonadita 10 Fetas 120 G",
+    "price": 3429.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_cheddar_tonadita_10_fetas_120_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/354690-230-230?v=639168690537330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichas Paladini 6 U 225 G",
+    "price": 3799.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/salchichas_paladini_6_u_225_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/157582-230-230?v=637835126288470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Paleta De Cerdo Trozer Feteada 200 G",
+    "price": 3879.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/paleta_de_cerdo_trozer_feteada_200_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/341022-230-230?v=638688396202600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Lavavaj Pintada Lisa Virulana 1u",
+    "price": 558.35,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_lavavaj_pintada_lisa_virulana_1u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/350455-230-230?v=638786985445500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Multiuso Virulana 1 U",
+    "price": 597.35,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_multiuso_virulana_1_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/350453-230-230?v=638786984563770000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Virulana Cuadraditos 1u",
+    "price": 655.85,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_virulana_cuadraditos_1u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/350452-230-230?v=638786983695170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Esfrebom Teflón",
+    "price": 779.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_esfrebom_teflon.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/352615-230-230?v=638814568348330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Check Ultrafina 1un",
+    "price": 809.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_check_ultrafina_1un.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/296154-230-230?v=638901936242100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Sed Metal Hogar Acero Inoxidable",
+    "price": 839.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_sed_metal_hogar_acero_inoxidable.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/277571-230-230?v=638158198224030000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Task Multiuso",
+    "price": 879.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_task_multiuso.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373808-230-230?v=639034764280400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Paño Multiuso Check Amarillo 1 U",
+    "price": 1149.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/pano_multiuso_check_amarillo_1_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/254716-230-230?v=638841456450430000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Trapo Piso Check Gris 47 X 50 Cm",
+    "price": 1199.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/trapo_piso_check_gris_47_x_50_cm.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/280126-230-230?v=638905356653100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja De Acero Inoxidable Mortimer 1 Un",
+    "price": 1249.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_de_acero_inoxidable_mortimer_1_un.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/252958-230-230?v=637935177826530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Capuccino Instantaneo La Virginia Doypack X 125g",
+    "price": 3899.0,
+    "market": "terra",
+    "category": "cafes",
+    "image": "images/changomas/capuccino_instantaneo_la_virginia_doypack_x_125g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/364348-230-230?v=638965862314800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cafe Instantaneo Clasico La Virginia Pack Ahorro X 100g",
+    "price": 5449.0,
+    "market": "terra",
+    "category": "cafes",
+    "image": "images/changomas/cafe_instantaneo_clasico_la_virginia_pack_ahorro_x_100g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/204954-230-230?v=637850731551730000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café La Morenita En Saquitos Intenso 20saq",
+    "price": 6239.0,
+    "market": "terra",
+    "category": "cafes",
+    "image": "images/changomas/cafe_la_morenita_en_saquitos_intenso_20saq.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207193-230-230?v=638965860613530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café La Virginia En Saquitos 20saq",
+    "price": 6429.0,
+    "market": "terra",
+    "category": "cafes",
+    "image": "images/changomas/cafe_la_virginia_en_saquitos_20saq.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218246-230-230?v=637854286787100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café Cabrales En Saquitos 18saq",
+    "price": 6479.0,
+    "market": "terra",
+    "category": "cafes",
+    "image": "images/changomas/cafe_cabrales_en_saquitos_18saq.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207118-230-230?v=637850837701730000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café Molido La Morenita Intenso 250gr",
+    "price": 7069.0,
+    "market": "terra",
+    "category": "cafes",
+    "image": "images/changomas/cafe_molido_la_morenita_intenso_250gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218240-230-230?v=638965824955570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café Instantáneo Arlistan 170 G",
+    "price": 7149.0,
+    "market": "terra",
+    "category": "cafes",
+    "image": "images/changomas/cafe_instantaneo_arlistan_170_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/316950-230-230?v=638451741937770000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cafe Instantaneo Clasico Doy Pack La Virginia 170 Gr",
+    "price": 8519.0,
+    "market": "terra",
+    "category": "cafes",
+    "image": "images/changomas/cafe_instantaneo_clasico_doy_pack_la_virginia_170_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207115-230-230?v=638965860526300000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café Molido La Morenita Tostado 250 G",
+    "price": 9179.0,
+    "market": "terra",
+    "category": "cafes",
+    "image": "images/changomas/cafe_molido_la_morenita_tostado_250_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/353692-230-230?v=638826560135230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café Molido La Virginia Tostado 250 G",
+    "price": 9449.0,
+    "market": "terra",
+    "category": "cafes",
+    "image": "images/changomas/cafe_molido_la_virginia_tostado_250_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/353686-230-230?v=638826562229670000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

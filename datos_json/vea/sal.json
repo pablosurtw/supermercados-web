@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Sal Fina Estrella De Mar 500 Gr",
+    "price": 790.0,
+    "market": "lumina",
+    "category": "sal",
+    "image": "images/vea/sal_fina_estrella_de_mar_500_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/919595-230-138?v=639179266798300000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Gruesa Estrella De Mar 1 Kg",
+    "price": 1090.0,
+    "market": "lumina",
+    "category": "sal",
+    "image": "images/vea/sal_gruesa_estrella_de_mar_1_kg.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/919594-230-138?v=639179265841130000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Entrefina Estrella De Mar 1 Kg",
+    "price": 1090.0,
+    "market": "lumina",
+    "category": "sal",
+    "image": "images/vea/sal_entrefina_estrella_de_mar_1_kg.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/919596-230-138?v=639179267282000000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Fina Dos Anclas 500 Gr",
+    "price": 1590.0,
+    "market": "lumina",
+    "category": "sal",
+    "image": "images/vea/sal_fina_dos_anclas_500_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/901523-230-138?v=639087538312400000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Entrefina Dos Anclas 500 Gr",
+    "price": 1590.0,
+    "market": "lumina",
+    "category": "sal",
+    "image": "images/vea/sal_entrefina_dos_anclas_500_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/901529-230-138?v=639087538342000000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Gruesa Dos Anclas 500 Gr",
+    "price": 1590.0,
+    "market": "lumina",
+    "category": "sal",
+    "image": "images/vea/sal_gruesa_dos_anclas_500_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/901528-230-138?v=639087538337630000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Dos Anclas Gruesa 500gr",
+    "price": 1590.0,
+    "market": "lumina",
+    "category": "sal",
+    "image": "images/vea/sal_dos_anclas_gruesa_500gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/928642-230-138?v=639250077914770000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Dos Anclas Entrefina 500gr",
+    "price": 1590.0,
+    "market": "lumina",
+    "category": "sal",
+    "image": "images/vea/sal_dos_anclas_entrefina_500gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/928641-230-138?v=639250076209030000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Entrefina Celusal 500 Gr",
+    "price": 1650.0,
+    "market": "lumina",
+    "category": "sal",
+    "image": "images/vea/sal_entrefina_celusal_500_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/547905-230-138?v=637040275326630000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Gruesa Celusal 500 Gr",
+    "price": 1650.0,
+    "market": "lumina",
+    "category": "sal",
+    "image": "images/vea/sal_gruesa_celusal_500_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/547904-230-138?v=637040275323830000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

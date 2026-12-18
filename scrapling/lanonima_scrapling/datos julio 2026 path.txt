@@ -1,0 +1,16 @@
+
+path imagen de cierre despues de codio postal
+
+//*[@id="btnCerrarNotificacion"]/img
+
+
+
+
+jugos
+
+limpieza
+perros
+gatospañales (imagen)
+datos  -  sal (imagenes
+datos  snacks (imagenes
+

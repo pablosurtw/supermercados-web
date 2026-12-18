@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Alimento para Gatos Húmedo Sabor Atún y Sardina Adultos 85 Grs Pet's Class",
+    "price": 1290.0,
+    "market": "lumina",
+    "category": "gatos",
+    "image": "images/vea/alimento_para_gatos_humedo_sabor_atun_y_sardina_adultos_85_g.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/685497-230-138?v=637786569869270000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento para Gatos Húmedo Sabor Pollo y Leche Gatitos 85 Grs Pet's Class",
+    "price": 1290.0,
+    "market": "lumina",
+    "category": "gatos",
+    "image": "images/vea/alimento_para_gatos_humedo_sabor_pollo_y_leche_gatitos_85_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/554620-230-138?v=637087364352500000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Para Perro Humedo Pets Class Adulto Carne 85gr",
+    "price": 1290.0,
+    "market": "lumina",
+    "category": "perros",
+    "image": "images/vea/alimento_para_perro_humedo_pets_class_adulto_carne_85gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/554619-230-138?v=637087364349700000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Para Gato Humedo Whiskas Adulto Carne 85gr",
+    "price": 1590.0,
+    "market": "lumina",
+    "category": "gatos",
+    "image": "images/vea/alimento_para_gato_humedo_whiskas_adulto_carne_85gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/586410-230-138?v=637265784194270000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Para Gato Humedo Whiskas Adulto Pollo 85gr",
+    "price": 1590.0,
+    "market": "lumina",
+    "category": "gatos",
+    "image": "images/vea/alimento_para_gato_humedo_whiskas_adulto_pollo_85gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/586430-230-138?v=637265784247930000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Para Gato Humedo Whiskas Adulto Pavo 85gr",
+    "price": 1590.0,
+    "market": "lumina",
+    "category": "gatos",
+    "image": "images/vea/alimento_para_gato_humedo_whiskas_adulto_pavo_85gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/586412-230-138?v=637265784199730000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Para Gato Humedo Whiskas Adulto Salmon 85gr",
+    "price": 1590.0,
+    "market": "lumina",
+    "category": "gatos",
+    "image": "images/vea/alimento_para_gato_humedo_whiskas_adulto_salmon_85gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/586411-230-138?v=637265784197070000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Para Gato Humedo Whiskas Cachorro Carne 85gr",
+    "price": 1590.0,
+    "market": "lumina",
+    "category": "gatos",
+    "image": "images/vea/alimento_para_gato_humedo_whiskas_cachorro_carne_85gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/586409-230-138?v=637265784189870000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Para Gato Humedo Cat Chow Adulto Pollo 85gr",
+    "price": 1890.0,
+    "market": "lumina",
+    "category": "gatos",
+    "image": "images/vea/alimento_para_gato_humedo_cat_chow_adulto_pollo_85gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/567177-230-138?v=637136617684730000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Humedo Cat Chow Estir.pescados",
+    "price": 1890.0,
+    "market": "lumina",
+    "category": "gatos",
+    "image": "images/vea/alimento_humedo_cat_chow_estir_pescados.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/567174-230-138?v=637136617672600000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

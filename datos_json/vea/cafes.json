@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Café Instantáneo Clásico 100 Grs Cruzeiro",
+    "price": 5843.5,
+    "market": "lumina",
+    "category": "cafes",
+    "image": "images/vea/cafe_instantaneo_clasico_100_grs_cruzeiro.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/879000-230-138?v=638896593691630000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café Suave Mas Aroma Arlistan 170 Gr",
+    "price": 7194.0,
+    "market": "lumina",
+    "category": "cafes",
+    "image": "images/vea/cafe_suave_mas_aroma_arlistan_170_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/923623-230-138?v=639219716723370000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cafe Dolca Suave Ahorro 160gr",
+    "price": 7614.0,
+    "market": "lumina",
+    "category": "cafes",
+    "image": "images/vea/cafe_dolca_suave_ahorro_160gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/931701-230-138?v=639258735905170000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cafe Dolca Regular Ahorro 160gr",
+    "price": 7614.0,
+    "market": "lumina",
+    "category": "cafes",
+    "image": "images/vea/cafe_dolca_regular_ahorro_160gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/924040-230-138?v=639226751219570000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café Instantáneo Clásico con Azúcar 170 Grs La Virginia",
+    "price": 8890.0,
+    "market": "lumina",
+    "category": "cafes",
+    "image": "images/vea/cafe_instantaneo_clasico_con_azucar_170_grs_la_virginia.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/657236-230-138?v=637624881777470000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café Instantáneo Original 170 Grs Dolca",
+    "price": 8934.0,
+    "market": "lumina",
+    "category": "cafes",
+    "image": "images/vea/cafe_instantaneo_original_170_grs_dolca.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/915497-230-138?v=639147348293830000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cafe Tostado Molido Puro X 250 Grs Morenita",
+    "price": 9290.0,
+    "market": "lumina",
+    "category": "cafes",
+    "image": "images/vea/cafe_tostado_molido_puro_x_250_grs_morenita.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/911900-230-138?v=639135166084630000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café Molido Fuerte 500 Grs Cruzeiro",
+    "price": 10588.5,
+    "market": "lumina",
+    "category": "cafes",
+    "image": "images/vea/cafe_molido_fuerte_500_grs_cruzeiro.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/878948-230-138?v=638895838115830000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café Tostado Suave 500 Grs Cruzeiro",
+    "price": 10588.5,
+    "market": "lumina",
+    "category": "cafes",
+    "image": "images/vea/cafe_tostado_suave_500_grs_cruzeiro.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/878951-230-138?v=638895838126200000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café Instantaneo Liofilizado Cruzeiro 100gr",
+    "price": 11238.5,
+    "market": "lumina",
+    "category": "cafes",
+    "image": "images/vea/cafe_instantaneo_liofilizado_cruzeiro_100gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/828036-230-138?v=638566546846800000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

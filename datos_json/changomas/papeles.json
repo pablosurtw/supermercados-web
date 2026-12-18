@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Papel Higiénico Aliada Simple Hoja 30 M 4u",
+    "price": 2149.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_aliada_simple_hoja_30_m_4u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/265426-230-230?v=638938026698470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Boral Hoja Simple 30m 4u",
+    "price": 2399.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_boral_hoja_simple_30m_4u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388098-230-230?v=639179101131630000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Elegante Doble Hoka 20 M 4 U",
+    "price": 2499.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_elegante_doble_hoka_20_m_4_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/369786-230-230?v=638997552103170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higienico Campanita Soft Simple Hoja 4 U 30 Mt",
+    "price": 2499.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_campanita_soft_simple_hoja_4_u_30_mt.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/258260-230-230?v=638735905708600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Higienol Fresh Hoja Simple 30 M 4 U",
+    "price": 2649.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_higienol_fresh_hoja_simple_30_m_4_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/298987-230-230?v=638779842298700000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higienico Elegante Simple Hoja 30 M 6 U",
+    "price": 2699.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_elegante_simple_hoja_30_m_6_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/280451-230-230?v=638883570044270000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Felpita Hoja Simple 30 M 4 U",
+    "price": 2799.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_felpita_hoja_simple_30_m_4_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/321957-230-230?v=638893068192330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Elegante Doble Hoja 30m 4u",
+    "price": 2799.3,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_elegante_doble_hoja_30m_4u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/213229-230-230?v=639249972290700000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Elegante Aloe Vera 6x30mts",
+    "price": 2999.25,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_elegante_aloe_vera_6x30mts.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/213220-230-230?v=637853430196900000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Felpita Premium Doble Hoja 4 U 20 M",
+    "price": 3199.0,
+    "market": "terra",
+    "category": "papeles",
+    "image": "images/changomas/papel_higienico_felpita_premium_doble_hoja_4_u_20_m.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/339786-230-230?v=638743747016570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

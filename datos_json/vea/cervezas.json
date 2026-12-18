@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Cerveza 4,5º Lata X 500 Ml Landvik",
+    "price": 1126.67,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_4_5o_lata_x_500_ml_landvik.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/854059-230-138?v=638733300385230000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "cerveza CORONA Cero 330cc - PO-330-cc. - (Sin Atributo)",
+    "price": 1845.0,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_corona_cero_330cc_po_330_cc_sin_atributo.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/890565-230-138?v=638987206324700000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia 473 Ml Budweiser",
+    "price": 1914.0,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_rubia_473_ml_budweiser.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/890497-230-138?v=638987206039670000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Pure Gold X 330 Ml Stella Artois",
+    "price": 2245.0,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_pure_gold_x_330_ml_stella_artois.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907547-230-138?v=639129032128230000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Quilmes Clasica 710cc",
+    "price": 2274.0,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_quilmes_clasica_710cc.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907546-230-138?v=639129031832400000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Cero X 473 Cc Heineken",
+    "price": 2274.0,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_cero_x_473_cc_heineken.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/866301-230-138?v=638820886418700000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia 710 Cc Schneider",
+    "price": 2334.0,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_rubia_710_cc_schneider.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/883177-230-138?v=638931153879230000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Quilmes Bajo Cero 1lt Ret.",
+    "price": 2394.0,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_quilmes_bajo_cero_1lt_ret.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907545-230-138?v=639129030756070000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia X 710 Cc Brahma",
+    "price": 2514.0,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_rubia_x_710_cc_brahma.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/890575-230-138?v=638987206380170000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Quilmes Clasica 1lt Ret",
+    "price": 2814.0,
+    "market": "lumina",
+    "category": "cervezas",
+    "image": "images/vea/cerveza_quilmes_clasica_1lt_ret.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907544-230-138?v=639129027861600000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "SNACK ALA JAMON 80 GR",
+    "price": 1699.89,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_ala_jamon_80_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27501_17963562086b12387028c724.82121863.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK TAKIS ORIGINAL 85 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_takis_original_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28725_176170893069018b82d08c98.74290908.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK TAKIS XPLOSION 85 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_takis_xplosion_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28726_176170893069018b82da40e9.96305618.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK TAKIS FUEGO 85 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_takis_fuego_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28727_176170893069018b82e42e41.21569271.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK 3D QUESO 85 GR",
+    "price": 3599.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_3d_queso_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20775_177285572969aba1b1781254.38848208.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK DORITOS QUESO 77 GR",
+    "price": 3599.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_doritos_queso_77_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26602_175773484168c4e7b961e3e8.46783838.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK TOSTITOS ROUNDED 160 GR",
+    "price": 3999.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_tostitos_rounded_160_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27055_1765597241693ce0396fbba5.51741143.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK MAICITOS PEHUAMAR 265 GR",
+    "price": 4999.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_maicitos_pehuamar_265_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/4/3/4313_16982913536539de99db7ad5.84495191.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK DORITOS QUESO 129 GR",
+    "price": 5399.89,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_doritos_queso_129_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20779_174382444367f0a63b0ae113.78088657.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK 3D QUESO 143 GR",
+    "price": 5499.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_3d_queso_143_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27577_170684582465bc668079e994.33966733.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Pollo Entero Fresco 2.700kg",
+    "price": 3789.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/pollo_entero_fresco_2_700kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/394790-230-230?v=639280129323530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pollo Entero Congelado 2,700kg",
+    "price": 3789.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/pollo_entero_congelado_2_700kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/394793-230-230?v=639280129466530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pollo 1/4 Trasero Congelado 2 Kg",
+    "price": 3999.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/pollo_1_4_trasero_congelado_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/361019-230-230?v=638931894079800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pata Congelada 600g",
+    "price": 6989.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/pata_congelada_600g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/397758-230-230?v=639304488234400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Muslo De Pollo 1 Kg",
+    "price": 7289.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/muslo_de_pollo_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/333685-230-230?v=638931324323200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Suprema De Pollo Congelada 2 Kg",
+    "price": 7699.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/suprema_de_pollo_congelada_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/245187-230-230?v=638931324041930000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Filet De Pechuga Sin Hueso 1,5 Kg",
+    "price": 7699.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/filet_de_pechuga_sin_hueso_1_5_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/333198-230-230?v=638931324507270000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Patas De Pollo 1,5 Kg",
+    "price": 8289.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/patas_de_pollo_1_5_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/333683-230-230?v=638931324388370000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pavita Sadia 4kg",
+    "price": 13599.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/pavita_sadia_4kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/399978-230-230?v=639319814307130000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

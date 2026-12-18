@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Almohaditas rellenas sabor frutilla Bulnez 50 grs",
+    "price": 709.0,
+    "market": "zenith",
+    "category": "cereales",
+    "image": "images/carrefour/almohaditas_rellenas_sabor_frutilla_bulnez_50_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/873486-170-170?v=639143720455270000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Almohaditas rellenas sabor chocolate Bulnez 50 grs",
+    "price": 709.0,
+    "market": "zenith",
+    "category": "cereales",
+    "image": "images/carrefour/almohaditas_rellenas_sabor_chocolate_bulnez_50_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/873488-170-170?v=639143722401800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Copos de maiz Granix 160 g.",
+    "price": 1575.0,
+    "market": "zenith",
+    "category": "cereales",
+    "image": "images/carrefour/copos_de_maiz_granix_160_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945606-170-170?v=639270789902130000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereales frutal Arcor formis 145 g.",
+    "price": 1650.35,
+    "market": "zenith",
+    "category": "cereales",
+    "image": "images/carrefour/cereales_frutal_arcor_formis_145_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945775-170-170?v=639271464334100000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aritos de cereal frutado Granix bolsa 130 g.",
+    "price": 1900.0,
+    "market": "zenith",
+    "category": "cereales",
+    "image": "images/carrefour/aritos_de_cereal_frutado_granix_bolsa_130_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945718-170-170?v=639270815383230000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Copos de maíz azucarados Skarchitos 240 g.",
+    "price": 2300.0,
+    "market": "zenith",
+    "category": "cereales",
+    "image": "images/carrefour/copos_de_maiz_azucarados_skarchitos_240_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945600-170-170?v=639270785824700000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal copita con chocolate Carrefour Classic sin gluten 200 grs",
+    "price": 2320.5,
+    "market": "zenith",
+    "category": "cereales",
+    "image": "images/carrefour/cereal_copita_con_chocolate_carrefour_classic_sin_gluten_200.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386905-170-170?v=639141070977330000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Copos azúcarados Carrefour Classic 400 g.",
+    "price": 2750.8,
+    "market": "zenith",
+    "category": "cereales",
+    "image": "images/carrefour/copos_azucarados_carrefour_classic_400_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945787-170-170?v=639271466754030000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Copos de maíz Granix 400 g.",
+    "price": 3300.0,
+    "market": "zenith",
+    "category": "cereales",
+    "image": "images/carrefour/copos_de_maiz_granix_400_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945602-170-170?v=639270789285200000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Nesquik cereal 210 grs",
+    "price": 4347.85,
+    "market": "zenith",
+    "category": "cereales",
+    "image": "images/carrefour/nesquik_cereal_210_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/945758-170-170?v=639271457336700000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

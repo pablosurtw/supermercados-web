@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Queso Crema Clásico Individual 0.290 Kg Cuisine y Co",
+    "price": 2489.0,
+    "market": "lumina",
+    "category": "pañales",
+    "image": "images/vea/queso_crema_clasico_individual_0_290_kg_cuisine_y_co.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/791432-230-138?v=638288337932700000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Crema Blanco 290 Grs La Serenísima Clásico",
+    "price": 2890.0,
+    "market": "lumina",
+    "category": "pañales",
+    "image": "images/vea/queso_crema_blanco_290_grs_la_serenisima_clasico.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/934145-230-138?v=639281149599700000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Crema Blanco x 290 Grs La Serenísima Clásico",
+    "price": 2890.0,
+    "market": "lumina",
+    "category": "pañales",
+    "image": "images/vea/queso_crema_blanco_x_290_grs_la_serenisima_clasico.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/934147-230-138?v=639281150096330000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Super Crem 1/4 Horma Mínimo 1 Kg Mayorista",
+    "price": 8490.0,
+    "market": "lumina",
+    "category": "pañales",
+    "image": "images/vea/queso_super_crem_1_4_horma_minimo_1_kg_mayorista.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/887716-230-138?v=638969169781630000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "JUGO ARCOR MANGO NARANJA 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_mango_naranja_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23564.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR ANANA 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_anana_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20221.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR NARANJA DULCE 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_naranja_dulce_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20169.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR MULTIFRUTA 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_multifruta_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20168_1728964559670de7cf4feb45.42761387.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR NARANJA 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_naranja_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20167_1728964559670de7cf402b77.93356196.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR NARANJA DURAZNO 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_naranja_durazno_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20166_1728964559670de7cf2f19b2.70704443.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR MANZANA 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_manzana_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20165_1728964559670de7cf1fc297.13087976.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR NARANJA BANANA 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_naranja_banana_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/1/21900.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO TANG MANZANA 20 GR",
+    "price": 379.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_tang_manzana_20_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/2/6273_1719547574667e36b61d2817.58734795.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO CLIGHT ANANA 7 GR",
+    "price": 379.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_clight_anana_7_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/18287.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

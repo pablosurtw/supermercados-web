@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Gaseosa naranja Mirinda 2,25 lts",
+    "price": 1960.0,
+    "market": "zenith",
+    "category": "gaseosas",
+    "image": "images/carrefour/gaseosa_naranja_mirinda_2_25_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/308940-170-170?v=638146793674670000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Gaseosa pomelo Cunnignton suave sin tacc 2,25 lts",
+    "price": 2061.75,
+    "market": "zenith",
+    "category": "gaseosas",
+    "image": "images/carrefour/gaseosa_pomelo_cunnignton_suave_sin_tacc_2_25_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/796303-170-170?v=639052084853500000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Gaseosa lima limón 7 Up sin azúcar 1,5 lts",
+    "price": 3200.0,
+    "market": "zenith",
+    "category": "gaseosas",
+    "image": "images/carrefour/gaseosa_lima_limon_7_up_sin_azucar_1_5_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/795196-170-170?v=639047041099370000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Gaseosa cola Pepsi Black pet 1,5 lts",
+    "price": 3200.0,
+    "market": "zenith",
+    "category": "gaseosas",
+    "image": "images/carrefour/gaseosa_cola_pepsi_black_pet_1_5_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/792021-170-170?v=639044523670970000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Gaseosa tónica Paso de los Toros 1,5 lts",
+    "price": 3200.0,
+    "market": "zenith",
+    "category": "gaseosas",
+    "image": "images/carrefour/gaseosa_tonica_paso_de_los_toros_1_5_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/308942-170-170?v=639126413150130000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Gaseosa cola Coca Cola Zero 1,25 lts",
+    "price": 3550.0,
+    "market": "zenith",
+    "category": "gaseosas",
+    "image": "images/carrefour/gaseosa_cola_coca_cola_zero_1_25_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/1010264-170-170?v=639325276407500000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Gaseosa cola Coca Cola sabor original 1,25 lts",
+    "price": 3550.0,
+    "market": "zenith",
+    "category": "gaseosas",
+    "image": "images/carrefour/gaseosa_cola_coca_cola_sabor_original_1_25_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/795018-170-170?v=639159161533530000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Gaseosa cola Pepsi Black pet 2 lts",
+    "price": 3640.0,
+    "market": "zenith",
+    "category": "gaseosas",
+    "image": "images/carrefour/gaseosa_cola_pepsi_black_pet_2_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/792263-170-170?v=639045460332030000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Gaseosa cola regular Pepsi 2 lts.",
+    "price": 3640.0,
+    "market": "zenith",
+    "category": "gaseosas",
+    "image": "images/carrefour/gaseosa_cola_regular_pepsi_2_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/792020-170-170?v=639044483252800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Gaseosa lima limón Sprite 2,25 lts",
+    "price": 4762.5,
+    "market": "zenith",
+    "category": "gaseosas",
+    "image": "images/carrefour/gaseosa_lima_limon_sprite_2_25_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/368782-170-170?v=638290816908570000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  }
+]

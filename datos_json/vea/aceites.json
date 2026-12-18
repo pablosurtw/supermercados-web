@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Aceite De Girasol 900 Ml Maxima Mp",
+    "price": 147.16,
+    "market": "lumina",
+    "category": "aceite",
+    "image": "images/vea/aceite_de_girasol_900_ml_maxima_mp.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/590536-230-138?v=637285652033530000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Vinagre De Alcohol 1lts Cuisine & Co",
+    "price": 1192.5,
+    "market": "lumina",
+    "category": "aceite",
+    "image": "images/vea/vinagre_de_alcohol_1lts_cuisine_co.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/708316-230-138?v=637921138480770000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Vinagre De Alcohol Sin Tacc X 1lt Favinco",
+    "price": 1192.5,
+    "market": "lumina",
+    "category": "aceite",
+    "image": "images/vea/vinagre_de_alcohol_sin_tacc_x_1lt_favinco.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/646151-230-138?v=637582880083400000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Vinagre De Alcohol Dos Anclas 1 L",
+    "price": 1492.5,
+    "market": "lumina",
+    "category": "aceite",
+    "image": "images/vea/vinagre_de_alcohol_dos_anclas_1_l.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/901554-230-138?v=639087538457830000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo Sabor Limón 500 Ml Favinco",
+    "price": 1890.0,
+    "market": "lumina",
+    "category": "aceite",
+    "image": "images/vea/jugo_sabor_limon_500_ml_favinco.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/685788-230-138?v=637787434303100000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite De Girasol 120 Grs Cuisine & Co.",
+    "price": 3190.0,
+    "market": "lumina",
+    "category": "aceite",
+    "image": "images/vea/aceite_de_girasol_120_grs_cuisine_co.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/925321-230-138?v=639256962896130000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite Girasol Legitimo 900 Ml",
+    "price": 4290.0,
+    "market": "lumina",
+    "category": "aceite",
+    "image": "images/vea/aceite_girasol_legitimo_900_ml.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/710054-230-138?v=637929022013600000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite De Girasol Cañuelas 900 Ml",
+    "price": 4390.0,
+    "market": "lumina",
+    "category": "aceite",
+    "image": "images/vea/aceite_de_girasol_canuelas_900_ml.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/210381-230-138?v=636383739908430000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite De Girasol 900 Ml Cocinero",
+    "price": 4490.0,
+    "market": "lumina",
+    "category": "aceite",
+    "image": "images/vea/aceite_de_girasol_900_ml_cocinero.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/614663-230-138?v=637409202878630000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite De Girasol Natura 900 Ml",
+    "price": 4790.0,
+    "market": "lumina",
+    "category": "aceite",
+    "image": "images/vea/aceite_de_girasol_natura_900_ml.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/687695-230-138?v=637799421695770000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

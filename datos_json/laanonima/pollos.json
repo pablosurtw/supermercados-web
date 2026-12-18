@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Cuarto Trasero Congelado Iqf San Sebastian (Kg)",
+    "price": 3550.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pollo Congelado San Sebastian (Kg)",
+    "price": 3890.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alas Enteras 405(P) La Anonima (Kg)",
+    "price": 4140.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pollo Fresco Pollolin (Kg)",
+    "price": 4590.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/pollo_fresco_pollolin_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2324.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pollo Fresco La Anónima (Kg)",
+    "price": 4590.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/pollo_fresco_la_anonima_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2330.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cuarto Trasero de Pollo La Anónima (Kg)",
+    "price": 5490.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/cuarto_trasero_de_pollo_la_anonima_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1624.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Muslo Congelado Iqf San Sebastian (Kg)",
+    "price": 6100.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Muslo de Pollo La Anónima (Kg)",
+    "price": 6190.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/muslo_de_pollo_la_anonima_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1644.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "PataMuslo de Pollo La Anónima (Kg)",
+    "price": 6890.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/patamuslo_de_pollo_la_anonima_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1627.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pollo Refrigerado Bandeja Pollolin (Kg)",
+    "price": 6990.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/pollo_refrigerado_bandeja_pollolin_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26796.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

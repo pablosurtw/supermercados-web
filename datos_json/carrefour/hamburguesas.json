@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Medallón merluza rebozado congelado Porto Bello 150 g.",
+    "price": 1599.0,
+    "market": "zenith",
+    "category": "hamburguesas",
+    "image": "images/carrefour/medallon_merluza_rebozado_congelado_porto_bello_150_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/844786-170-170?v=639110955046470000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Medallón de carne Express fp 2 uni",
+    "price": 2600.0,
+    "market": "zenith",
+    "category": "hamburguesas",
+    "image": "images/carrefour/medallon_de_carne_express_fp_2_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/845170-170-170?v=639111009435530000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Hamburguesa Paty finita 2 u.",
+    "price": 2850.0,
+    "market": "zenith",
+    "category": "hamburguesas",
+    "image": "images/carrefour/hamburguesa_paty_finita_2_u.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971644-170-170?v=639286174013970000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Hamburguesa congelada Carrefour 2 u.",
+    "price": 3020.0,
+    "market": "zenith",
+    "category": "hamburguesas",
+    "image": "images/carrefour/hamburguesa_congelada_carrefour_2_u.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/176942-170-170?v=637468574870700000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Medallón Not burger quick flow pack 2 uni",
+    "price": 3855.0,
+    "market": "zenith",
+    "category": "hamburguesas",
+    "image": "images/carrefour/medallon_not_burger_quick_flow_pack_2_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/845085-170-170?v=639110994960430000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Medallones de pollo Lucchetti en bolsa 280 g",
+    "price": 6000.0,
+    "market": "zenith",
+    "category": "hamburguesas",
+    "image": "images/carrefour/medallones_de_pollo_lucchetti_en_bolsa_280_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/845048-170-170?v=639110988033500000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Medallón de carne Paty express en caja 4 uni",
+    "price": 6400.0,
+    "market": "zenith",
+    "category": "hamburguesas",
+    "image": "images/carrefour/medallon_de_carne_paty_express_en_caja_4_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/845098-170-170?v=639110996449230000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Hamburguesa de carne Unión ganadera 4 uni",
+    "price": 8250.0,
+    "market": "zenith",
+    "category": "hamburguesas",
+    "image": "images/carrefour/hamburguesa_de_carne_union_ganadera_4_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/845059-170-170?v=639110990767530000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Hamburguesa Paty 72 g. caja x 4 uni",
+    "price": 8900.0,
+    "market": "zenith",
+    "category": "hamburguesas",
+    "image": "images/carrefour/hamburguesa_paty_72_g_caja_x_4_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971636-170-170?v=639286172558830000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Hamburguesa Paty clásico en caja 4 uni",
+    "price": 10000.0,
+    "market": "zenith",
+    "category": "hamburguesas",
+    "image": "images/carrefour/hamburguesa_paty_clasico_en_caja_4_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/971641-170-170?v=639286173509030000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  }
+]

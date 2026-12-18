@@ -1,12 +1,11 @@
 @echo off
 setlocal
 
-:: Obtener la fecha y hora actual para el mensaje del commit
 set current_date=%date%
 set current_time=%time%
 
-echo [1/4] Actualizando datos de los supermercados...
-python process_data.py
+echo [1/4] Reconstruyendo base JSON de la web...
+python scraper.py --rebuild-only
 
 echo [2/4] Agregando archivos a Git...
 git add .

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Barra De Cereal Flow Yogur 27gr",
+    "price": 970.0,
+    "market": "lumina",
+    "category": "cereales",
+    "image": "https://veaargentina.vtexassets.com/arquivos/ids/917699-230-138?v=639162684920030000&width=230&height=138&aspect=true",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/917699-230-138?v=639162684920030000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Barra Yoghurt Light Flow Cereal 24 Gr",
+    "price": 990.0,
+    "market": "lumina",
+    "category": "cereales",
+    "image": "images/vea/barra_yoghurt_light_flow_cereal_24_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/885065-230-138?v=638947776369000000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Barra de Cereal Sabor Almendras con piso de chocolate 30 Grs Flow",
+    "price": 1190.0,
+    "market": "lumina",
+    "category": "cereales",
+    "image": "images/vea/barra_de_cereal_sabor_almendras_con_piso_de_chocolate_30_grs.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/917705-230-138?v=639162686279030000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Barra De Cereal Flow Almendras 30gr",
+    "price": 1190.0,
+    "market": "lumina",
+    "category": "cereales",
+    "image": "images/vea/barra_de_cereal_flow_almendras_30gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/917700-230-138?v=639162685974570000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Barras de Cereal Sabor Avellanas y Arándanos 30 Grs Flow",
+    "price": 1190.0,
+    "market": "lumina",
+    "category": "cereales",
+    "image": "images/vea/barras_de_cereal_sabor_avellanas_y_arandanos_30_grs_flow.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/917706-230-138?v=639162686570070000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Copos De Maiz 150 Grs Cuisine & Co",
+    "price": 1423.5,
+    "market": "lumina",
+    "category": "cereales",
+    "image": "images/vea/copos_de_maiz_150_grs_cuisine_co.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/783913-230-138?v=638215763574830000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Barra Proteica Notproteinbar Chocolate Brownie 45gr",
+    "price": 1748.5,
+    "market": "lumina",
+    "category": "cereales",
+    "image": "images/vea/barra_proteica_notproteinbar_chocolate_brownie_45gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/923797-230-138?v=639220707906330000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereales Sabor Chocolate 200 Grs Cuisine & Co",
+    "price": 1748.5,
+    "market": "lumina",
+    "category": "cereales",
+    "image": "images/vea/cereales_sabor_chocolate_200_grs_cuisine_co.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/774996-230-138?v=638158630006800000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Barra De Avena, Cacao Y Chocolate 40 Gr Integra",
+    "price": 1890.0,
+    "market": "lumina",
+    "category": "cereales",
+    "image": "images/vea/barra_de_avena_cacao_y_chocolate_40_gr_integra.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/883394-230-138?v=638935797773770000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Barra De Avena Caju Y Arándanos 41 Gr Integra",
+    "price": 1890.0,
+    "market": "lumina",
+    "category": "cereales",
+    "image": "images/vea/barra_de_avena_caju_y_arandanos_41_gr_integra.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/883398-230-138?v=638935797792530000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

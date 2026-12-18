@@ -1,0 +1,92 @@
+[
+  {
+    "name": "ISOTONICA UP GRADE FRUTOS ROJOS 750 CC",
+    "price": 999.9,
+    "market": "maxiconsumo",
+    "category": "isotonicas",
+    "image": "images/maxiconsumo/isotonica_up_grade_frutos_rojos_750_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28859_177164555769992a75a230d4.38036289.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA POWERADE MOUNTAIN BLAST PET 500 CC",
+    "price": 1049.91,
+    "market": "maxiconsumo",
+    "category": "isotonicas",
+    "image": "images/maxiconsumo/isotonica_powerade_mountain_blast_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20870_17465040696819898582c334.47870436.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA POWERADE MANZANA PET 500 CC",
+    "price": 1049.91,
+    "market": "maxiconsumo",
+    "category": "isotonicas",
+    "image": "images/maxiconsumo/isotonica_powerade_manzana_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20871_17465040696819898558d4f7.74093182.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE NARANJA PET 500 CC",
+    "price": 1849.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_naranja_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/4/14922_175626571868ae7cf6cf0058.13155751.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE MANZANA PET 500 CC",
+    "price": 1849.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_manzana_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/4/14924_175626571868ae7cf6dd3be4.93213569.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE COOL BLUE PET 500 CC",
+    "price": 1849.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_cool_blue_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15279_175626571968ae7cf70333e7.61395868.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE UVA PET 500 CC",
+    "price": 1849.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_uva_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15280.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE FRUTAS TROPICALES PET 500 CC",
+    "price": 1849.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_frutas_tropicales_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15281.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE COOL BLUE PET 750 CC",
+    "price": 1999.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_cool_blue_pet_750_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23535.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE MANZANA PET 750 CC",
+    "price": 1999.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_manzana_pet_750_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23991.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Salchichas Aliada 6u 190g",
+    "price": 1399.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/salchichas_aliada_6u_190g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388812-230-230?v=639197167031730000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jamón Cocido Nuestra Fiambrería Campo Austral Trozado 150 G",
+    "price": 2719.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/jamon_cocido_nuestra_fiambreria_campo_austral_trozado_150_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/384749-230-230?v=639136029726030000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichas Swift Clásicas 6 U 225 G",
+    "price": 2919.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/salchichas_swift_clasicas_6_u_225_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273561-230-230?v=638120938256430000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichas Unión Ganadera Cortas 6 U 190 G",
+    "price": 2939.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/salchichas_union_ganadera_cortas_6_u_190_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/331378-230-230?v=638593545937200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichas Paty Viena Clásica 230 G 6u",
+    "price": 2999.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/salchichas_paty_viena_clasica_230_g_6u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/310555-230-230?v=638665052424770000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Cheddar Check 8 Fetas 120 G",
+    "price": 3129.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_cheddar_check_8_fetas_120_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373719-230-230?v=639033918062830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichas Vienissima 6 U 230 G",
+    "price": 3379.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/salchichas_vienissima_6_u_230_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/311636-230-230?v=638665063315470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Cheddar Tonadita 10 Fetas 120 G",
+    "price": 3429.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_cheddar_tonadita_10_fetas_120_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/354690-230-230?v=639168690537330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichas Paladini 6 U 225 G",
+    "price": 3799.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/salchichas_paladini_6_u_225_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/157582-230-230?v=637835126288470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Paleta De Cerdo Trozer Feteada 200 G",
+    "price": 3879.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/paleta_de_cerdo_trozer_feteada_200_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/341022-230-230?v=638688396202600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

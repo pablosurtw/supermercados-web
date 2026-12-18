@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Jugo en polvo Arcor de multifruta 15 grs",
+    "price": 389.0,
+    "market": "zenith",
+    "category": "jugos",
+    "image": "images/carrefour/jugo_en_polvo_arcor_de_multifruta_15_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/817836-170-170?v=639082513555400000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Jugo en polvo Arcor de manzana 15 grs",
+    "price": 389.0,
+    "market": "zenith",
+    "category": "jugos",
+    "image": "images/carrefour/jugo_en_polvo_arcor_de_manzana_15_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/817843-170-170?v=639082514621930000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Jugo en polvo Tang naranja dulce 15 g",
+    "price": 399.33,
+    "market": "zenith",
+    "category": "jugos",
+    "image": "images/carrefour/jugo_en_polvo_tang_naranja_dulce_15_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814728-170-170?v=639082503326500000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Jugo en polvo Tang multifruta 15 g",
+    "price": 399.33,
+    "market": "zenith",
+    "category": "jugos",
+    "image": "images/carrefour/jugo_en_polvo_tang_multifruta_15_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814748-170-170?v=639082503859700000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Jugo en polvo Tang manzana 15 g",
+    "price": 399.33,
+    "market": "zenith",
+    "category": "jugos",
+    "image": "images/carrefour/jugo_en_polvo_tang_manzana_15_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814720-170-170?v=639082502267630000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Jugo en Polvo Clight Manzana Deliciosa 7 grs",
+    "price": 416.67,
+    "market": "zenith",
+    "category": "jugos",
+    "image": "images/carrefour/jugo_en_polvo_clight_manzana_deliciosa_7_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814576-170-170?v=639082500178530000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Jugo en Polvo Clight Naranja Dulce 7,5 grs",
+    "price": 416.67,
+    "market": "zenith",
+    "category": "jugos",
+    "image": "images/carrefour/jugo_en_polvo_clight_naranja_dulce_7_5_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814695-170-170?v=639082500542170000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Jugo en Polvo Clight Pomelo Rosado 8 grs",
+    "price": 416.67,
+    "market": "zenith",
+    "category": "jugos",
+    "image": "images/carrefour/jugo_en_polvo_clight_pomelo_rosado_8_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814697-170-170?v=639082500710300000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Jugo en Polvo Clight Limonada Arandanos 7,5 grs",
+    "price": 416.67,
+    "market": "zenith",
+    "category": "jugos",
+    "image": "images/carrefour/jugo_en_polvo_clight_limonada_arandanos_7_5_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814881-170-170?v=639082506318170000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Jugo en Polvo Clight Limonada Maracuyá 7,5 grs",
+    "price": 416.67,
+    "market": "zenith",
+    "category": "jugos",
+    "image": "images/carrefour/jugo_en_polvo_clight_limonada_maracuya_7_5_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/814724-170-170?v=639082502922730000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  }
+]

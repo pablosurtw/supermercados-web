@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Alimento húmedo para gato Whiskas 85 g. salmón",
+    "price": 1000.0,
+    "market": "zenith",
+    "category": "gatos",
+    "image": "images/carrefour/alimento_humedo_para_gato_whiskas_85_g_salmon.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/273956-170-170?v=639122880258270000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento húmedo para gato Whiskas 85 g. pollo",
+    "price": 1000.0,
+    "market": "zenith",
+    "category": "gatos",
+    "image": "images/carrefour/alimento_humedo_para_gato_whiskas_85_g_pollo.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274059-170-170?v=639122880831670000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento húmedo para gato Whiskas 85 g. carne",
+    "price": 1000.0,
+    "market": "zenith",
+    "category": "gatos",
+    "image": "images/carrefour/alimento_humedo_para_gato_whiskas_85_g_carne.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/273955-170-170?v=639122880377670000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento húmedo para gato Whiskas 85 g. pavo",
+    "price": 1000.0,
+    "market": "zenith",
+    "category": "gatos",
+    "image": "images/carrefour/alimento_humedo_para_gato_whiskas_85_g_pavo.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274046-170-170?v=639122883615270000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento húmedo para gato Whiskas 85 g. sardina",
+    "price": 1000.0,
+    "market": "zenith",
+    "category": "gatos",
+    "image": "images/carrefour/alimento_humedo_para_gato_whiskas_85_g_sardina.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274182-170-170?v=639122881483730000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento húmedo para gato Félix 85 g. sensasiones de salmón en salsa",
+    "price": 1600.0,
+    "market": "zenith",
+    "category": "gatos",
+    "image": "images/carrefour/alimento_humedo_para_gato_felix_85_g_sensasiones_de_salmon_e.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/161775-170-170?v=637467659237830000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento húmedo para gato Félix 85 g. sensasiones de pescado blanco en salsa",
+    "price": 1600.0,
+    "market": "zenith",
+    "category": "gatos",
+    "image": "images/carrefour/alimento_humedo_para_gato_felix_85_g_sensasiones_de_pescado.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/161779-170-170?v=637467659254570000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento húmedo para gato Cat Chow 85 g. pollo",
+    "price": 1800.0,
+    "market": "zenith",
+    "category": "gatos",
+    "image": "images/carrefour/alimento_humedo_para_gato_cat_chow_85_g_pollo.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934965-170-170?v=639251696744200000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento húmedo para gato Cat Chow castrados 85 g. pescado",
+    "price": 1800.0,
+    "market": "zenith",
+    "category": "gatos",
+    "image": "images/carrefour/alimento_humedo_para_gato_cat_chow_castrados_85_g_pescado.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934977-170-170?v=639251697705100000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento seco para gato Sabrositos mix p/v/c 1 kg.",
+    "price": 4300.0,
+    "market": "zenith",
+    "category": "gatos",
+    "image": "images/carrefour/alimento_seco_para_gato_sabrositos_mix_p_v_c_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/828345-170-170?v=639090090791730000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

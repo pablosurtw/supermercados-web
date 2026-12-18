@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Aderezo Rallado Sabor Queso Best x 40 g.",
+    "price": 820.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/aderezo_rallado_sabor_queso_best_x_40_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29196.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aderezo Rallado Sabor Queso Best x 100 g.",
+    "price": 1950.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/aderezo_rallado_sabor_queso_best_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29197.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Rallado Reggianito La Serenísima x 35 g.",
+    "price": 2100.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_rallado_reggianito_la_serenisima_x_35_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000014000/14083.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Rallado Tregar x 40 g.",
+    "price": 2450.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_rallado_tregar_x_40_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1318.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Rallado Milkaut x 40 g.",
+    "price": 2450.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_rallado_milkaut_x_40_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000007000/7352.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aderezo a Base De Queso La Quesera x 100 g.",
+    "price": 2650.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/aderezo_a_base_de_queso_la_quesera_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000037000/37503.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Rallado La Paulina x 40 g.",
+    "price": 3050.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_rallado_la_paulina_x_40_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3612.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Danbo Feteado P.Cheese / La x 200 g.",
+    "price": 3290.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_danbo_feteado_p_cheese_la_x_200_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13452.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Provolone En Fetas x 8 Un. Tonadita x 120 g.",
+    "price": 3400.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_provolone_en_fetas_x_8_un_tonadita_x_120_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29370.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso en Hebras Mini La Paulina x 80 g.",
+    "price": 3750.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_en_hebras_mini_la_paulina_x_80_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000028000/28432.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

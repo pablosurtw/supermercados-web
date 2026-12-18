@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Soda 2.25 Lts Cuisine & Co",
+    "price": 903.5,
+    "market": "lumina",
+    "category": "aguas",
+    "image": "images/vea/soda_2_25_lts_cuisine_co.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/619125-230-138?v=637457162752030000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral Sin Gas 500 Ml Villavicencio",
+    "price": 1423.5,
+    "market": "lumina",
+    "category": "aguas",
+    "image": "images/vea/agua_mineral_sin_gas_500_ml_villavicencio.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/795828-230-138?v=638313501973800000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Soda Gasificada 1.75 Lts Sierra de los Padres",
+    "price": 1492.5,
+    "market": "lumina",
+    "category": "aguas",
+    "image": "images/vea/soda_gasificada_1_75_lts_sierra_de_los_padres.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/680332-230-138?v=637744887536830000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Villa Del Sur Pet Sin Gas 2250 Ml",
+    "price": 1943.5,
+    "market": "lumina",
+    "category": "aguas",
+    "image": "images/vea/agua_villa_del_sur_pet_sin_gas_2250_ml.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/933180-230-138?v=639269150022970000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral Sin Gas 1,5 Lts Villavicencio",
+    "price": 1943.5,
+    "market": "lumina",
+    "category": "aguas",
+    "image": "images/vea/agua_mineral_sin_gas_1_5_lts_villavicencio.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/924033-230-138?v=639226597308100000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Soda Sifón 1.75 Lts Cuisine & Co",
+    "price": 1990.0,
+    "market": "lumina",
+    "category": "aguas",
+    "image": "images/vea/soda_sifon_1_75_lts_cuisine_co.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/672690-230-138?v=637707945887770000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Sin Gas Villavicencio 2 L",
+    "price": 2073.5,
+    "market": "lumina",
+    "category": "aguas",
+    "image": "images/vea/agua_sin_gas_villavicencio_2_l.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/924034-230-138?v=639226597729300000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Saborizada Manzana Sin Gas 1,5 L H2oh",
+    "price": 2073.5,
+    "market": "lumina",
+    "category": "aguas",
+    "image": "images/vea/saborizada_manzana_sin_gas_1_5_l_h2oh.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/872587-230-138?v=638864625789630000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Saborizada Limón Sin Gas 1,5 L H2oh",
+    "price": 2073.5,
+    "market": "lumina",
+    "category": "aguas",
+    "image": "images/vea/saborizada_limon_sin_gas_1_5_l_h2oh.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/822564-230-138?v=638508236846500000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral Eco De Los Andes Sin Gas 2 L",
+    "price": 2073.5,
+    "market": "lumina",
+    "category": "aguas",
+    "image": "images/vea/agua_mineral_eco_de_los_andes_sin_gas_2_l.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/816033-230-138?v=638467190629970000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Amargo Pomelo Rosado Tres Torres x 1,5 Lt.",
+    "price": 1370.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_pomelo_rosado_tres_torres_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000016000/16649.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Serrano Tres Torres Pet x 1,5 lt.",
+    "price": 1370.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_serrano_tres_torres_pet_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000000/534.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Blanco Tres Torres Pet x 1,5 lt.",
+    "price": 1370.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_blanco_tres_torres_pet_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000000/535.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Tres Torres Limón Pet x 1,5 lt.",
+    "price": 1370.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_tres_torres_limon_pet_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1710.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Dr. Lemon Vodka s/ Tacc x 275 cc.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/dr_lemon_vodka_s_tacc_x_275_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000012000/12488.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Naranja Lata Mirinda x 354 cc.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/gaseosa_naranja_lata_mirinda_x_354_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3359.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Serrano La Anónima x 1,5 Lt.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_serrano_la_anonima_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29696.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Pomelo Rosado La Anónima x 1,5 Lt.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_pomelo_rosado_la_anonima_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29699.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Cordillerano La Anónima x 1,5 Lt.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_cordillerano_la_anonima_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29697.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Citrus La Anónima x 1,5 Lt.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_citrus_la_anonima_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29698.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

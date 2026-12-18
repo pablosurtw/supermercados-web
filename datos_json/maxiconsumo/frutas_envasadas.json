@@ -1,0 +1,65 @@
+[
+  {
+    "name": "DURAZNO MAROLIO MITAD 820 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/durazno_marolio_mitad_820_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/5/3/5363_174244294067db91bc3ea2c8.06872977.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "DURAZNO MOLTO MITADES 820 GR",
+    "price": 3099.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/durazno_molto_mitades_820_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/4/3/4355_174244293967db91bba25894.48622754.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "COCTEL DE FRUTAS MOLTO 4 FRUTAS 820 GR",
+    "price": 3499.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/coctel_de_frutas_molto_4_frutas_820_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20187_174244294967db91c5911c71.76637046.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ANANA GENTLEMAN 850 GR",
+    "price": 5399.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/anana_gentleman_850_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/5/7/576.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ANANA MOLTO RODAJA 565 GR",
+    "price": 5699.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/anana_molto_rodaja_565_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/18739_174175115767d103752f0e82.98153536.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREZAS DULCOR ALMIBAR 200 GR",
+    "price": 6299.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/cerezas_dulcor_almibar_200_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15591.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREZAS DULCOR ALMIBAR 410 GR",
+    "price": 10399.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/cerezas_dulcor_almibar_410_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/1/21100.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

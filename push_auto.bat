@@ -4,8 +4,8 @@ setlocal
 :loop
 echo [%date% %time%] Iniciando actualizacion automatica...
 
-echo [1/4] Actualizando datos de los supermercados...
-python process_data.py
+echo [1/4] Ejecutando scraper unificado (JSON + WebP)...
+python scraper.py
 
 echo [2/4] Agregando archivos a Git...
 git add .
@@ -21,7 +21,6 @@ echo [%date% %time%] === ACTUALIZACION COMPLETADA ===
 echo Esperando 12 horas para la proxima actualizacion (puedes cerrar esta ventana)...
 echo.
 
-:: Esperamos 43200 segundos (12 horas)
 timeout /t 43200 /nobreak
 
 goto loop

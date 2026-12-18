@@ -1,0 +1,92 @@
+[
+  {
+    "name": "ALIMENTO PARA ANIMALES PEDIGREE DENTA STIX RAZAS MEDIANAS",
+    "price": 889.89,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_animales_pedigree_denta_stix_razas_medianas.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25781.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS PETS CLASS PERRO ADULTOS CARNE 100 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_pets_class_perro_adultos_carne_100_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28794_1763005522691554520c7c24.05284008.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS PETS CLASS CACHORROS POLLO Y LECHE 85 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_pets_class_cachorros_pollo_y_leche_85_g.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28795_176300552269155452032268.91739222.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS PETS CLASS ADULTOS POLLO 100 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_pets_class_adultos_pollo_100_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28796_176300552169155451ede2f1.84907029.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA ANIMALES PEDIGREE POUCH RAZAS PEQUEÑAS CARNE 100 gr",
+    "price": 1199.9,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_animales_pedigree_pouch_razas_pequenas_carne_1.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26316.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA ANIMALES PEDIGREE POUCH RAZAS PEQUEÑAS POLLO 100 gr",
+    "price": 1199.9,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_animales_pedigree_pouch_razas_pequenas_pollo_1.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26317.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS PEDIGREE POUCH CARNE ADULTO 100 GR",
+    "price": 1199.9,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_pedigree_pouch_carne_adulto_100_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23080.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS PEDIGREE POUCH CACHORRO 85 GR",
+    "price": 1199.9,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_pedigree_pouch_cachorro_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23081.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS DOG CHOW ADULTOS ALTO EN PROTEINAS 85 GR",
+    "price": 1499.9,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_dog_chow_adultos_alto_en_proteinas_85_g.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28348_17854689106a6c17eedfc673.36032773.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS PETS CLASS PALITOS FORTIFICADOS 10 UN",
+    "price": 1999.9,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_pets_class_palitos_fortificados_10_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28805_17628327626912b17a7b76e9.18757609.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

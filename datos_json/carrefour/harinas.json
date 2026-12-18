@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Harina de trigo Bulnez 000 1 kg",
+    "price": 949.0,
+    "market": "zenith",
+    "category": "harinas",
+    "image": "images/carrefour/harina_de_trigo_bulnez_000_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/570318-170-170?v=638627989314170000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Harina de Trigo 000 Caserita x 1 kg",
+    "price": 1100.0,
+    "market": "zenith",
+    "category": "harinas",
+    "image": "images/carrefour/harina_de_trigo_000_caserita_x_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/892479-170-170?v=639173023868600000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Harina de trigo Morixe 000 1 kg.",
+    "price": 1109.0,
+    "market": "zenith",
+    "category": "harinas",
+    "image": "images/carrefour/harina_de_trigo_morixe_000_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/892382-170-170?v=639172391650470000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Harina de trigo 0000 Bulnez 1 kg.",
+    "price": 1290.0,
+    "market": "zenith",
+    "category": "harinas",
+    "image": "images/carrefour/harina_de_trigo_0000_bulnez_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/604003-170-170?v=638701514078030000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Harina leudante Bulnez 1 kg",
+    "price": 1319.5,
+    "market": "zenith",
+    "category": "harinas",
+    "image": "images/carrefour/harina_leudante_bulnez_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/613526-170-170?v=638733454790500000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Harina de trigo 0000 Chacabuco 1 kg.",
+    "price": 1400.0,
+    "market": "zenith",
+    "category": "harinas",
+    "image": "images/carrefour/harina_de_trigo_0000_chacabuco_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/892499-170-170?v=639173040607400000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Harina de trigo Pureza 0000 1 kg.",
+    "price": 1700.0,
+    "market": "zenith",
+    "category": "harinas",
+    "image": "images/carrefour/harina_de_trigo_pureza_0000_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/892396-170-170?v=639172398354670000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Harina leudante Chacabuco 1 kg",
+    "price": 1700.0,
+    "market": "zenith",
+    "category": "harinas",
+    "image": "images/carrefour/harina_leudante_chacabuco_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/892505-170-170?v=639173043959800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Harina integral fina Chacabuco 1 kg.",
+    "price": 1900.0,
+    "market": "zenith",
+    "category": "harinas",
+    "image": "images/carrefour/harina_integral_fina_chacabuco_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/893678-170-170?v=639174101621730000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Avena instantanea Morixe 400 g.",
+    "price": 2195.0,
+    "market": "zenith",
+    "category": "harinas",
+    "image": "images/carrefour/avena_instantanea_morixe_400_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/893572-170-170?v=639174065230230000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  }
+]

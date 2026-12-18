@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Copos De Maíz Granix Tradicionales 160 G",
+    "price": 1749.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/copos_de_maiz_granix_tradicionales_160_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/206441-230-230?v=639130843707300000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereales Naturitos Granix Sabor Dulce De Leche 90 G",
+    "price": 2249.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/cereales_naturitos_granix_sabor_dulce_de_leche_90_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/325523-230-230?v=638530365677100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal Check Anillos De Colores Frutal 200 G",
+    "price": 2289.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/cereal_check_anillos_de_colores_frutal_200_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307069-230-230?v=638841300042500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal Azucarado Skarchitos 240 Gr",
+    "price": 2299.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/cereal_azucarado_skarchitos_240_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/304044-230-230?v=638334237727170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal Bolitas Check Chocolate 200 G",
+    "price": 2319.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/cereal_bolitas_check_chocolate_200_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307063-230-230?v=638361885896300000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Barra Proteica Integra De Pasta De Maní Y Arándanos 43 G",
+    "price": 2509.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/barra_proteica_integra_de_pasta_de_mani_y_arandanos_43_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/342374-230-230?v=638697043020230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Copos De Cereal Granix 400 Gr",
+    "price": 3299.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/copos_de_cereal_granix_400_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/300707-230-230?v=638307669743470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal Avena Y Trigo Con Frutilla Granix 180 Gr",
+    "price": 3399.0,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/cereal_avena_y_trigo_con_frutilla_granix_180_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/164302-230-230?v=637835135365130000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Granola Kos Berries 400g",
+    "price": 4124.25,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/granola_kos_berries_400g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/389136-230-230?v=639198986599830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Granola Kos Energética 400g",
+    "price": 4124.25,
+    "market": "terra",
+    "category": "cereales",
+    "image": "images/changomas/granola_kos_energetica_400g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/389134-230-230?v=639198986512800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

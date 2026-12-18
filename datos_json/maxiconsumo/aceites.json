@@ -1,0 +1,92 @@
+[
+  {
+    "name": "ACEITE MAROLIO MEZCLA 900 CC",
+    "price": 2299.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_marolio_mezcla_900_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/3/0/304_174244293867db91ba4f5e08.35908608.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE COCINERO MEZCLA 900 CC",
+    "price": 2699.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_cocinero_mezcla_900_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/2/12096.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE MAROLIO GIRASOL 900 CC",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_marolio_girasol_900_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/3/2/328_174244293867db91ba60f9b1.81183213.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE LEGITIMO GIRASOL 900 CC",
+    "price": 3099.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_legitimo_girasol_900_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/5/3/531.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE CANUELAS GIRASOL 900 CC",
+    "price": 3149.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_canuelas_girasol_900_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/1/218.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE MOLTO MANTECA AEROSOL 120 CC",
+    "price": 3299.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_molto_manteca_aerosol_120_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23498_174244295367db91c99ab333.01162083.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE FRITOLIM AERO CLASIC 120 cc",
+    "price": 3499.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_fritolim_aero_clasic_120_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/7/2/72.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE NATURA AEROSOL 120 CC",
+    "price": 3699.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_natura_aerosol_120_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/187.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE MAROLIO MEZCLA PVC 1,5 LT",
+    "price": 3799.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_marolio_mezcla_pvc_1_5_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/0/10.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE MAZOLA ROCIO VEGETAL MAIZ 120 CC",
+    "price": 4049.89,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_mazola_rocio_vegetal_maiz_120_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/3/1310.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

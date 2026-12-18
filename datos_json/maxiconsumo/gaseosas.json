@@ -1,0 +1,92 @@
+[
+  {
+    "name": "GASEOSA FANTA NARANJA ZERO 354 CC",
+    "price": 1499.89,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_fanta_naranja_zero_354_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/3/3/3393_17824449116a3df36fc70e09.80981119.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA COCA COLA ZERO 354 CC",
+    "price": 1499.89,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_coca_cola_zero_354_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25287_174650406568198981434ba4.49287078.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA SPRITE LATA 354 CC",
+    "price": 1499.9,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_sprite_lata_354_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/3/3/3390_17465040766819898c0c82d6.29878370.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA COCA COLA 600 CC",
+    "price": 1599.9,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_coca_cola_600_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/7/8/7830_17827908156a433a9f590723.27966582.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA COCA COLA ZERO 600 CC",
+    "price": 1599.9,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_coca_cola_zero_600_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15412_17867652056a7fdf95c3c9b9.07613959.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA FANTA NARANJA 600 CC",
+    "price": 1599.9,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_fanta_naranja_600_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20314_1754971240689abc68ddac16.47749367.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA CUNNINGTON CLASICA COLA 2.25 LT",
+    "price": 1899.89,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_cunnington_clasica_cola_2_25_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17513_1745380540680864bc5dbfe2.63604045.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA CUNNINGTON CLASICA LIMA LIMON 2.25 LT",
+    "price": 1899.89,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_cunnington_clasica_lima_limon_2_25_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17514_1745380540680864bc68b6b3.58495851.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA CUNNINGTON CLASICA POMELO 2.25 LT",
+    "price": 1899.89,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_cunnington_clasica_pomelo_2_25_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17515_1745380540680864bc72a294.91468896.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA CUNNINGTON CLASICA TONICA 2.25 LT",
+    "price": 1899.89,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_cunnington_clasica_tonica_2_25_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17516_1745380540680864bc7be558.32651726.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

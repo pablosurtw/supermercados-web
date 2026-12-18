@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Agua Mineral Sin Gas Check 2 L",
+    "price": 1279.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_mineral_sin_gas_check_2_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307156-230-230?v=638361993819300000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Soda Ivess 2,25 L",
+    "price": 1599.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/soda_ivess_2_25_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/326219-230-230?v=638536521988900000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineralizada Cellier 2 Lts",
+    "price": 1639.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_mineralizada_cellier_2_lts.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/172778-230-230?v=637835147076200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Sin Gas Pureza Vital Nestle Pureza Vital 2.25cc",
+    "price": 1699.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_sin_gas_pureza_vital_nestle_pureza_vital_2_25cc.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/177061-230-230?v=637835154217330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Soda Ivess 1.75l",
+    "price": 1799.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/soda_ivess_1_75l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388504-230-230?v=639191270565500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sifón De Soda Check 2 L",
+    "price": 1869.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/sifon_de_soda_check_2_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307154-230-230?v=638361993813200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Silva Bajo En Sodio 5 L",
+    "price": 2099.3,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_silva_bajo_en_sodio_5_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/384639-230-230?v=639135888329230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral Sin Gas Villa Del Sur 2.25l",
+    "price": 2199.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_mineral_sin_gas_villa_del_sur_2_25l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/393219-230-230?v=639257653454600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral Villavicencio Sin Gas 2 L",
+    "price": 2499.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_mineral_villavicencio_sin_gas_2_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392900-230-230?v=639252546163570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Saborizada Levite Pomelo 2.25l",
+    "price": 3199.0,
+    "market": "terra",
+    "category": "aguas",
+    "image": "images/changomas/agua_saborizada_levite_pomelo_2_25l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/320806-230-230?v=638490837770200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Cerveza Lager República Artesanal en lata 473 ml",
+    "price": 1500.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/cerveza_lager_republica_artesanal_en_lata_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/795841-170-170?v=639051430046000000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Cerveza Honey República Artesanal en lata 473 ml",
+    "price": 1500.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/cerveza_honey_republica_artesanal_en_lata_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/795842-170-170?v=639051430171430000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Cerveza blanca Quilmes Bajo cero en lata 473 ml",
+    "price": 1749.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/cerveza_blanca_quilmes_bajo_cero_en_lata_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/794065-170-170?v=639046435614430000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Cerveza negra Quilmes Stout 473 ml",
+    "price": 2100.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/cerveza_negra_quilmes_stout_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/793988-170-170?v=639046367251100000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Cerveza rubia Budweiser 473 ml",
+    "price": 2316.75,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/cerveza_rubia_budweiser_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/794071-170-170?v=639046438987430000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Cerveza rubia Andes Origen 473 ml",
+    "price": 2640.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/cerveza_rubia_andes_origen_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/794067-170-170?v=639046436106330000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Cerveza blanca Brahma en lata 710 ml",
+    "price": 2799.33,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/cerveza_blanca_brahma_en_lata_710_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/794064-170-170?v=639046435342830000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Cerveza roja Andes 473 ml",
+    "price": 2808.75,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/cerveza_roja_andes_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/794066-170-170?v=639046435881900000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Cerveza rubia Andes Origen Ipa 473 ml",
+    "price": 2808.75,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/cerveza_rubia_andes_origen_ipa_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/794005-170-170?v=639046410144470000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Cerveza blanca Stella Artois 473 ml",
+    "price": 3216.75,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/cerveza_blanca_stella_artois_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/794027-170-170?v=639046422636500000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  }
+]

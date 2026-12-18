@@ -1,0 +1,92 @@
+[
+  {
+    "name": "ARROZ EL DIQUE \"0000\" 500 GR",
+    "price": 759.9,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_el_dique_0000_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17512_174244294467db91c07a1636.41535050.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ CAÑUELAS LARGO FINO 500 GR",
+    "price": 829.9,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_canuelas_largo_fino_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28757_175915836068daa058e21fa3.52005450.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ MAROLIO DOBLE 500 GR",
+    "price": 869.91,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_marolio_doble_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/9/19002_17465040726819898805d2a6.64871691.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ ALA LARGO 500 GR",
+    "price": 949.9,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_ala_largo_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/229.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ LUCCHETTI LARGO FINO 500 GR",
+    "price": 949.9,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_lucchetti_largo_fino_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/1/21118.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ MOLTO INTEGRAL 500 GR",
+    "price": 999.9,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_molto_integral_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/22072_174244295167db91c704e298.77233316.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ MOLTO LARGO FINO 500 GR",
+    "price": 999.9,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_molto_largo_fino_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/22074_174244295167db91c71f7dd3.85144172.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ LUCCHETTI PARBOIL 500 GR",
+    "price": 1049.91,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_lucchetti_parboil_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/222.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ MAROLIO PARBOLIZADO 500 GR",
+    "price": 1049.91,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_marolio_parbolizado_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/9/19030_174650407168198987e084d3.46294661.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ MOLTO DOBLE 500 GR",
+    "price": 1069.89,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_molto_doble_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/22070_174244295067db91c6dfc332.68338820.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

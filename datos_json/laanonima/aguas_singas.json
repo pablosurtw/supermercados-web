@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Agua Mineralizada Benedictino Sin Gas 500 Ml",
+    "price": 1350.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineralizada_benedictino_sin_gas_500_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000017000/17359.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral sin gas Bonaqua x 500 cc.",
+    "price": 1425.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_sin_gas_bonaqua_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000004000/4297.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral sin gas Cellier x 2 lt.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_sin_gas_cellier_x_2_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1028.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral s/Gas Alvura x 1,5 Lt.",
+    "price": 1850.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_s_gas_alvura_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000009000/9554.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineralizada Benedictino Sin Gas 1,5 Lt",
+    "price": 1875.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineralizada_benedictino_sin_gas_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26424.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral s/Gas Bonaqua x 1,5 Lt.",
+    "price": 1987.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_s_gas_bonaqua_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000008000/8091.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Nestlé Pureza Vital sin gas Botella 500cc x1",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_nestle_pureza_vital_sin_gas_botella_500cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000008000/8243.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua de Mesa Brio x 2 Lt.",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_de_mesa_brio_x_2_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29995.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral s/Gas Alvura x 2,25 Lt.",
+    "price": 2150.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_s_gas_alvura_x_2_25_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000009000/9553.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineralizada Benedictino Sin Gas 2,25 Lt",
+    "price": 2175.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineralizada_benedictino_sin_gas_2_25_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000017000/17360.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

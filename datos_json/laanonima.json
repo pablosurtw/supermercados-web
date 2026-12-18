@@ -1,0 +1,2345 @@
+[
+  {
+    "name": "Aceite Mezcla Siglo de Oro x 900 cc.",
+    "price": 3300.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_mezcla_siglo_de_oro_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1511.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite Mezcla Cocinero x 900 cc.",
+    "price": 3647.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_mezcla_cocinero_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3781.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite de Girasol Legitimo x 900 cc.",
+    "price": 4350.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_de_girasol_legitimo_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000019000/19262.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite de Girasol Cocinero x 900 cc.",
+    "price": 4650.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_de_girasol_cocinero_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1961.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite de Girasol Cañuelas x 900 cc.",
+    "price": 4650.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_de_girasol_canuelas_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000012000/12455.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rocio Vegetal sin Manteca con Harina Mama Cocina x 150 cc.",
+    "price": 4650.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/rocio_vegetal_sin_manteca_con_harina_mama_cocina_x_150_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000010000/10462.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite de Girasol Natura x 900 cc.",
+    "price": 4750.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_de_girasol_natura_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2943.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rocío Vegetal de Aceite Girasol Natura x 126 cc.",
+    "price": 4850.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/rocio_vegetal_de_aceite_girasol_natura_x_126_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000000/407.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite de Girasol Pureza x 900 cc.",
+    "price": 4850.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_de_girasol_pureza_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000011000/11390.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rocío Vegetal La Anónima x 120 g.",
+    "price": 5150.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/rocio_vegetal_la_anonima_x_120_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27404.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Palito Saludable Dentastix Raza Pequeña Pedigree x 1 Un.",
+    "price": 1000.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/palito_saludable_dentastix_raza_pequena_pedigree_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23706.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Palito Saludable Dentastix Raza Mediana Pedigree x 1 Un.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/palito_saludable_dentastix_raza_mediana_pedigree_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23709.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pouch Perro Adulto Pouch Pollo Pets Class x 100 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/pouch_perro_adulto_pouch_pollo_pets_class_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000020000/20415.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pouch Gatito Pollo y Leche Pets Class x 85 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/pouch_gatito_pollo_y_leche_pets_class_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23773.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento para Gato Pouch Frutos De Mar Pets Class x 85 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/alimento_para_gato_pouch_frutos_de_mar_pets_class_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23769.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pouch Gato Adulto Salmon Rosado Pets Class x 85 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/pouch_gato_adulto_salmon_rosado_pets_class_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23770.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pouch Perros Cachorros Pollo & Leche Pets Class x 85 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/pouch_perros_cachorros_pollo_leche_pets_class_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000020000/20414.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Tiritas Grill De Asado Dr. Zoo x 50 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/tiritas_grill_de_asado_dr_zoo_x_50_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30749.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Galletas Perro Sabores Surtidos Pets Class x 50 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/galletas_perro_sabores_surtidos_pets_class_x_50_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23776.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Galletas Perro Sabor Carne Asada Pets Class x 50 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/galletas_perro_sabor_carne_asada_pets_class_x_50_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23774.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Largo Fino 00000 Bolsa Vanguardia x 500 g.",
+    "price": 1050.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_largo_fino_00000_bolsa_vanguardia_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000022000/22008.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Parboilizado Bolsa Dos Hermanos x 500 g.",
+    "price": 1300.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_parboilizado_bolsa_dos_hermanos_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000018000/18514.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Largo Fino Maximo x 500 g.",
+    "price": 1350.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_largo_fino_maximo_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13241.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Integral Cañuelas x 500 g.",
+    "price": 1450.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_integral_canuelas_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23031.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Largo Fino Bolsa Lucchetti x 500 g.",
+    "price": 1500.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_largo_fino_bolsa_lucchetti_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000025000/25355.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Parboilizado Bolsa Lucchetti x 500 g.",
+    "price": 1650.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_parboilizado_bolsa_lucchetti_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000025000/25370.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Largo Fino 00000 Bolsa Vanguardia x 1 Kg.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_largo_fino_00000_bolsa_vanguardia_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000018000/18594.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Largo Fino Don Marcos x 1 Kg.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_largo_fino_don_marcos_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30482.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Parboil Cañuelas x 500 g.",
+    "price": 1750.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_parboil_canuelas_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000019000/19396.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Parboil Bolsa Gallo x 500 g.",
+    "price": 1824.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_parboil_bolsa_gallo_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26648.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineralizada Benedictino Sin Gas 500 Ml",
+    "price": 1350.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineralizada_benedictino_sin_gas_500_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000017000/17359.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral sin gas Bonaqua x 500 cc.",
+    "price": 1425.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_sin_gas_bonaqua_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000004000/4297.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral sin gas Cellier x 2 lt.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_sin_gas_cellier_x_2_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1028.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral s/Gas Alvura x 1,5 Lt.",
+    "price": 1850.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_s_gas_alvura_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000009000/9554.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineralizada Benedictino Sin Gas 1,5 Lt",
+    "price": 1875.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineralizada_benedictino_sin_gas_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26424.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral s/Gas Bonaqua x 1,5 Lt.",
+    "price": 1987.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_s_gas_bonaqua_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000008000/8091.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Nestlé Pureza Vital sin gas Botella 500cc x1",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_nestle_pureza_vital_sin_gas_botella_500cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000008000/8243.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua de Mesa Brio x 2 Lt.",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_de_mesa_brio_x_2_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29995.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineral s/Gas Alvura x 2,25 Lt.",
+    "price": 2150.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineral_s_gas_alvura_x_2_25_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000009000/9553.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Agua Mineralizada Benedictino Sin Gas 2,25 Lt",
+    "price": 2175.0,
+    "market": "aura",
+    "category": "aguas",
+    "image": "images/laanonima/agua_mineralizada_benedictino_sin_gas_2_25_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000017000/17360.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pulpa de Ciruela Desecada Pouch Zummy x 110 g.",
+    "price": 1650.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/pulpa_de_ciruela_desecada_pouch_zummy_x_110_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24750.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pulpa Mix Frutal Pouch Zummy x 110 g.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/pulpa_mix_frutal_pouch_zummy_x_110_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24749.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pulpa de Manzana Pouch Zummy x 110 g.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/pulpa_de_manzana_pouch_zummy_x_110_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24746.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pulpa de Pera Pouch Zummy x 110 g.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/pulpa_de_pera_pouch_zummy_x_110_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24747.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Formula Lactea LV Advanced Etapa 2 Sancor Bebe x 200 cc.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/formula_lactea_lv_advanced_etapa_2_sancor_bebe_x_200_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000037000/37683.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "NESTUM® Multicereal x 125gr",
+    "price": 3200.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/nestum_multicereal_x_125gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24939.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Fórmula Infantil Líquida Nutrilon Profutura 1 Brick 200 ml",
+    "price": 3700.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/formula_infantil_liquida_nutrilon_profutura_1_brick_200_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24497.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "NESTUM® sabor Banana x 225gr",
+    "price": 8600.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/nestum_sabor_banana_x_225gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24089.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "NESTUM® Trigo y Miel x 225gr",
+    "price": 8600.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/nestum_trigo_y_miel_x_225gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24091.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "NESTUM® Arroz x 225gr",
+    "price": 8600.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/nestum_arroz_x_225gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24092.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Palito Saludable Dentastix Raza Pequeña Pedigree x 1 Un.",
+    "price": 1000.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/palito_saludable_dentastix_raza_pequena_pedigree_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23706.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Palito Saludable Dentastix Raza Mediana Pedigree x 1 Un.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/palito_saludable_dentastix_raza_mediana_pedigree_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23709.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pouch Perro Adulto Pouch Pollo Pets Class x 100 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/pouch_perro_adulto_pouch_pollo_pets_class_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000020000/20415.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pouch Gatito Pollo y Leche Pets Class x 85 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/pouch_gatito_pollo_y_leche_pets_class_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23773.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento para Gato Pouch Frutos De Mar Pets Class x 85 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/alimento_para_gato_pouch_frutos_de_mar_pets_class_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23769.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pouch Gato Adulto Salmon Rosado Pets Class x 85 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/pouch_gato_adulto_salmon_rosado_pets_class_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23770.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pouch Perros Cachorros Pollo & Leche Pets Class x 85 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/pouch_perros_cachorros_pollo_leche_pets_class_x_85_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000020000/20414.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Tiritas Grill De Asado Dr. Zoo x 50 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/tiritas_grill_de_asado_dr_zoo_x_50_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30749.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Galletas Perro Sabores Surtidos Pets Class x 50 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/galletas_perro_sabores_surtidos_pets_class_x_50_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23776.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Galletas Perro Sabor Carne Asada Pets Class x 50 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "perros",
+    "image": "images/laanonima/galletas_perro_sabor_carne_asada_pets_class_x_50_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23774.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Tripa Gorda Envasada al Vacío Congelada Estancias La (Kg)",
+    "price": 3990.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Tendón Envasado al Vacío Congelado Estancias La (Kg)",
+    "price": 4800.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Carne Picada Envasado al Vacío Best x 500 g.",
+    "price": 7490.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/carne_picada_envasado_al_vacio_best_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1380.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Preparado para Medallones Estancias La x 500 g.",
+    "price": 7890.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/preparado_para_medallones_estancias_la_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26925.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Carne Picada E/V Estancias LA x 500 g.",
+    "price": 8990.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/carne_picada_e_v_estancias_la_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1382.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mondongo Envasado al Vacío Congelado Estancias La (Kg)",
+    "price": 8990.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Riñón Envasado al Vacío Congelado Estancias La (Kg)",
+    "price": 8990.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Chinchulín Envasado al Vacío Congelado Estancias La (Kg)",
+    "price": 9990.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Carne Picada M. E/V Estancias LA x 500 g.",
+    "price": 10590.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/carne_picada_m_e_v_estancias_la_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1381.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Asado C/hueso Congelado FB MEATS (Kg)",
+    "price": 11490.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Brahma Chopp Lata 473cc x1",
+    "price": 1982.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_brahma_chopp_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24917.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Lata Rubia Andes x 473 cc.",
+    "price": 2065.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_lata_rubia_andes_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13481.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Quilmes Hinchada Lata 473cc x1",
+    "price": 2150.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_quilmes_hinchada_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24916.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Andes Origen Rubia Lata 473cc x1",
+    "price": 2190.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_andes_origen_rubia_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000005000/5783.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Andes Origen Roja Lata 473cc x1",
+    "price": 2340.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_andes_origen_roja_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000005000/5881.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Andes Origen Negra Lata 473cc x1",
+    "price": 2340.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_andes_origen_negra_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000011000/11976.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Stella Artois 0.0% Lata 473cc x1",
+    "price": 2372.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_stella_artois_0_0_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000025000/25920.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Golden Cero Imperial x 473 cc.",
+    "price": 2550.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_golden_cero_imperial_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30908.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Tostada 0% x 330 cc.",
+    "price": 2625.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_tostada_0_x_330_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000039000/39506.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Grolsch Lata x 473 cc.",
+    "price": 2697.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_grolsch_lata_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000006000/6070.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Pomelo Rosado Tres Torres x 1,5 Lt.",
+    "price": 1370.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_pomelo_rosado_tres_torres_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000016000/16649.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Serrano Tres Torres Pet x 1,5 lt.",
+    "price": 1370.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_serrano_tres_torres_pet_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000000/534.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Blanco Tres Torres Pet x 1,5 lt.",
+    "price": 1370.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_blanco_tres_torres_pet_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000000/535.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Tres Torres Limón Pet x 1,5 lt.",
+    "price": 1370.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_tres_torres_limon_pet_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1710.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Dr. Lemon Vodka s/ Tacc x 275 cc.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/dr_lemon_vodka_s_tacc_x_275_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000012000/12488.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Naranja Lata Mirinda x 354 cc.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/gaseosa_naranja_lata_mirinda_x_354_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3359.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Serrano La Anónima x 1,5 Lt.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_serrano_la_anonima_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29696.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Pomelo Rosado La Anónima x 1,5 Lt.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_pomelo_rosado_la_anonima_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29699.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Cordillerano La Anónima x 1,5 Lt.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_cordillerano_la_anonima_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29697.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Amargo Citrus La Anónima x 1,5 Lt.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/amargo_citrus_la_anonima_x_1_5_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29698.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Frutillas Congeladas Karinat x 300 g.",
+    "price": 6200.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/frutillas_congeladas_karinat_x_300_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000012000/12681.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Frutillas Congeladas La Anónima x 300 g.",
+    "price": 6600.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/frutillas_congeladas_la_anonima_x_300_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30588.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Frutillas Enteras Congeladas Green Life x 400 g.",
+    "price": 8000.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/frutillas_enteras_congeladas_green_life_x_400_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26487.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mango Congelado en Cubos Biomac x 500 g.",
+    "price": 9250.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/mango_congelado_en_cubos_biomac_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000037000/37476.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mix Berries Congelados Karinat x 400 g.",
+    "price": 12750.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/mix_berries_congelados_karinat_x_400_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000012000/12682.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Frutilla Congelada Karinat x 1000 g.",
+    "price": 13850.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/frutilla_congelada_karinat_x_1000_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27376.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mix Berries Congelados Karinat x 1 Kg.",
+    "price": 23650.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/mix_berries_congelados_karinat_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000038000/38699.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Cola sin Azúcar Coca-Cola Lata x 220 cc.",
+    "price": 1500.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_cola_sin_azucar_coca_cola_lata_x_220_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000005000/5932.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Cola s/Azúcar Lata Coca Cola x 354 cc.",
+    "price": 1708.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_cola_s_azucar_lata_coca_cola_x_354_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000007000/7503.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Lima Limón s/Azúcar Lata Sprite x 354 cc.",
+    "price": 1708.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_lima_limon_s_azucar_lata_sprite_x_354_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000007000/7182.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Pepsi Black Lata 354cc x1",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_pepsi_black_lata_354cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000020/28.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Pepsi Black Botella 500cc x1",
+    "price": 1950.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_pepsi_black_botella_500cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000010000/10422.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Cola Diet Coca-Cola Zero Pet x 500 cc.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_cola_diet_coca_cola_zero_pet_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2613.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Cola Coca-Cola Light Pet x 500 cc.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_cola_coca_cola_light_pet_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000005000/5440.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Schweppes Pomelo Zero Pet x 500 cc.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_schweppes_pomelo_zero_pet_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000005000/5441.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Lima Limón sin Azúcar Sprite Pet x 500 cc.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_lima_limon_sin_azucar_sprite_pet_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3742.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Fanta Zero Naranja 500 Ml",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "gaseosas",
+    "image": "images/laanonima/gaseosa_fanta_zero_naranja_500_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2828.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones de Carne Vacuna Best x 2 un. 110 gr.",
+    "price": 1750.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallones_de_carne_vacuna_best_x_2_un_110_gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3261.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallonesde Carne Vacuna con Soja x 2 La Blanca x 112 g.",
+    "price": 1950.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallonesde_carne_vacuna_con_soja_x_2_la_blanca_x_112_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000037000/37578.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones Carne Vacuna con Soja x 2 Un. Tres Cruces x 110 g.",
+    "price": 1950.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallones_carne_vacuna_con_soja_x_2_un_tres_cruces_x_110_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29996.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones de Carne Vacuna Doble Swift x 2 un. 112 gr.",
+    "price": 2650.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallones_de_carne_vacuna_doble_swift_x_2_un_112_gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2559.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones Carne Vacuna Mega X2 U Swift x 160 g.",
+    "price": 3500.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallones_carne_vacuna_mega_x2_u_swift_x_160_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000028000/28389.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesa Carne Vacuna Finitas x 2 Un. Paty x 110 g.",
+    "price": 3800.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/hamburguesa_carne_vacuna_finitas_x_2_un_paty_x_110_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3221.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesas de Carne Vacuna La Anónima x 2 un. 110 gr.",
+    "price": 3900.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/hamburguesas_de_carne_vacuna_la_anonima_x_2_un_110_gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3166.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones de Carne Vacuna Best x 4 un. 276 gr.",
+    "price": 4750.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallones_de_carne_vacuna_best_x_4_un_276_gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3165.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones de Carne Vacuna x 4 Un. Barfy x 276 g.",
+    "price": 4850.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallones_de_carne_vacuna_x_4_un_barfy_x_276_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29901.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesa de Carne Vacuna Clásica Doble Plus Swift x 2 un. 160 gr.",
+    "price": 4950.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/hamburguesa_de_carne_vacuna_clasica_doble_plus_swift_x_2_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000000/898.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Isotónica Powerade Uva 500 Ml",
+    "price": 1657.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_isotonica_powerade_uva_500_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24676.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Isotónica Powerade Frutas Tropicales 500 Ml",
+    "price": 1917.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_isotonica_powerade_frutas_tropicales_500_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2806.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Isotónica Powerade Mountain Blast 500 Ml",
+    "price": 1917.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_isotonica_powerade_mountain_blast_500_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2679.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Powerade Naranja x 500 cc.",
+    "price": 1917.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_powerade_naranja_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3896.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Mountain Blast Zero Powerade x 500 cc.",
+    "price": 1917.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_mountain_blast_zero_powerade_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000042000/42414.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Fresh Blue Full Sport x 500 cc.",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_fresh_blue_full_sport_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30441.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida de Moras Pet Gatorade Sin Azúcar x 400 cc.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/bebida_de_moras_pet_gatorade_sin_azucar_x_400_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000031000/31332.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Energizante Speed x 250 cc.",
+    "price": 2400.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/energizante_speed_x_250_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2663.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Energizante Ultra Strawberry Dreams Monster x 473cc",
+    "price": 2533.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_energizante_ultra_strawberry_dreams_monster_x_473cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000042000/42622.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Energizante Monster Peachy Keen 473 Ml",
+    "price": 2533.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_energizante_monster_peachy_keen_473_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000033000/33922.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Láctea Frutilla Tetra La Serenísima x 200 cc.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/bebida_lactea_frutilla_tetra_la_serenisima_x_200_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26631.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Láctea Vainilla Tetra La Serenísima x 200 cc.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/bebida_lactea_vainilla_tetra_la_serenisima_x_200_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26630.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche LV Entera Clásica Fortificada c/ Vitamina 3% La Serenísima x 200 cc.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_lv_entera_clasica_fortificada_c_vitamina_3_la_serenisi.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000014000/14529.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Larga Vida Parcialmente Descremado 3% Las Tres Niñas x 200 cc.",
+    "price": 1600.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_larga_vida_parcialmente_descremado_3_las_tres_ninas_x.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40613.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche chocolatada Cindor 200 ml",
+    "price": 1625.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_chocolatada_cindor_200_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23154.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche chocolatada La Serenísima clásica 200 ml",
+    "price": 1650.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_chocolatada_la_serenisima_clasica_200_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000025000/25969.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Larga Vida con Proteina Latte Caramel Ilolay x 200 cc.",
+    "price": 1850.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_larga_vida_con_proteina_latte_caramel_ilolay_x_200_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40792.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Parcialmente Descremada Liviana 1 % La Serenísima x 1 Lt.",
+    "price": 1899.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_parcialmente_descremada_liviana_1_la_serenisima_x_1_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27577.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Entera Clásica 3 % La Serenísima x 1 Lt.",
+    "price": 1899.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_entera_clasica_3_la_serenisima_x_1_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27579.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Parcialmente Descremada Clásica Liviana 2 % La Serenísima x 1 Lt.",
+    "price": 1899.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_parcialmente_descremada_clasica_liviana_2_la_serenisim.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27578.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cuarto Trasero Congelado Iqf San Sebastian (Kg)",
+    "price": 3550.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pollo Congelado San Sebastian (Kg)",
+    "price": 3890.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alas Enteras 405(P) La Anonima (Kg)",
+    "price": 4140.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pollo Fresco Pollolin (Kg)",
+    "price": 4590.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/pollo_fresco_pollolin_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2324.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pollo Fresco La Anónima (Kg)",
+    "price": 4590.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/pollo_fresco_la_anonima_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2330.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cuarto Trasero de Pollo La Anónima (Kg)",
+    "price": 5490.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/cuarto_trasero_de_pollo_la_anonima_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1624.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Muslo Congelado Iqf San Sebastian (Kg)",
+    "price": 6100.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Muslo de Pollo La Anónima (Kg)",
+    "price": 6190.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/muslo_de_pollo_la_anonima_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1644.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "PataMuslo de Pollo La Anónima (Kg)",
+    "price": 6890.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/patamuslo_de_pollo_la_anonima_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1627.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pollo Refrigerado Bandeja Pollolin (Kg)",
+    "price": 6990.0,
+    "market": "aura",
+    "category": "carnes",
+    "image": "images/laanonima/pollo_refrigerado_bandeja_pollolin_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26796.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aderezo Rallado Sabor Queso Best x 40 g.",
+    "price": 820.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/aderezo_rallado_sabor_queso_best_x_40_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29196.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aderezo Rallado Sabor Queso Best x 100 g.",
+    "price": 1950.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/aderezo_rallado_sabor_queso_best_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29197.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Rallado Reggianito La Serenísima x 35 g.",
+    "price": 2100.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_rallado_reggianito_la_serenisima_x_35_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000014000/14083.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Rallado Tregar x 40 g.",
+    "price": 2450.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_rallado_tregar_x_40_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1318.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Rallado Milkaut x 40 g.",
+    "price": 2450.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_rallado_milkaut_x_40_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000007000/7352.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aderezo a Base De Queso La Quesera x 100 g.",
+    "price": 2650.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/aderezo_a_base_de_queso_la_quesera_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000037000/37503.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Rallado La Paulina x 40 g.",
+    "price": 3050.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_rallado_la_paulina_x_40_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3612.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Danbo Feteado P.Cheese / La x 200 g.",
+    "price": 3290.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_danbo_feteado_p_cheese_la_x_200_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13452.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Provolone En Fetas x 8 Un. Tonadita x 120 g.",
+    "price": 3400.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_provolone_en_fetas_x_8_un_tonadita_x_120_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29370.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso en Hebras Mini La Paulina x 80 g.",
+    "price": 3750.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/queso_en_hebras_mini_la_paulina_x_80_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000028000/28432.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal Bolitas de Chocolate Julicroc x 150 g.",
+    "price": 1350.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/cereal_bolitas_de_chocolate_julicroc_x_150_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000020000/20916.jpg",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Cereal Aritos Frutados Julicroc x 150 g.",
+    "price": 1350.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/cereal_aritos_frutados_julicroc_x_150_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000020000/20917.jpg",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Disco de Arroz sin Sal sin Tacc Grandiet x 100 g.",
+    "price": 1450.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/disco_de_arroz_sin_sal_sin_tacc_grandiet_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000038000/38701.jpg",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Premezcla para Rallado Vegano Natural Pop x 100 g.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/premezcla_para_rallado_vegano_natural_pop_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000038000/38008.jpg",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Premezcla para Faina sin Tacc Natural Pop x 210g.",
+    "price": 1800.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/premezcla_para_faina_sin_tacc_natural_pop_x_210g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000038000/38005.jpg",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Chips de Batata Frita Nuestros Sabores x 80 g.",
+    "price": 1900.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/chips_de_batata_frita_nuestros_sabores_x_80_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24571.jpg",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Papas Fritas Sabor Cheddar Julicroc x 70 g.",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/papas_fritas_sabor_cheddar_julicroc_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000020000/20915.jpg",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Almohaditas Rellena de Avellana sin Tacc Snuks x 90 g.",
+    "price": 2150.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/almohaditas_rellena_de_avellana_sin_tacc_snuks_x_90_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29135.jpg",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Almohaditas Rellena de Frutilla sin Tacc Snuks x 90 g.",
+    "price": 2150.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/almohaditas_rellena_de_frutilla_sin_tacc_snuks_x_90_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29134.jpg",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Barrita Vegana Brownie Laddu Bar x 30 g.",
+    "price": 2200.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/barrita_vegana_brownie_laddu_bar_x_30_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26321.jpg",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Antitranspirante Barra V8 Rexona x 53 g.",
+    "price": 5100.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/antitranspirante_barra_v8_rexona_x_53_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40229.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Antitranspirante Crema Serum Reparación Diaria Dove x 50 g.",
+    "price": 6900.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/antitranspirante_crema_serum_reparacion_diaria_dove_x_50_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40226.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Antitranspirante Barra Active Emotion Rexona x 53 g.",
+    "price": 7300.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/antitranspirante_barra_active_emotion_rexona_x_53_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40227.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Antitranspirante Barra Powder Rexona x 53 g.",
+    "price": 7300.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/antitranspirante_barra_powder_rexona_x_53_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40228.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Antitranspirante Barra Comfort Protection Dove Men x 53 g.",
+    "price": 9450.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/antitranspirante_barra_comfort_protection_dove_men_x_53_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40230.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Traje de Baño Descartable Voy al Agua G/Xg Babysec x 8 Un.",
+    "price": 10800.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/traje_de_bano_descartable_voy_al_agua_g_xg_babysec_x_8_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000043000/43657.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pañales Babysec Super Premium Recien Nacido 20 Un.",
+    "price": 15500.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/panales_babysec_super_premium_recien_nacido_20_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000028000/28978.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Traje de Baño Descremado Splashers P-M Pampers x 12 un.",
+    "price": 16350.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/traje_de_bano_descremado_splashers_p_m_pampers_x_12_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000016000/16433.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Traje Baño M Little Swimm Huggies x 11 un.",
+    "price": 16650.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/traje_bano_m_little_swimm_huggies_x_11_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13032.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pañal XXXG Babydry Pampers x 14 Un.",
+    "price": 17850.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/panal_xxxg_babydry_pampers_x_14_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40234.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Maíz Inflado Dulce Capullitos Flor x 80 g.",
+    "price": 820.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/maiz_inflado_dulce_capullitos_flor_x_80_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2600.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Trigo Inflado Dulce Capullitos Flor x 80 g.",
+    "price": 860.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/trigo_inflado_dulce_capullitos_flor_x_80_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3807.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Inflado Dulce Capullitos Flor x 80 g.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/arroz_inflado_dulce_capullitos_flor_x_80_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3808.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereales sabor Chocolate Tortuga Formis x 145 g.",
+    "price": 1325.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/cereales_sabor_chocolate_tortuga_formis_x_145_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27348.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Barra de Cereal Almendras y Maní Cereal Mix x 33 g.",
+    "price": 1450.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/barra_de_cereal_almendras_y_mani_cereal_mix_x_33_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000028000/28590.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Maíz Inflado Acaramelado Egran con Maní x 80 g.",
+    "price": 1500.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/maiz_inflado_acaramelado_egran_con_mani_x_80_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000004000/4259.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal en Barra con Chocolate Pasion Cereal Mix x 26 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/cereal_en_barra_con_chocolate_pasion_cereal_mix_x_26_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000037000/37565.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal en Barra Proteína Cereal Mix Yogur Frutilla y Frutos Rojos x 26 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/cereal_en_barra_proteina_cereal_mix_yogur_frutilla_y_frutos.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1695.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cereal en barra light Yogur Frutilla Cereal Mix x 26 g.",
+    "price": 1600.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/cereal_en_barra_light_yogur_frutilla_cereal_mix_x_26_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000006000/6583.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Avena Instántanea Mix Manzana Granix x 60 g.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "cereales",
+    "image": "images/laanonima/avena_instantanea_mix_manzana_granix_x_60_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000038000/38022.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Polvo para preparar Salsa Blanca Dos Anclas x 40 g.",
+    "price": 875.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/polvo_para_preparar_salsa_blanca_dos_anclas_x_40_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000007000/7726.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Ajo en Polvo Deshidratado Dos Anclas x 20 g.",
+    "price": 1438.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/ajo_en_polvo_deshidratado_dos_anclas_x_20_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000018000/18334.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Entrefina Paquete Dos Anclas x 500 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/sal_entrefina_paquete_dos_anclas_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30388.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Gruesa Paquete Dos Anclas x 500 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/sal_gruesa_paquete_dos_anclas_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30387.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Condimento para Pizza Dos Anclas x 25 g.",
+    "price": 1563.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/condimento_para_pizza_dos_anclas_x_25_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000006000/6918.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Gruesa Dos Anclas Estuche x 500 g.",
+    "price": 1600.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/sal_gruesa_dos_anclas_estuche_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3639.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Oregano Doy Pack Dos Anclas x 25 g.",
+    "price": 1625.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/oregano_doy_pack_dos_anclas_x_25_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000037000/37606.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Fina Paquete Dos Anclas x 500 g.",
+    "price": 1643.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/sal_fina_paquete_dos_anclas_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27748.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Entrefina Parrillera Dos Anclas Estuche x 500 g.",
+    "price": 1750.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/sal_entrefina_parrillera_dos_anclas_estuche_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2411.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Perejil Deshidratado Dos Anclas x 25 g.",
+    "price": 2000.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/perejil_deshidratado_dos_anclas_x_25_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000018000/18592.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leberwurst Cagnoli x 150 g.",
+    "price": 1890.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/leberwurst_cagnoli_x_150_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1412.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pate de Jamón Bocatti x 90 g.",
+    "price": 2100.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/pate_de_jamon_bocatti_x_90_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3753.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Paté Panceta Ahumada Bocatti x 90 g.",
+    "price": 2150.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/pate_panceta_ahumada_bocatti_x_90_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3752.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mortadela con Pistacho Bocatti x 70 g.",
+    "price": 2750.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/mortadela_con_pistacho_bocatti_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27467.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Lomo al Horno Feteado Var.Log5 Bocatti x 70 g.",
+    "price": 2850.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/lomo_al_horno_feteado_var_log5_bocatti_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000007000/7185.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salame Milán Feteado Var.Log.5 Bocatti x 70 g.",
+    "price": 2850.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/salame_milan_feteado_var_log_5_bocatti_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000007000/7184.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichón Primavera Feteado Zur Linde x 200 g.",
+    "price": 3100.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/salchichon_primavera_feteado_zur_linde_x_200_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3068.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichón con Jamón Feteado Zur Linde x 200 g.",
+    "price": 3100.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/salchichon_con_jamon_feteado_zur_linde_x_200_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3065.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leberwurst Cabaña Argentina x 200 g.",
+    "price": 3200.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/leberwurst_cabana_argentina_x_200_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000010000/10460.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mortadela Mini Cagnoli x 300 g.",
+    "price": 3290.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/mortadela_mini_cagnoli_x_300_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000010000/10942.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Servilletas Papel Hoja Simple 32,3 cm x 30 cm Felpita x 70 Un.",
+    "price": 1750.0,
+    "market": "aura",
+    "category": "papeles",
+    "image": "images/laanonima/servilletas_papel_hoja_simple_32_3_cm_x_30_cm_felpita_x_70_u.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26302.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Servilletas Papel 33X33 Elegante x 80 un.",
+    "price": 1950.0,
+    "market": "aura",
+    "category": "papeles",
+    "image": "images/laanonima/servilletas_papel_33x33_elegante_x_80_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000007000/7408.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Servilletas de Papel Disney Felpita Disney x 70 un.",
+    "price": 1950.0,
+    "market": "aura",
+    "category": "papeles",
+    "image": "images/laanonima/servilletas_de_papel_disney_felpita_disney_x_70_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000009000/9260.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Hoja Simple Best 4 x 30 metros",
+    "price": 2000.0,
+    "market": "aura",
+    "category": "papeles",
+    "image": "images/laanonima/papel_higienico_hoja_simple_best_4_x_30_metros.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2955.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rollo Cocina Best 3 x 50 paños x 3 un.",
+    "price": 2100.0,
+    "market": "aura",
+    "category": "papeles",
+    "image": "images/laanonima/rollo_cocina_best_3_x_50_panos_x_3_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2959.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bolsas para Residuos Best 45x55cm x 20 un.",
+    "price": 2100.0,
+    "market": "aura",
+    "category": "papeles",
+    "image": "images/laanonima/bolsas_para_residuos_best_45x55cm_x_20_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1278.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Servilletas Papel Tissue La Anónima Decoradas 32cmx30cm x 70 un.",
+    "price": 2143.0,
+    "market": "aura",
+    "category": "papeles",
+    "image": "images/laanonima/servilletas_papel_tissue_la_anonima_decoradas_32cmx30cm_x_70.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000005000/5120.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rollo Cocina Blanco Elegante 50 paños x 3 un.",
+    "price": 2250.0,
+    "market": "aura",
+    "category": "papeles",
+    "image": "images/laanonima/rollo_cocina_blanco_elegante_50_panos_x_3_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3739.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Servilletas La Anónima x 80 un.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "papeles",
+    "image": "images/laanonima/servilletas_la_anonima_x_80_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2502.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bolsa para Residuos Rollo Task 45x60cm x 20 un.",
+    "price": 2372.0,
+    "market": "aura",
+    "category": "papeles",
+    "image": "images/laanonima/bolsa_para_residuos_rollo_task_45x60cm_x_20_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000000/771.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Guantes de Látex Patito Chico x 1 un.",
+    "price": 100.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/guantes_de_latex_patito_chico_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000000/329.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Fibra Esponja con Cuadraditos Best x 1 un.",
+    "price": 680.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/fibra_esponja_con_cuadraditos_best_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3711.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Fibra Esponja Lisita Best x 1 un.",
+    "price": 790.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/fibra_esponja_lisita_best_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2490.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Fibra Esponja Best Extra Delgada x 1 un.",
+    "price": 950.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/fibra_esponja_best_extra_delgada_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3668.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Go Bio Multiuso La Gauchita x 1 un.",
+    "price": 1050.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/esponja_go_bio_multiuso_la_gauchita_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1362.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jabón en Pan Blanco Best x 1 un. x 200 g.",
+    "price": 1100.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/jabon_en_pan_blanco_best_x_1_un_x_200_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3133.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja de Acero Best x 2 un.",
+    "price": 1150.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/esponja_de_acero_best_x_2_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3714.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Fibra Esponja Go Power La Gauchita x 1 un.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/fibra_esponja_go_power_la_gauchita_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1361.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rejilla Blanca Best Americana 38x43cm x 1 un.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/rejilla_blanca_best_americana_38x43cm_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2983.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Fibra Esponja Suave Best No raya x 1 un.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/fibra_esponja_suave_best_no_raya_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3870.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina de Trigo 000 Morixe x 1 Kg.",
+    "price": 1050.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_000_morixe_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2045.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 000 Victoria x 1Kg.",
+    "price": 1050.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina de Trigo Tipo 000 Best x 1 Kg.",
+    "price": 1100.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_tipo_000_best_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30108.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina de Trigo 000 Catriel x 1 Kg.",
+    "price": 1150.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_000_catriel_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1399.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina de Trigo 000 Chacabuco x 1 Kg.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_000_chacabuco_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000010/13.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina de Trigo 000 Favorita x 1000 g.",
+    "price": 1353.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_000_favorita_x_1000_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26512.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 000 Ultra Refinada Cañuelas x 1 Kg.",
+    "price": 1450.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_000_ultra_refinada_canuelas_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000014000/14030.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 0000 Victoria x 1 Kg.",
+    "price": 1450.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina de Trigo 000 La Anonima x 1 Kg.",
+    "price": 1500.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_000_la_anonima_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000028000/28696.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina de Trigo 0000 Chacabuco x 1 Kg.",
+    "price": 1500.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_0000_chacabuco_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000010/14.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te Común LV Nat Intenso La Virginia x 25 un.",
+    "price": 1050.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_comun_lv_nat_intenso_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000015000/15395.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te Negro Intenso La Virginia x 20 Un.",
+    "price": 1250.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_negro_intenso_la_virginia_x_20_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29328.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te Común LV Nat Intenso La Virginia x 50 un.",
+    "price": 1750.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_comun_lv_nat_intenso_la_virginia_x_50_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000015000/15396.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Manzanilla La Virginia x 25 un.",
+    "price": 1875.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_manzanilla_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000014000/14755.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Menta Pepe La Virginia x 25 un.",
+    "price": 1875.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_menta_pepe_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13483.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Verde La Virginia x 20 Un.",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_verde_la_virginia_x_20_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000019000/19296.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Hierbas Naturales La Virginia x 25 un.",
+    "price": 2125.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_hierbas_naturales_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000014000/14482.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Cedrón La Virginia x 25 un.",
+    "price": 2250.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_cedron_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13484.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Manzanilla Anís La Virginia x 25 un.",
+    "price": 2313.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_manzanilla_anis_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13485.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Boldo La Virginia x 25 un.",
+    "price": 2313.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_boldo_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13161.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Palitos Salados Nikitos x 120 g.",
+    "price": 1150.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/palitos_salados_nikitos_x_120_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13194.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Palitos de Maíz con Queso Nikitos x 100 g.",
+    "price": 1150.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/palitos_de_maiz_con_queso_nikitos_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13193.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Maní Tostado sin Sal Maní King x 100 g.",
+    "price": 1250.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/mani_tostado_sin_sal_mani_king_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24794.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Snacks Pizzitos sabor Jamón y Queso Nikitos x 100 g.",
+    "price": 1300.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/snacks_pizzitos_sabor_jamon_y_queso_nikitos_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000015000/15605.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Palitos Salados Krach-Itos x 70 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/palitos_salados_krach_itos_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000022000/22802.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Maní Tostado Salado Croppers x 105 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/mani_tostado_salado_croppers_x_105_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27665.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papas Fritas Clásicas Nikitos x 70 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/papas_fritas_clasicas_nikitos_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13191.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papas Fritas corte Americano Nikitos x 70 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/papas_fritas_corte_americano_nikitos_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13195.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Tubos de Maíz X-Treme Hot Krachitos x 45 g.",
+    "price": 1800.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/tubos_de_maiz_x_treme_hot_krachitos_x_45_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29562.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papas Fritas Corte Americano sabor Picante Limón Nikitos x 65 g.",
+    "price": 1800.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/papas_fritas_corte_americano_sabor_picante_limon_nikitos_x_6.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30339.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

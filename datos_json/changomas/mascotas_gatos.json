@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Alimento Humedo Gato Salmon Rosado Pets Class X85gr",
+    "price": 1349.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_humedo_gato_salmon_rosado_pets_class_x85gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/191930-230-230?v=637841673434400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Adulto Salmon Pouch Whiskas 85 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_adulto_salmon_pouch_whiskas_85_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290887-230-230?v=638249889979630000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Adulto Carne Pouch Whiskas 85 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_adulto_carne_pouch_whiskas_85_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290890-230-230?v=638249889991270000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Adulto Sardina Pouch Whiskas 85 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_adulto_sardina_pouch_whiskas_85_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290886-230-230?v=638249889975600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Gato Pavo Pocuh Whiskas 85 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_gato_pavo_pocuh_whiskas_85_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290885-230-230?v=638249889969800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Humedo Pouch Pescado Souffle Whiskas 85gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_humedo_pouch_pescado_souffle_whiskas_85gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/236337-230-230?v=637861306709200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Adulto Pollo Pouch Whiskas 85 Gr",
+    "price": 1529.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_adulto_pollo_pouch_whiskas_85_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/290884-230-230?v=638249889965600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Húmedo Adultos Pollo Cat Chow X85gr",
+    "price": 1809.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/alimento_humedo_adultos_pollo_cat_chow_x85gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/255416-230-230?v=637952567266070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Piedras Sanitarias Aliada 2 Kg",
+    "price": 2999.0,
+    "market": "terra",
+    "category": "gatos",
+    "image": "images/changomas/piedras_sanitarias_aliada_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/276531-230-230?v=638938027616800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Piedras Sanitarias Pets Class 2 Kg",
+    "price": 3289.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/piedras_sanitarias_pets_class_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302952-230-230?v=638322141969230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

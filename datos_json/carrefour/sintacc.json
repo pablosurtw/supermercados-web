@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Postre Carrefour a base de pasta de maní barra sin TACC 30 g.",
+    "price": 409.5,
+    "market": "zenith",
+    "category": "all",
+    "image": "images/carrefour/postre_carrefour_a_base_de_pasta_de_mani_barra_sin_tacc_30_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/233282-170-170?v=637776947108800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Postre Carrefour a base de pasta de maní barra sin TACC 200 g.",
+    "price": 1145.0,
+    "market": "zenith",
+    "category": "all",
+    "image": "images/carrefour/postre_carrefour_a_base_de_pasta_de_mani_barra_sin_tacc_200.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/916324-170-170?v=639228269625430000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Galletita de arroz Crisppino oliva y hierbas 50 g. sin TACC",
+    "price": 1155.15,
+    "market": "zenith",
+    "category": "all",
+    "image": "images/carrefour/galletita_de_arroz_crisppino_oliva_y_hierbas_50_g_sin_tacc.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/939601-170-170?v=639258570569800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Azúcar impalpable Pergola 250 g. sin TACC",
+    "price": 1200.0,
+    "market": "zenith",
+    "category": "all",
+    "image": "images/carrefour/azucar_impalpable_pergola_250_g_sin_tacc.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/903900-170-170?v=639198135027070000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Té clásico en saquitos Carrefour Classic sin TACC 50 uni",
+    "price": 1646.5,
+    "market": "zenith",
+    "category": "all",
+    "image": "images/carrefour/te_clasico_en_saquitos_carrefour_classic_sin_tacc_50_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/599007-170-170?v=638685057358230000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Tostadas de arroz Carrefour Classic clásicas 150 g. sin TACC",
+    "price": 2014.8,
+    "market": "zenith",
+    "category": "all",
+    "image": "images/carrefour/tostadas_de_arroz_carrefour_classic_clasicas_150_g_sin_tacc.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/603881-170-170?v=638700651083800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Tostadas de arroz sin sal Carrefour Classic 150 g.",
+    "price": 2014.8,
+    "market": "zenith",
+    "category": "all",
+    "image": "images/carrefour/tostadas_de_arroz_sin_sal_carrefour_classic_150_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/603865-170-170?v=638700646252830000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Tostaditas de arroz Crackines 120 g. sin TACC",
+    "price": 2400.0,
+    "market": "zenith",
+    "category": "all",
+    "image": "images/carrefour/tostaditas_de_arroz_crackines_120_g_sin_tacc.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/939605-170-170?v=639258571163600000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Chips de batata sin TACC Nuestros Sabores yukitas 70 g.",
+    "price": 2600.0,
+    "market": "zenith",
+    "category": "all",
+    "image": "images/carrefour/chips_de_batata_sin_tacc_nuestros_sabores_yukitas_70_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/905414-170-170?v=639201731803670000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  },
+  {
+    "name": "Premezcla de harina para reposteria y panaderia Onza De Oro 500 g. sin TACC",
+    "price": 2600.0,
+    "market": "zenith",
+    "category": "all",
+    "image": "images/carrefour/premezcla_de_harina_para_reposteria_y_panaderia_onza_de_oro.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/903753-170-170?v=639198078044970000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18",
+    "tags": [
+      "sintacc"
+    ]
+  }
+]

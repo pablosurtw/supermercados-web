@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Cerveza Rubia Quilmes Bajocero 473 Ml",
+    "price": 1749.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_quilmes_bajocero_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373209-230-230?v=639021097284000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia Quilmes Sin Alcohol 473 Ml",
+    "price": 2219.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_quilmes_sin_alcohol_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/222431-230-230?v=639009943956470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Clásica Quilmes 473ml",
+    "price": 2799.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_clasica_quilmes_473ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/371835-230-230?v=639009944052830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Lata Stout Quilmes 473 Cc",
+    "price": 2799.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_lata_stout_quilmes_473_cc.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/371726-230-230?v=639009768623330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia Quilmes Ipa 473 Ml",
+    "price": 2799.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_quilmes_ipa_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/284003-230-230?v=639009786442330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia Amstel Lager 473 Ml",
+    "price": 2829.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_amstel_lager_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/312614-230-230?v=638406165697370000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Michelob Ultra Bajas Calorías 473 Ml",
+    "price": 3289.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_michelob_ultra_bajas_calorias_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/308082-230-230?v=639009870207700000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia Stella Artois Sin Alcohol 473 Ml",
+    "price": 3509.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_stella_artois_sin_alcohol_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/322836-230-230?v=639009871060130000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia Heineken Sin Alcohol 473 Cc",
+    "price": 3589.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_heineken_sin_alcohol_473_cc.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/353493-230-230?v=638823362864430000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Rubia Warsteiner 473 Ml",
+    "price": 3699.0,
+    "market": "terra",
+    "category": "cervezas",
+    "image": "images/changomas/cerveza_rubia_warsteiner_473_ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/222330-230-230?v=637855154094400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Te Común LV Nat Intenso La Virginia x 25 un.",
+    "price": 1050.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_comun_lv_nat_intenso_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000015000/15395.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te Negro Intenso La Virginia x 20 Un.",
+    "price": 1250.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_negro_intenso_la_virginia_x_20_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29328.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te Común LV Nat Intenso La Virginia x 50 un.",
+    "price": 1750.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_comun_lv_nat_intenso_la_virginia_x_50_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000015000/15396.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Manzanilla La Virginia x 25 un.",
+    "price": 1875.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_manzanilla_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000014000/14755.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Menta Pepe La Virginia x 25 un.",
+    "price": 1875.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_menta_pepe_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13483.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Verde La Virginia x 20 Un.",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_verde_la_virginia_x_20_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000019000/19296.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Hierbas Naturales La Virginia x 25 un.",
+    "price": 2125.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_hierbas_naturales_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000014000/14482.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Cedrón La Virginia x 25 un.",
+    "price": 2250.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_cedron_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13484.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Manzanilla Anís La Virginia x 25 un.",
+    "price": 2313.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_manzanilla_anis_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13485.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Te en Saquitos Boldo La Virginia x 25 un.",
+    "price": 2313.0,
+    "market": "aura",
+    "category": "cafes",
+    "image": "images/laanonima/te_en_saquitos_boldo_la_virginia_x_25_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13161.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

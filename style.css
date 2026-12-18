@@ -1159,3 +1159,119 @@ footer {
         transform: scale(1);
     }
 }
+
+
+/* Paginación y contador */
+.results-meta {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin: 1rem 0 1.25rem;
+    text-align: right;
+}
+
+.load-more-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 2.5rem;
+}
+
+.load-more-btn {
+    padding: 0.85rem 2rem;
+    color: var(--text);
+    font-family: var(--font-main);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 999px;
+    transition: var(--transition);
+}
+
+.load-more-btn:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+/* Botón agregar a lista */
+.btn-add-cart {
+    width: 44px;
+    min-width: 44px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--glass-border);
+    color: var(--text);
+    border-radius: 12px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-add-cart:hover,
+.btn-add-cart.in-cart,
+.btn-icon.in-cart {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+/* Mejoras Cart Sidebar */
+.cart-sidebar {
+    z-index: 2500;
+}
+
+.cart-footer {
+    padding: 1.25rem 1.5rem;
+    border-top: 1px solid var(--glass-border);
+    background: rgba(8, 10, 31, 0.7);
+}
+
+.cart-compare-box {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    padding: 0.75rem;
+    margin-bottom: 0.85rem;
+}
+
+.cart-compare-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    padding: 0.2rem 0;
+    color: var(--text-muted);
+}
+
+.cart-compare-row.best {
+    color: var(--primary);
+}
+
+.clear-cart-btn {
+    width: 100%;
+    padding: 0.65rem;
+    border-radius: 10px;
+    border: 1px solid rgba(239, 68, 68, 0.4);
+    background: rgba(239, 68, 68, 0.12);
+    color: #fca5a5;
+    font-family: var(--font-main);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.clear-cart-btn:hover {
+    background: #ef4444;
+    color: white;
+}
+
+@media (max-width: 480px) {
+    .cart-sidebar {
+        width: 100vw;
+        right: -100vw;
+    }
+    .cart-sidebar.open {
+        transform: translateX(-100vw);
+    }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "ALIMENTO PARA GATOS PETS CLASS FRUTOS DE MAR 85 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_gatos_pets_class_frutos_de_mar_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28797_176300552169155451e33430.25247534.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA GATOS PETS CLASS SALMON ROSADO 85 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_gatos_pets_class_salmon_rosado_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28798_17628327626912b17ac6fb56.24769264.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA GATOS PETS CLASS CARNE 85 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_gatos_pets_class_carne_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28799_17628327626912b17abd4978.55736381.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA ANIMALES WHISKAS POUCH GATITOS CARNE 85 GR",
+    "price": 979.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_animales_whiskas_pouch_gatitos_carne_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28715_1754971260689abc7c9a1759.94252029.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA ANIMALES WHISKAS POUCH POLLO 85 GR",
+    "price": 979.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_animales_whiskas_pouch_pollo_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28716_1754971260689abc7ca48b73.68122041.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA ANIMALES WHISKAS POUCH SALMON 85 gr",
+    "price": 979.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_animales_whiskas_pouch_salmon_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26321.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA ANIMALES WHISKAS POUCH PAVO 85 gr",
+    "price": 979.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_animales_whiskas_pouch_pavo_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26322.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA GATOS WHISKAS POUCH CARNE 85 GR",
+    "price": 979.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_gatos_whiskas_pouch_carne_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23082.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA GATOS WHISKAS POUCH SARDINA 85 GR",
+    "price": 979.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_gatos_whiskas_pouch_sardina_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23083.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA GATOS WHISKAS CASTRADOS PESCADO 85 GR",
+    "price": 1199.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_gatos_whiskas_castrados_pescado_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28066_17854689106a6c17ee9de896.48577853.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

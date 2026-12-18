@@ -1,0 +1,57 @@
+"anonima_aceites_corto.py",
+"anonima_aguas_singas_corto.py",
+"anonima_alimentacion_bebe_corto.py",
+"anonima_carne_vacuna_corto.py",
+"anonima_cervezas_corto.py",
+"anonima_fernet_aperitivos_corto.py",
+"anonima_frutas_congeladas_corto.py",
+"anonima_gaseosas_diet_corto.py",
+"anonima_hamburguesas_corto.py",
+"anonima_isotonicas_corto.py",
+"anonima_leches_corto.py",
+"anonima_pollos_corto.py",
+"anonima_quesos_corto.py",
+"anonima_sintacc_corto.py",
+"anonima_panales.py",
+
+
+https://www.laanonima.com.ar/panales/n3_789/
+https://www.laanonima.com.ar/mascotas/n1_877/filtros/marca=gati;felix;gaucho/
+https://www.laanonima.com.ar/mascotas/n1_877/filtros/marca=dog-chow;dogui/
+sal
+https://www.laanonima.com.ar/sal-y-especias/n3_606/filtros/marca=dos-anclas/
+limpieza
+https://www.laanonima.com.ar/limpieza/n1_514/filtros/marca=cif;la-anonima;best;ala;ayudin;skip/
+papeles
+https://www.laanonima.com.ar/papeles-y-bolsas/n2_564/filtros/marca=elegante;higienol;la-anonima;sussex;felpita;best/
+fiambres
+https://www.laanonima.com.ar/fiambres/n3_732/
+hhelados y postres 
+https://www.laanonima.com.ar/helados-y-postres/n2_771/
+
+
+categorias completas
+
+    "arroz": "https://www.laanonima.com.ar/arroz/n3_608/",
+    "aceite": "https://www.laanonima.com.ar/aceite/n3_604/",
+    "aguas": "https://www.laanonima.com.ar/aguas-sin-gas/n3_854/",
+    "pañales":"https://www.laanonima.com.ar/panales/n3_789/",
+    "mascotas_gatos":"",
+    "mascotas_perros":"",
+    "sal":"https://www.laanonima.com.ar/sal-y-especias/n3_606/filtros/marca=dos-anclas/",
+    "limpieza":"",
+    "papeles":"",
+    "fiambres":"https://www.laanonima.com.ar/fiambres/n3_732/",
+    "postres":"https://www.laanonima.com.ar/helados-y-postres/n2_771/",
+    "isotonicas":"https://www.laanonima.com.ar/isotonicas-y-energizantes/n2_546/",
+    "sintacc":"https://www.laanonima.com.ar/sin-tacc/n2_531/",
+    "snacks":"https://www.laanonima.com.ar/snacks/n2_522/",
+    "quesos":"https://www.laanonima.com.ar/quesos/n3_731/",
+    "pollos":"https://www.laanonima.com.ar/pollo/n2_587/",
+    "leches":"https://www.laanonima.com.ar/leches/n3_722/",
+    "hamburguesas":"https://www.laanonima.com.ar/hamburguesas/n2_768/",
+    "harinas":"https://www.laanonima.com.ar/harina-de-trigo/n3_621/",
+    "frutas_congeladas":"https://www.laanonima.com.ar/frutas-congeladas/n3_873/",
+    "fernet_aperitivos":"https://www.laanonima.com.ar/fernet-y-aperitivos/n2_544/",
+    "cervezas":"https://www.laanonima.com.ar/cervezas/n2_540/",
+    "carne_vacuna":"https://www.laanonima.com.ar/carne-vacuna/n2_586/",

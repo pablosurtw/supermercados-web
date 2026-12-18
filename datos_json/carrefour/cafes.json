@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Café en saquitos Cabrales caja x 18 uni",
+    "price": 4784.25,
+    "market": "zenith",
+    "category": "cafes",
+    "image": "images/carrefour/cafe_en_saquitos_cabrales_caja_x_18_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/943732-170-170?v=639268219711270000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Nescafé Dolca Suave Doypack 100 grs",
+    "price": 6300.0,
+    "market": "zenith",
+    "category": "cafes",
+    "image": "images/carrefour/nescafe_dolca_suave_doypack_100_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/947153-170-170?v=639271741913700000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Nescafé Tostado y Molido Puro 190 grs",
+    "price": 8741.85,
+    "market": "zenith",
+    "category": "cafes",
+    "image": "images/carrefour/nescafe_tostado_y_molido_puro_190_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/849518-170-170?v=639119672368170000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café tostado molido Morenita 250 grs",
+    "price": 9179.0,
+    "market": "zenith",
+    "category": "cafes",
+    "image": "images/carrefour/cafe_tostado_molido_morenita_250_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/628765-170-170?v=638762040075600000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Nescafé Tradición Doypack 100 grs",
+    "price": 9700.0,
+    "market": "zenith",
+    "category": "cafes",
+    "image": "images/carrefour/nescafe_tradicion_doypack_100_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/849529-170-170?v=639119674572970000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Infusion a base de café Arlistan pet 170 g.",
+    "price": 10999.0,
+    "market": "zenith",
+    "category": "cafes",
+    "image": "images/carrefour/infusion_a_base_de_cafe_arlistan_pet_170_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/914086-170-170?v=639222248924730000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café molido tostado super Cabrales 250 grs",
+    "price": 12089.25,
+    "market": "zenith",
+    "category": "cafes",
+    "image": "images/carrefour/cafe_molido_tostado_super_cabrales_250_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/943854-170-170?v=639268271242670000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café instantáneo Dolca Origenes dp 160 grs",
+    "price": 12700.0,
+    "market": "zenith",
+    "category": "cafes",
+    "image": "images/carrefour/cafe_instantaneo_dolca_origenes_dp_160_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/896564-170-170?v=639184293337400000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Nescafé Dolca Suave 160 grs",
+    "price": 12700.0,
+    "market": "zenith",
+    "category": "cafes",
+    "image": "images/carrefour/nescafe_dolca_suave_160_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/941310-170-170?v=639263097853270000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Café molido clásico la Morenita bolsa 500 g.",
+    "price": 13215.0,
+    "market": "zenith",
+    "category": "cafes",
+    "image": "images/carrefour/cafe_molido_clasico_la_morenita_bolsa_500_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/943836-170-170?v=639268266807500000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

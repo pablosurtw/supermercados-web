@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Yogur Firme Ffs Entero Sabor Vainilla 120 Grs La Serenísima",
+    "price": 849.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/yogur_firme_ffs_entero_sabor_vainilla_120_grs_la_serenisima.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/939482-230-138?v=639317305828770000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Uat Entera Sachet X 1 L Cuisine & Co",
+    "price": 1699.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_uat_entera_sachet_x_1_l_cuisine_co.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/887897-230-138?v=639173271698600000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Descremada Manfrey Uat 1 Lt",
+    "price": 1790.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_descremada_manfrey_uat_1_lt.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/654799-230-138?v=637605348164270000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Uat Milkaut Descremada 1l",
+    "price": 1867.5,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_uat_milkaut_descremada_1l.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/843087-230-138?v=638654784467600000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Entera 1 Lts Cuisine & Co",
+    "price": 1889.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_entera_1_lts_cuisine_co.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/601161-230-138?v=637351320403830000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Semi Descremada 1 Lts Cuisine & Co",
+    "price": 1889.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_semi_descremada_1_lts_cuisine_co.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/646096-230-138?v=637582879871700000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Uat Descremada 1l Las Tres Niñas",
+    "price": 1926.67,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_uat_descremada_1l_las_tres_ninas.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/923727-230-138?v=639220532542730000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Uat Entera Las Tres Niñas 1l",
+    "price": 1926.67,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_uat_entera_las_tres_ninas_1l.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/923726-230-138?v=639220532162430000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Uat Serenisima 3 - 1 Lt",
+    "price": 1969.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_uat_serenisima_3_1_lt.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/853941-230-138?v=638733299999970000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Uat La Serenisima 1 - 1 Lt",
+    "price": 1969.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_uat_la_serenisima_1_1_lt.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/853940-230-138?v=638733299996700000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

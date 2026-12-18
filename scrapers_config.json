@@ -1,0 +1,913 @@
+{
+  "settings": {
+    "images_dir": "images",
+    "raw_json_dir": "datos_json",
+    "products_file": "products.json",
+    "web_data_dir": "data",
+    "pausa_min_seg": 25,
+    "pausa_max_seg": 50,
+    "image_max_px": 500,
+    "image_quality": 82
+  },
+  "supermarkets": {
+    "carrefour": {
+      "market_id": "zenith",
+      "name": "Carrefour",
+      "platform": "vtex_carrefour",
+      "scrolls": 12,
+      "max_products": 10,
+      "targets": [
+        {
+          "id": "aceites",
+          "category": "aceite",
+          "url": "https://www.carrefour.com.ar/Almacen/Aceites-y-vinagres",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "aguas",
+          "category": "aguas",
+          "url": "https://www.carrefour.com.ar/Bebidas/Aguas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "arroz",
+          "category": "arroz",
+          "url": "https://www.carrefour.com.ar/Almacen/Arroz-y-legumbres/Arroz",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "carnevacuna",
+          "category": "carnes",
+          "url": "https://www.carrefour.com.ar/Carnes-y-pescados/Carne-vacuna",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "cervezas",
+          "category": "cervezas",
+          "url": "https://www.carrefour.com.ar/Bebidas/Cervezas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "fernet",
+          "category": "cervezas",
+          "url": "https://www.carrefour.com.ar/Bebidas/Fernet-y-aperitivos",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "gaseosas",
+          "category": "gaseosas",
+          "url": "https://www.carrefour.com.ar/Bebidas/Gaseosas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "hamburguesas",
+          "category": "hamburguesas",
+          "url": "https://www.carrefour.com.ar/congelados/hamburguesas-y-medallones",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "harinas",
+          "category": "harinas",
+          "url": "https://www.carrefour.com.ar/Almacen/Harinas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "isotonicas",
+          "category": "isotonicas",
+          "url": "https://www.carrefour.com.ar/Bebidas/Bebidas-energizantes",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "jugos",
+          "category": "jugos",
+          "url": "https://www.carrefour.com.ar/Bebidas/Jugos",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "leches",
+          "category": "leches",
+          "url": "https://www.carrefour.com.ar/Lacteos-y-productos-frescos/Leches",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "panales",
+          "category": "pañales",
+          "url": "https://www.carrefour.com.ar/Mundo-Bebe/Panales",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "pollos",
+          "category": "carnes",
+          "url": "https://www.carrefour.com.ar/Carnes-y-pescados/Pollo-y-granja",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "quesos",
+          "category": "fiambres",
+          "url": "https://www.carrefour.com.ar/Lacteos-y-productos-frescos/Quesos",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "snacks",
+          "category": "snacks",
+          "url": "https://www.carrefour.com.ar/Almacen/Snacks",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "yogur",
+          "category": "leches",
+          "url": "https://www.carrefour.com.ar/Lacteos-y-productos-frescos/Yogures",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "cereales",
+          "category": "cereales",
+          "url": "https://www.carrefour.com.ar/desayuno-y-merienda/cereales-y-barritas/cereales",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "mascotas_gatos",
+          "category": "gatos",
+          "url": "https://www.carrefour.com.ar/mascotas/alimentos-para-gatos",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "mascotas_perros",
+          "category": "perros",
+          "url": "https://www.carrefour.com.ar/mascotas/alimentos-para-perros",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "sal",
+          "category": "sal",
+          "url": "https://www.carrefour.com.ar/almacen/sal-aderezos-y-saborizadores/sal",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "fiambres",
+          "category": "fiambres",
+          "url": "https://www.carrefour.com.ar/lacteos-y-productos-frescos/fiambres",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "papeles",
+          "category": "papeles",
+          "url": "https://www.carrefour.com.ar/limpieza/papeles-higienicos",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "limpieza",
+          "category": "limpieza",
+          "url": "https://www.carrefour.com.ar/limpieza/limpieza-de-pisos-y-muebles",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "cafes",
+          "category": "cafes",
+          "url": "https://www.carrefour.com.ar/desayuno-y-merienda/cafe",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "sintacc",
+          "category": "all",
+          "url": "https://www.carrefour.com.ar/163?map=productClusterIds",
+          "max_products": 10,
+          "scrolls": 12,
+          "tags": [
+            "sintacc"
+          ]
+        }
+      ]
+    },
+    "changomas": {
+      "market_id": "terra",
+      "name": "Chango Mas",
+      "platform": "vtex_changomas",
+      "scrolls": 12,
+      "max_products": 10,
+      "targets": [
+        {
+          "id": "aceites",
+          "category": "aceite",
+          "url": "https://www.masonline.com.ar/aceites-vinagres-y-aderezos/aceites",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "aguas",
+          "category": "aguas",
+          "url": "https://www.masonline.com.ar/aguas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "arroz",
+          "category": "arroz",
+          "url": "https://www.masonline.com.ar/arroz-legumbres-y-pastas/arroz",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "carnes",
+          "category": "carnes",
+          "url": "https://www.masonline.com.ar/carniceria/carnes",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "cervezas",
+          "category": "cervezas",
+          "url": "https://www.masonline.com.ar/cervezas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "gaseosas",
+          "category": "gaseosas",
+          "url": "https://www.masonline.com.ar/gaseosas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "hamburguesas",
+          "category": "hamburguesas",
+          "url": "https://www.masonline.com.ar/congelados/hamburguesas-y-medallones",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "harinas",
+          "category": "harinas",
+          "url": "https://www.masonline.com.ar/harinas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "jugos",
+          "category": "jugos",
+          "url": "https://www.masonline.com.ar/jugos",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "leches",
+          "category": "leches",
+          "url": "https://www.masonline.com.ar/lacteos/leches",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "panales",
+          "category": "pañales",
+          "url": "https://www.masonline.com.ar/pa%C3%B1ales-e-higiene",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "pollos",
+          "category": "carnes",
+          "url": "https://www.masonline.com.ar/carniceria/pollo-y-pavo",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "quesos",
+          "category": "fiambres",
+          "url": "https://www.masonline.com.ar/quesos",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "snacks",
+          "category": "snacks",
+          "url": "https://www.masonline.com.ar/snacks",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "cereales",
+          "category": "cereales",
+          "url": "https://www.masonline.com.ar/desayunos-y-meriendas/cereales",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "mascotas_perros",
+          "category": "perros",
+          "url": "https://www.masonline.com.ar/perros",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "mascotas_gatos",
+          "category": "gatos",
+          "url": "https://www.masonline.com.ar/gatos",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "papeles",
+          "category": "papeles",
+          "url": "https://www.masonline.com.ar/papeles-bolsas-y-films/papel-higienico",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "sal",
+          "category": "sal",
+          "url": "https://www.masonline.com.ar/condimentos-y-especias/sal-y-pimienta",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "fiambre",
+          "category": "fiambres",
+          "url": "https://www.masonline.com.ar/fiambres-y-embutidos?initialMap=c&initialQuery=fiambres-y-embutidos&map=category-1",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "limpieza",
+          "category": "limpieza",
+          "url": "https://www.masonline.com.ar/accesorios-de-limpieza?initialMap=c&initialQuery=accesorios-de-limpieza&map=category-1",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "cafes",
+          "category": "cafes",
+          "url": "https://www.masonline.com.ar/desayunos-y-meriendas/cafe",
+          "max_products": 10,
+          "scrolls": 12
+        }
+      ]
+    },
+    "laanonima": {
+      "market_id": "aura",
+      "name": "La Anónima",
+      "platform": "laanonima",
+      "postal_code": "9100",
+      "scrolls": 15,
+      "max_products": 10,
+      "targets": [
+        {
+          "id": "aceites",
+          "category": "aceite",
+          "url": "https://www.laanonima.com.ar/aceite/n3_604/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "mascotas_perros",
+          "category": "perros",
+          "url": "https://www.laanonima.com.ar/mascotas/n1_877/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "arroz",
+          "category": "arroz",
+          "url": "https://www.laanonima.com.ar/arroz/n3_608/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "aguas_singas",
+          "category": "aguas",
+          "url": "https://www.laanonima.com.ar/aguas-sin-gas/n3_854/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "alimentacion_bebe",
+          "category": "pañales",
+          "url": "https://www.laanonima.com.ar/alimentacion-bebes/n2_530/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "alimentos_gatos",
+          "category": "gatos",
+          "url": "https://www.laanonima.com.ar/mascotas/n1_877/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "carne_vacuna",
+          "category": "carnes",
+          "url": "https://www.laanonima.com.ar/carne-vacuna/n2_586/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "cervezas",
+          "category": "cervezas",
+          "url": "https://www.laanonima.com.ar/cervezas/n2_540/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "fernet_aperitivos",
+          "category": "cervezas",
+          "url": "https://www.laanonima.com.ar/fernet-y-aperitivos/n2_544/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "frutas_congeladas",
+          "category": "all",
+          "url": "https://www.laanonima.com.ar/frutas-congeladas/n3_873/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "gaseosas_diet",
+          "category": "gaseosas",
+          "url": "https://www.laanonima.com.ar/dieteticas/n3_848/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "hamburguesas",
+          "category": "hamburguesas",
+          "url": "https://www.laanonima.com.ar/hamburguesas/n2_768/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "isotonicas",
+          "category": "isotonicas",
+          "url": "https://www.laanonima.com.ar/isotonicas-y-energizantes/n2_546/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "leches",
+          "category": "leches",
+          "url": "https://www.laanonima.com.ar/leches/n3_722/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "pollos",
+          "category": "carnes",
+          "url": "https://www.laanonima.com.ar/pollo/n2_587/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "quesos",
+          "category": "fiambres",
+          "url": "https://www.laanonima.com.ar/quesos/n3_731/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "sintacc",
+          "category": "all",
+          "url": "https://www.laanonima.com.ar/sin-tacc/n2_531/",
+          "max_products": 10,
+          "scrolls": 15,
+          "tags": [
+            "sintacc"
+          ]
+        },
+        {
+          "id": "panales",
+          "category": "pañales",
+          "url": "https://www.laanonima.com.ar/panales/n3_789/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "cereales",
+          "category": "cereales",
+          "url": "https://www.laanonima.com.ar/cereales/n3_842/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "sal",
+          "category": "sal",
+          "url": "https://www.laanonima.com.ar/sal-y-especias/n3_606/filtros/marca=dos-anclas/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "fiambres",
+          "category": "fiambres",
+          "url": "https://www.laanonima.com.ar/fiambres/n3_732/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "papeles",
+          "category": "papeles",
+          "url": "https://www.laanonima.com.ar/papeles-y-bolsas/n2_564/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "limpieza",
+          "category": "limpieza",
+          "url": "https://www.laanonima.com.ar/limpieza/n1_514/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "harinas_trigo",
+          "category": "harinas",
+          "url": "https://www.laanonima.com.ar/harina-de-trigo/n3_621/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "cafes",
+          "category": "cafes",
+          "url": "https://www.laanonima.com.ar/infusiones/n3_600/la-virginia;dolce-gusto;dolca/",
+          "max_products": 10,
+          "scrolls": 15
+        },
+        {
+          "id": "snacks",
+          "category": "snacks",
+          "url": "https://www.laanonima.com.ar/snacks/n2_522/",
+          "max_products": 10,
+          "scrolls": 15
+        }
+      ]
+    },
+    "maxiconsumo": {
+      "market_id": "maxiconsumo",
+      "name": "Maxiconsumo",
+      "platform": "magento_maxiconsumo",
+      "scrolls": 10,
+      "max_products": 10,
+      "targets": [
+        {
+          "id": "aceites",
+          "category": "aceite",
+          "url": "https://maxiconsumo.com/sucursal_moreno/almacen/aceites-y-vinagres/aceites.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "aguas",
+          "category": "aguas",
+          "url": "https://maxiconsumo.com/sucursal_moreno/bebidas/aguas/aguas-minerales.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "arroz",
+          "category": "arroz",
+          "url": "https://maxiconsumo.com/sucursal_moreno/almacen/arroz.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "alim_gatos",
+          "category": "gatos",
+          "url": "https://maxiconsumo.com/sucursal_moreno/mascotas/alimentos-para-gatos.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "alim_perros",
+          "category": "perros",
+          "url": "https://maxiconsumo.com/sucursal_moreno/mascotas/alimentos-para-perros.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "bebes",
+          "category": "pañales",
+          "url": "https://maxiconsumo.com/sucursal_moreno/perfumeria/bebes.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "cereales",
+          "category": "cereales",
+          "url": "https://maxiconsumo.com/sucursal_moreno/almacen/cereales/cereales.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "carnes",
+          "category": "carnes",
+          "url": "https://maxiconsumo.com/sucursal_moreno/frescos/carnes.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "cervezas",
+          "category": "cervezas",
+          "url": "https://maxiconsumo.com/sucursal_moreno/bebidas/cervezas.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "fernet",
+          "category": "cervezas",
+          "url": "https://maxiconsumo.com/sucursal_moreno/bebidas/aperitivos/fernet.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "fiambres",
+          "category": "fiambres",
+          "url": "https://maxiconsumo.com/sucursal_moreno/frescos/fiambres.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "frutas_envasadas",
+          "category": "all",
+          "url": "https://maxiconsumo.com/sucursal_moreno/almacen/frutas/frutas-envasadas.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "gaseosas",
+          "category": "gaseosas",
+          "url": "https://maxiconsumo.com/sucursal_moreno/bebidas/gaseosas.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "hamburguesas",
+          "category": "hamburguesas",
+          "url": "https://maxiconsumo.com/sucursal_moreno/congelados/hamburguesas-de-carne.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "harinas_maiz",
+          "category": "harinas",
+          "url": "https://maxiconsumo.com/sucursal_moreno/almacen/harinas-y-premezclas/harinas-de-maiz-y-polenta.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "isotonicas",
+          "category": "isotonicas",
+          "url": "https://maxiconsumo.com/sucursal_moreno/bebidas/bebidas-isotonicas.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "jugos",
+          "category": "jugos",
+          "url": "https://maxiconsumo.com/sucursal_moreno/bebidas/jugos.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "lacteos",
+          "category": "leches",
+          "url": "https://maxiconsumo.com/sucursal_moreno/frescos/lacteos.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "quesos",
+          "category": "fiambres",
+          "url": "https://maxiconsumo.com/sucursal_moreno/frescos/quesos.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "sal",
+          "category": "sal",
+          "url": "https://maxiconsumo.com/sucursal_moreno/almacen/aderezos-y-condimentos/sal.html",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "snacks",
+          "category": "snacks",
+          "url": "https://maxiconsumo.com/sucursal_moreno/catalogsearch/result/?q=snacks",
+          "max_products": 10,
+          "scrolls": 10
+        },
+        {
+          "id": "cafes",
+          "category": "cafes",
+          "url": "https://www.maxiconsumo.com/sucursal_moreno/almacen/infusiones/cafe-y-maltas.html",
+          "max_products": 10,
+          "scrolls": 10
+        }
+      ]
+    },
+    "vea": {
+      "market_id": "lumina",
+      "name": "Vea",
+      "platform": "vtex_vea",
+      "scrolls": 12,
+      "max_products": 10,
+      "targets": [
+        {
+          "id": "aceites",
+          "category": "aceite",
+          "url": "https://www.vea.com.ar/Almacen/Aceites-y-Vinagres",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "aguas_singas",
+          "category": "aguas",
+          "url": "https://www.vea.com.ar/Bebidas/Aguas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "arroz",
+          "category": "arroz",
+          "url": "https://www.vea.com.ar/Almacen/Arroz-y-Legumbres",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "bebe_alimentacion",
+          "category": "pañales",
+          "url": "https://www.vea.com.ar/Bebes-y-Ninos/Alimentacion",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "carnes_vacunas",
+          "category": "carnes",
+          "url": "https://www.vea.com.ar/carnes/carne-vacuna",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "cervezas",
+          "category": "cervezas",
+          "url": "https://www.vea.com.ar/Bebidas/Cervezas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "frutas_congeladas",
+          "category": "all",
+          "url": "https://www.vea.com.ar/frutas-y-verduras/frutas/frutas-congeladas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "gaseosas",
+          "category": "gaseosas",
+          "url": "https://www.vea.com.ar/Bebidas/Gaseosas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "isotonicas",
+          "category": "isotonicas",
+          "url": "https://www.vea.com.ar/Bebidas/Isotonicas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "jugos",
+          "category": "jugos",
+          "url": "https://www.vea.com.ar/Bebidas/Jugos",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "lacteos",
+          "category": "leches",
+          "url": "https://www.vea.com.ar/lacteos",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "mascotas_gatos",
+          "category": "gatos",
+          "url": "https://www.vea.com.ar/Mascotas/Gatos",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "mascotas_perros",
+          "category": "perros",
+          "url": "https://www.vea.com.ar/Mascotas/perros",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "panales",
+          "category": "pañales",
+          "url": "https://www.vea.com.ar/bebes-y-ninos/panales",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "quesos_fiambres",
+          "category": "fiambres",
+          "url": "https://www.vea.com.ar/quesos-y-fiambres",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "leches",
+          "category": "leches",
+          "url": "https://www.vea.com.ar/almacen/desayuno-y-merienda/leches",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "pollos",
+          "category": "carnes",
+          "url": "https://www.vea.com.ar/carnes/pollos",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "cereales",
+          "category": "cereales",
+          "url": "https://www.vea.com.ar/almacen/desayuno-y-merienda/cereales",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "sal",
+          "category": "sal",
+          "url": "https://www.vea.com.ar/almacen/sal-pimienta-y-especias/sal",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "limpieza",
+          "category": "limpieza",
+          "url": "https://www.vea.com.ar/limpieza?initialMap=c&initialQuery=limpieza&map=category-1",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "papeles",
+          "category": "papeles",
+          "url": "https://www.vea.com.ar/limpieza/papeles",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "fiambres",
+          "category": "fiambres",
+          "url": "https://www.vea.com.ar/fiambres?_q=fiambres&fuzzy=0&initialMap=ft&initialQuery=fiambres&map=category-2",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "harinas",
+          "category": "harinas",
+          "url": "https://www.vea.com.ar/Almacen/harinas",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "cafes",
+          "category": "cafes",
+          "url": "https://www.vea.com.ar/almacen/desayuno-y-merienda/cafes",
+          "max_products": 10,
+          "scrolls": 12
+        },
+        {
+          "id": "snacks",
+          "category": "snacks",
+          "url": "https://www.vea.com.ar/Almacen/snacks",
+          "max_products": 10,
+          "scrolls": 12
+        }
+      ]
+    }
+  }
+}

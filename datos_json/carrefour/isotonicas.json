@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Bebida energizante Speed Zero en lata 250 ml",
+    "price": 1500.0,
+    "market": "zenith",
+    "category": "isotonicas",
+    "image": "images/carrefour/bebida_energizante_speed_zero_en_lata_250_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/823653-170-170?v=639083182080900000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Bebida energizante Speed 250 ml",
+    "price": 1526.25,
+    "market": "zenith",
+    "category": "isotonicas",
+    "image": "images/carrefour/bebida_energizante_speed_250_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/823115-170-170?v=639083181897270000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Bebida energizante Rockstar en botella 500 ml",
+    "price": 1800.0,
+    "market": "zenith",
+    "category": "isotonicas",
+    "image": "images/carrefour/bebida_energizante_rockstar_en_botella_500_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/308980-170-170?v=638800940742200000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Bebida energizante Speed 473 ml",
+    "price": 2283.75,
+    "market": "zenith",
+    "category": "isotonicas",
+    "image": "images/carrefour/bebida_energizante_speed_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/822753-170-170?v=639126406532200000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Bebida energizante Speed Zero Sugar 473 ml",
+    "price": 2283.75,
+    "market": "zenith",
+    "category": "isotonicas",
+    "image": "images/carrefour/bebida_energizante_speed_zero_sugar_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/823490-170-170?v=639083182069570000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Bebida energizante Monster Mango Loco 473 ml",
+    "price": 2775.0,
+    "market": "zenith",
+    "category": "isotonicas",
+    "image": "images/carrefour/bebida_energizante_monster_mango_loco_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/1010166-170-170?v=639325069280930000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Bebida energizante Monster green en lata 473 cc.",
+    "price": 2775.0,
+    "market": "zenith",
+    "category": "isotonicas",
+    "image": "images/carrefour/bebida_energizante_monster_green_en_lata_473_cc.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/1010164-170-170?v=639325068959370000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Bebida energizante Monster zero en lata 473 cc.",
+    "price": 2775.0,
+    "market": "zenith",
+    "category": "isotonicas",
+    "image": "images/carrefour/bebida_energizante_monster_zero_en_lata_473_cc.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/1010165-170-170?v=639325069125600000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Bebida energizante Monster Pipeline Punch 473 ml",
+    "price": 2775.0,
+    "market": "zenith",
+    "category": "isotonicas",
+    "image": "images/carrefour/bebida_energizante_monster_pipeline_punch_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/1010167-170-170?v=639325069433670000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Bebida energizante Monster Peachy Keen 473 ml",
+    "price": 2775.0,
+    "market": "zenith",
+    "category": "isotonicas",
+    "image": "images/carrefour/bebida_energizante_monster_peachy_keen_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/1010169-170-170?v=639325069812130000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  }
+]

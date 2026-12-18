@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Guantes de Látex Patito Chico x 1 un.",
+    "price": 100.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/guantes_de_latex_patito_chico_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000000/329.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Fibra Esponja con Cuadraditos Best x 1 un.",
+    "price": 680.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/fibra_esponja_con_cuadraditos_best_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3711.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Fibra Esponja Lisita Best x 1 un.",
+    "price": 790.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/fibra_esponja_lisita_best_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2490.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Fibra Esponja Best Extra Delgada x 1 un.",
+    "price": 950.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/fibra_esponja_best_extra_delgada_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3668.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Go Bio Multiuso La Gauchita x 1 un.",
+    "price": 1050.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/esponja_go_bio_multiuso_la_gauchita_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1362.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jabón en Pan Blanco Best x 1 un. x 200 g.",
+    "price": 1100.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/jabon_en_pan_blanco_best_x_1_un_x_200_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3133.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja de Acero Best x 2 un.",
+    "price": 1150.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/esponja_de_acero_best_x_2_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3714.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Fibra Esponja Go Power La Gauchita x 1 un.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/fibra_esponja_go_power_la_gauchita_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1361.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rejilla Blanca Best Americana 38x43cm x 1 un.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/rejilla_blanca_best_americana_38x43cm_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2983.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Fibra Esponja Suave Best No raya x 1 un.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "limpieza",
+    "image": "images/laanonima/fibra_esponja_suave_best_no_raya_x_1_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3870.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

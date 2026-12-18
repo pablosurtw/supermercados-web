@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Carne Picada Swift Congelada 500g",
+    "price": 7789.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/carne_picada_swift_congelada_500g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/293360-230-230?v=638985564381800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pechito De Cerdo Congelado 1,2kg",
+    "price": 8999.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/pechito_de_cerdo_congelado_1_2kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392152-230-230?v=639243799588100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bondiola Congelada 2.5 Kg",
+    "price": 11490.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/bondiola_congelada_2_5_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/354369-230-230?v=638836183300400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Chorizo Tradicional Campo Austral Tradicional Al Vacio 400 Gr",
+    "price": 12589.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/chorizo_tradicional_campo_austral_tradicional_al_vacio_400_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/201548-230-230?v=637844815064400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Vacio Congelado Envasado Al Vacío 1,8 Kg",
+    "price": 15389.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/vacio_congelado_envasado_al_vacio_1_8_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/317822-230-230?v=639120237399500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Picada Especial 800g",
+    "price": 15799.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/picada_especial_800g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392044-230-230?v=639237882940100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Carne Picada Magra 800g",
+    "price": 16399.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/carne_picada_magra_800g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/392042-230-230?v=639237882205100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Asado De Tira Congelado 1,2 Kg",
+    "price": 16599.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/asado_de_tira_congelado_1_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/259576-230-230?v=638926776426700000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Peceto Entero De Novillito Envasado Al Vacío 1.2 Kg",
+    "price": 16999.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/peceto_entero_de_novillito_envasado_al_vacio_1_2_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/334889-230-230?v=638629941744000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Tortuguita De Novillo Envasado Al Vacío 900 G",
+    "price": 17199.0,
+    "market": "terra",
+    "category": "carnes",
+    "image": "images/changomas/tortuguita_de_novillo_envasado_al_vacio_900_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/367313-230-230?v=638985720054000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

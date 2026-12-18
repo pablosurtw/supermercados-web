@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Pañales Babysec ultrasoft XXG 30 uni",
+    "price": 10855.0,
+    "market": "zenith",
+    "category": "pañales",
+    "image": "images/carrefour/panales_babysec_ultrasoft_xxg_30_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/862333-170-170?v=639130876958800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pañales Pampers Supersec talle G 40 uni",
+    "price": 11700.0,
+    "market": "zenith",
+    "category": "pañales",
+    "image": "images/carrefour/panales_pampers_supersec_talle_g_40_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/741076-170-170?v=638962365584170000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pañal Carrefour baby talle XXG hiperpack 26 uni",
+    "price": 12990.0,
+    "market": "zenith",
+    "category": "pañales",
+    "image": "images/carrefour/panal_carrefour_baby_talle_xxg_hiperpack_26_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386983-170-170?v=638808374085270000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pañal Carrefour baby talle XG hiperpack 28 uni",
+    "price": 12990.0,
+    "market": "zenith",
+    "category": "pañales",
+    "image": "images/carrefour/panal_carrefour_baby_talle_xg_hiperpack_28_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386547-170-170?v=638805046932000000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pañal Carrefour baby talle G hiperpack 32 uni",
+    "price": 12990.0,
+    "market": "zenith",
+    "category": "pañales",
+    "image": "images/carrefour/panal_carrefour_baby_talle_g_hiperpack_32_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386647-170-170?v=638804261065530000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pañal talle M Carrefour baby hiperpack 38 uni",
+    "price": 12990.0,
+    "market": "zenith",
+    "category": "pañales",
+    "image": "images/carrefour/panal_talle_m_carrefour_baby_hiperpack_38_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386640-170-170?v=638804300972130000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pañales Pampers babysan talle P hipoalergénico 52 uni",
+    "price": 13680.0,
+    "market": "zenith",
+    "category": "pañales",
+    "image": "images/carrefour/panales_pampers_babysan_talle_p_hipoalergenico_52_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/358370-170-170?v=638804322053330000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pañales Pampers talle P deluxe 36 uni",
+    "price": 16329.0,
+    "market": "zenith",
+    "category": "pañales",
+    "image": "images/carrefour/panales_pampers_talle_p_deluxe_36_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/862251-170-170?v=639130864866630000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pañales talle XXG Huggies flexi comfort 30 uni",
+    "price": 19000.0,
+    "market": "zenith",
+    "category": "pañales",
+    "image": "images/carrefour/panales_talle_xxg_huggies_flexi_comfort_30_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/862422-170-170?v=639130889368070000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pañales talle G Huggies flexi comfort 40 uni",
+    "price": 19000.0,
+    "market": "zenith",
+    "category": "pañales",
+    "image": "images/carrefour/panales_talle_g_huggies_flexi_comfort_40_uni.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/862373-170-170?v=639130887259670000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

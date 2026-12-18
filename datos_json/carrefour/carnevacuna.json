@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Azotillo de Novillo x kg",
+    "price": 9900.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/azotillo_de_novillo_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/948269-170-170?v=639274931293230000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Osobuco de Novillo x kg",
+    "price": 11200.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/osobuco_de_novillo_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910263-170-170?v=639215431885300000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Picada especial de Novillito x kg",
+    "price": 12990.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/picada_especial_de_novillito_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/907440-170-170?v=639205081899800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Matambre x kg",
+    "price": 12990.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/matambre_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/933830-170-170?v=639250935606800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Tapa de nalga x kg",
+    "price": 12990.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/tapa_de_nalga_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/933804-170-170?v=639250903396370000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Tapa de asado de Novillo x kg",
+    "price": 13490.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/tapa_de_asado_de_novillo_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910314-170-170?v=639215504365700000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Paleta de Novillo x kg",
+    "price": 13990.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/paleta_de_novillo_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910264-170-170?v=639215432765730000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Roast Beef de Novillo x kg",
+    "price": 14990.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/roast_beef_de_novillo_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/910296-170-170?v=639215456081070000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Milanesa de bola de lomo x kg",
+    "price": 16490.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/milanesa_de_bola_de_lomo_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/933805-170-170?v=639252712769100000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Picada tartare de Novillito x kg",
+    "price": 16900.0,
+    "market": "zenith",
+    "category": "carnes",
+    "image": "images/carrefour/picada_tartare_de_novillito_x_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/907442-170-170?v=639205082379630000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  }
+]

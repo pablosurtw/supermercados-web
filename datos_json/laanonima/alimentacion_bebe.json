@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Pulpa de Ciruela Desecada Pouch Zummy x 110 g.",
+    "price": 1650.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/pulpa_de_ciruela_desecada_pouch_zummy_x_110_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24750.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pulpa Mix Frutal Pouch Zummy x 110 g.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/pulpa_mix_frutal_pouch_zummy_x_110_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24749.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pulpa de Manzana Pouch Zummy x 110 g.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/pulpa_de_manzana_pouch_zummy_x_110_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24746.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pulpa de Pera Pouch Zummy x 110 g.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/pulpa_de_pera_pouch_zummy_x_110_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24747.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Formula Lactea LV Advanced Etapa 2 Sancor Bebe x 200 cc.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/formula_lactea_lv_advanced_etapa_2_sancor_bebe_x_200_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000037000/37683.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "NESTUM® Multicereal x 125gr",
+    "price": 3200.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/nestum_multicereal_x_125gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24939.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Fórmula Infantil Líquida Nutrilon Profutura 1 Brick 200 ml",
+    "price": 3700.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/formula_infantil_liquida_nutrilon_profutura_1_brick_200_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24497.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "NESTUM® sabor Banana x 225gr",
+    "price": 8600.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/nestum_sabor_banana_x_225gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24089.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "NESTUM® Trigo y Miel x 225gr",
+    "price": 8600.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/nestum_trigo_y_miel_x_225gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24091.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "NESTUM® Arroz x 225gr",
+    "price": 8600.0,
+    "market": "aura",
+    "category": "pañales",
+    "image": "images/laanonima/nestum_arroz_x_225gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24092.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Agua mineralizada con gas Cellier Favaloro 2 lts",
+    "price": 1170.0,
+    "market": "zenith",
+    "category": "aguas",
+    "image": "images/carrefour/agua_mineralizada_con_gas_cellier_favaloro_2_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/822924-170-170?v=639083181869000000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Soda Manaos sifón 2 lts",
+    "price": 1560.0,
+    "market": "zenith",
+    "category": "aguas",
+    "image": "images/carrefour/soda_manaos_sifon_2_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/891276-170-170?v=639168654314870000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Agua mineral sin gas Carrefour Classic 2 lts",
+    "price": 1663.2,
+    "market": "zenith",
+    "category": "aguas",
+    "image": "images/carrefour/agua_mineral_sin_gas_carrefour_classic_2_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/821568-170-170?v=639083181499770000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Soda Carrefour Classic sifón 2 lts",
+    "price": 1830.8,
+    "market": "zenith",
+    "category": "aguas",
+    "image": "images/carrefour/soda_carrefour_classic_sifon_2_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/822766-170-170?v=639083181838400000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Agua saborizada limoneto H2OH con gas 2,25 lts",
+    "price": 1832.35,
+    "market": "zenith",
+    "category": "aguas",
+    "image": "images/carrefour/agua_saborizada_limoneto_h2oh_con_gas_2_25_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/308966-170-170?v=638146793786800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Agua saborizada citrus H2OH con gas 2,25 lts",
+    "price": 1832.35,
+    "market": "zenith",
+    "category": "aguas",
+    "image": "images/carrefour/agua_saborizada_citrus_h2oh_con_gas_2_25_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/308969-170-170?v=638146793790100000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Soda saldan sifón 2 lts",
+    "price": 1900.0,
+    "market": "zenith",
+    "category": "aguas",
+    "image": "images/carrefour/soda_saldan_sifon_2_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/823091-170-170?v=639083181889830000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Agua mineral con gas Villavicencio 1,5 lts",
+    "price": 2325.0,
+    "market": "zenith",
+    "category": "aguas",
+    "image": "images/carrefour/agua_mineral_con_gas_villavicencio_1_5_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/915179-170-170?v=639226574168500000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Agua mineral sin gas Villavicencio 2 lts",
+    "price": 2399.25,
+    "market": "zenith",
+    "category": "aguas",
+    "image": "images/carrefour/agua_mineral_sin_gas_villavicencio_2_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/915181-170-170?v=639226574968600000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Agua mineralizada sin gas Glaciar bajo sodio 2 lts",
+    "price": 2475.0,
+    "market": "zenith",
+    "category": "aguas",
+    "image": "images/carrefour/agua_mineralizada_sin_gas_glaciar_bajo_sodio_2_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/821219-170-170?v=639126407341430000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  }
+]

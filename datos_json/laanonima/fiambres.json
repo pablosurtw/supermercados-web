@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Leberwurst Cagnoli x 150 g.",
+    "price": 1890.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/leberwurst_cagnoli_x_150_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1412.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pate de Jamón Bocatti x 90 g.",
+    "price": 2100.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/pate_de_jamon_bocatti_x_90_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3753.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Paté Panceta Ahumada Bocatti x 90 g.",
+    "price": 2150.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/pate_panceta_ahumada_bocatti_x_90_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3752.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mortadela con Pistacho Bocatti x 70 g.",
+    "price": 2750.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/mortadela_con_pistacho_bocatti_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27467.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Lomo al Horno Feteado Var.Log5 Bocatti x 70 g.",
+    "price": 2850.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/lomo_al_horno_feteado_var_log5_bocatti_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000007000/7185.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salame Milán Feteado Var.Log.5 Bocatti x 70 g.",
+    "price": 2850.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/salame_milan_feteado_var_log_5_bocatti_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000007000/7184.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichón Primavera Feteado Zur Linde x 200 g.",
+    "price": 3100.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/salchichon_primavera_feteado_zur_linde_x_200_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3068.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichón con Jamón Feteado Zur Linde x 200 g.",
+    "price": 3100.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/salchichon_con_jamon_feteado_zur_linde_x_200_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3065.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leberwurst Cabaña Argentina x 200 g.",
+    "price": 3200.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/leberwurst_cabana_argentina_x_200_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000010000/10460.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mortadela Mini Cagnoli x 300 g.",
+    "price": 3290.0,
+    "market": "aura",
+    "category": "fiambres",
+    "image": "images/laanonima/mortadela_mini_cagnoli_x_300_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000010000/10942.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

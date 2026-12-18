@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Bebida Isotónica Powerade Uva 500 Ml",
+    "price": 1657.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_isotonica_powerade_uva_500_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24676.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Isotónica Powerade Frutas Tropicales 500 Ml",
+    "price": 1917.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_isotonica_powerade_frutas_tropicales_500_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2806.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Isotónica Powerade Mountain Blast 500 Ml",
+    "price": 1917.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_isotonica_powerade_mountain_blast_500_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2679.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Powerade Naranja x 500 cc.",
+    "price": 1917.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_powerade_naranja_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3896.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Mountain Blast Zero Powerade x 500 cc.",
+    "price": 1917.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_mountain_blast_zero_powerade_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000042000/42414.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Fresh Blue Full Sport x 500 cc.",
+    "price": 2050.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_fresh_blue_full_sport_x_500_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30441.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida de Moras Pet Gatorade Sin Azúcar x 400 cc.",
+    "price": 2350.0,
+    "market": "aura",
+    "category": "gatos",
+    "image": "images/laanonima/bebida_de_moras_pet_gatorade_sin_azucar_x_400_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000031000/31332.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Energizante Speed x 250 cc.",
+    "price": 2400.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/energizante_speed_x_250_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2663.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Energizante Ultra Strawberry Dreams Monster x 473cc",
+    "price": 2533.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_energizante_ultra_strawberry_dreams_monster_x_473cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000042000/42622.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Energizante Monster Peachy Keen 473 Ml",
+    "price": 2533.0,
+    "market": "aura",
+    "category": "isotonicas",
+    "image": "images/laanonima/bebida_energizante_monster_peachy_keen_473_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000033000/33922.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

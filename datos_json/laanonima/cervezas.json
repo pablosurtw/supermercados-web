@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Cerveza Brahma Chopp Lata 473cc x1",
+    "price": 1982.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_brahma_chopp_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24917.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Lata Rubia Andes x 473 cc.",
+    "price": 2065.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_lata_rubia_andes_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13481.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Quilmes Hinchada Lata 473cc x1",
+    "price": 2150.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_quilmes_hinchada_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24916.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Andes Origen Rubia Lata 473cc x1",
+    "price": 2190.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_andes_origen_rubia_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000005000/5783.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Andes Origen Roja Lata 473cc x1",
+    "price": 2340.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_andes_origen_roja_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000005000/5881.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Andes Origen Negra Lata 473cc x1",
+    "price": 2340.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_andes_origen_negra_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000011000/11976.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Stella Artois 0.0% Lata 473cc x1",
+    "price": 2372.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_stella_artois_0_0_lata_473cc_x1.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000025000/25920.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Golden Cero Imperial x 473 cc.",
+    "price": 2550.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_golden_cero_imperial_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30908.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Tostada 0% x 330 cc.",
+    "price": 2625.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_tostada_0_x_330_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000039000/39506.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Cerveza Grolsch Lata x 473 cc.",
+    "price": 2697.0,
+    "market": "aura",
+    "category": "cervezas",
+    "image": "images/laanonima/cerveza_grolsch_lata_x_473_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000006000/6070.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

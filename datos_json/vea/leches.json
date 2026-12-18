@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Leche Condensada Orgánica 395 Grs Nestlé®",
+    "price": 2850.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_condensada_organica_395_grs_nestle.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/875558-230-138?v=638872403883900000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Condensada Descremada Orgánica 395 Grs Nestlé®",
+    "price": 2850.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_condensada_descremada_organica_395_grs_nestle.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/875560-230-138?v=638872403891100000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche En Polvo Descremada La Serenisima 200 Gr",
+    "price": 4390.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_en_polvo_descremada_la_serenisima_200_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/869591-230-138?v=638842270161730000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Condensada 395 Grs Cuisine & Co",
+    "price": 5390.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_condensada_395_grs_cuisine_co.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/601138-230-138?v=637351320253300000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche En Polvo Entera 0 Lactosa X 400 Grs Purisima",
+    "price": 7390.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_en_polvo_entera_0_lactosa_x_400_grs_purisima.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/904300-230-138?v=639111946159500000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche en Polvo Deslactosada 400 Grs Purisima",
+    "price": 7990.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_en_polvo_deslactosada_400_grs_purisima.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/646209-230-138?v=637582880652700000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche en Polvo Clásica 400 Grs La Serenisima",
+    "price": 8290.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_en_polvo_clasica_400_grs_la_serenisima.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/869584-230-138?v=638842270135830000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche En Polvo Descremada La Serenisima 400 Gr",
+    "price": 8690.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_en_polvo_descremada_la_serenisima_400_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/869585-230-138?v=638842270141030000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche en Polvo Nutrifuerza 800 Grs La Lechera",
+    "price": 8990.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_en_polvo_nutrifuerza_800_grs_la_lechera.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/906118-230-138?v=639123178415930000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Polvo 0 Porciento Lactosa 350 Grs Svelty®",
+    "price": 9023.0,
+    "market": "lumina",
+    "category": "leches",
+    "image": "images/vea/leche_polvo_0_porciento_lactosa_350_grs_svelty.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/906130-230-138?v=639123178464030000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

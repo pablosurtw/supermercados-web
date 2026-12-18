@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Salame Bocatti Feteado 70 Gr",
+    "price": 3590.0,
+    "market": "lumina",
+    "category": "fiambres",
+    "image": "images/vea/salame_bocatti_feteado_70_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/904148-230-138?v=639111896861900000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salame Fuet Doina 150 Gr",
+    "price": 4090.0,
+    "market": "lumina",
+    "category": "fiambres",
+    "image": "images/vea/salame_fuet_doina_150_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/793407-230-138?v=638303025676200000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salame Bocatti Feteado 100 Gr",
+    "price": 6190.0,
+    "market": "lumina",
+    "category": "fiambres",
+    "image": "images/vea/salame_bocatti_feteado_100_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/904150-230-138?v=639111897294030000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Pechuga de Pavo Cocida Feteada 150 Grs Campo Austral",
+    "price": 9190.0,
+    "market": "lumina",
+    "category": "fiambres",
+    "image": "images/vea/pechuga_de_pavo_cocida_feteada_150_grs_campo_austral.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/644786-230-138?v=637576825191900000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jamon Cocido Fetas Finas 200 Grs Paladini",
+    "price": 9390.0,
+    "market": "lumina",
+    "category": "fiambres",
+    "image": "images/vea/jamon_cocido_fetas_finas_200_grs_paladini.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/881228-230-138?v=638918376642030000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mortadela Paladini Familiar 500 Gr",
+    "price": 9490.0,
+    "market": "lumina",
+    "category": "fiambres",
+    "image": "images/vea/mortadela_paladini_familiar_500_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/185046-230-138?v=636383463147170000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salame Lario Milan 100 G",
+    "price": 13900.0,
+    "market": "lumina",
+    "category": "fiambres",
+    "image": "images/vea/salame_lario_milan_100_g.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/641685-230-138?v=637558681059330000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jamón Cocido Tripack Máxima X Kg",
+    "price": 14900.0,
+    "market": "lumina",
+    "category": "fiambres",
+    "image": "images/vea/jamon_cocido_tripack_maxima_x_kg.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/824181-230-138?v=638512329651300000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salchichon Con Jamon Lario Feteado Kg",
+    "price": 15000.0,
+    "market": "lumina",
+    "category": "fiambres",
+    "image": "images/vea/salchichon_con_jamon_lario_feteado_kg.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/655691-230-138?v=637613106076100000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jamón Crudo Fetas Finas x 120 Grs Paladini",
+    "price": 15190.0,
+    "market": "lumina",
+    "category": "fiambres",
+    "image": "images/vea/jamon_crudo_fetas_finas_x_120_grs_paladini.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/664087-230-138?v=637667348465800000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

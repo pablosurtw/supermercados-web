@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Limpiador concentrado multiuso Multimax floral rinde 5 lts",
+    "price": 1200.0,
+    "market": "zenith",
+    "category": "limpieza",
+    "image": "images/carrefour/limpiador_concentrado_multiuso_multimax_floral_rinde_5_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/970534-170-170?v=639282800961770000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Limpiador multiuso Multimax para diluir lavanda (rinde 5 litros) 150 ml.",
+    "price": 1350.0,
+    "market": "zenith",
+    "category": "limpieza",
+    "image": "images/carrefour/limpiador_multiuso_multimax_para_diluir_lavanda_rinde_5_litr.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/970341-170-170?v=639282784003400000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Limpiador multiuso Multimax para diluir marina (rinde 5 litros) 150 ml.",
+    "price": 1350.0,
+    "market": "zenith",
+    "category": "limpieza",
+    "image": "images/carrefour/limpiador_multiuso_multimax_para_diluir_marina_rinde_5_litro.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/970428-170-170?v=639282784419030000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Limpiador líquido Procenex vidrios repuesto económico 420 ml",
+    "price": 2500.0,
+    "market": "zenith",
+    "category": "limpieza",
+    "image": "images/carrefour/limpiador_liquido_procenex_vidrios_repuesto_economico_420_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/934883-170-170?v=639251688341700000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Limpiador Vidrios y Multiuso Cif Expert Doypack 450 ml",
+    "price": 2700.0,
+    "market": "zenith",
+    "category": "limpieza",
+    "image": "images/carrefour/limpiador_vidrios_y_multiuso_cif_expert_doypack_450_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/928490-170-170?v=639244002522630000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Lustramuebles en aerosol Carrefour Expert 340 ml",
+    "price": 3710.7,
+    "market": "zenith",
+    "category": "limpieza",
+    "image": "images/carrefour/lustramuebles_en_aerosol_carrefour_expert_340_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/740943-170-170?v=638961492858770000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Limpiador Vidrios y Mulitiuso Cif Expert Doypack 900 ml",
+    "price": 4500.0,
+    "market": "zenith",
+    "category": "limpieza",
+    "image": "images/carrefour/limpiador_vidrios_y_mulitiuso_cif_expert_doypack_900_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/922051-170-170?v=639238750706430000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Limpiador líquido aromatizante Poett frescura de lavanda 1.8 lts.",
+    "price": 4800.0,
+    "market": "zenith",
+    "category": "limpieza",
+    "image": "images/carrefour/limpiador_liquido_aromatizante_poett_frescura_de_lavanda_1_8.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/266383-170-170?v=638055173433830000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Limpiador líquido aromatizante Poett alegra tu día 1.8 lts.",
+    "price": 4800.0,
+    "market": "zenith",
+    "category": "limpieza",
+    "image": "images/carrefour/limpiador_liquido_aromatizante_poett_alegra_tu_dia_1_8_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/267822-170-170?v=638072250821830000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Limpiador líquido aromatizante Poett flores de primavera 1.8 lts.",
+    "price": 4800.0,
+    "market": "zenith",
+    "category": "limpieza",
+    "image": "images/carrefour/limpiador_liquido_aromatizante_poett_flores_de_primavera_1_8.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/266391-170-170?v=638055180384700000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

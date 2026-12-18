@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Medallones de Carne Vacuna Best x 2 un. 110 gr.",
+    "price": 1750.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallones_de_carne_vacuna_best_x_2_un_110_gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3261.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallonesde Carne Vacuna con Soja x 2 La Blanca x 112 g.",
+    "price": 1950.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallonesde_carne_vacuna_con_soja_x_2_la_blanca_x_112_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000037000/37578.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones Carne Vacuna con Soja x 2 Un. Tres Cruces x 110 g.",
+    "price": 1950.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallones_carne_vacuna_con_soja_x_2_un_tres_cruces_x_110_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29996.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones de Carne Vacuna Doble Swift x 2 un. 112 gr.",
+    "price": 2650.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallones_de_carne_vacuna_doble_swift_x_2_un_112_gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2559.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones Carne Vacuna Mega X2 U Swift x 160 g.",
+    "price": 3500.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallones_carne_vacuna_mega_x2_u_swift_x_160_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000028000/28389.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesa Carne Vacuna Finitas x 2 Un. Paty x 110 g.",
+    "price": 3800.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/hamburguesa_carne_vacuna_finitas_x_2_un_paty_x_110_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3221.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesas de Carne Vacuna La Anónima x 2 un. 110 gr.",
+    "price": 3900.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/hamburguesas_de_carne_vacuna_la_anonima_x_2_un_110_gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3166.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones de Carne Vacuna Best x 4 un. 276 gr.",
+    "price": 4750.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallones_de_carne_vacuna_best_x_4_un_276_gr.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3165.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones de Carne Vacuna x 4 Un. Barfy x 276 g.",
+    "price": 4850.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/medallones_de_carne_vacuna_x_4_un_barfy_x_276_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29901.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesa de Carne Vacuna Clásica Doble Plus Swift x 2 un. 160 gr.",
+    "price": 4950.0,
+    "market": "aura",
+    "category": "hamburguesas",
+    "image": "images/laanonima/hamburguesa_de_carne_vacuna_clasica_doble_plus_swift_x_2_un.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000000/898.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

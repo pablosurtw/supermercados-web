@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Arroz Molinos Ala largo fino 00000 bolsa 500 g.",
+    "price": 1300.0,
+    "market": "zenith",
+    "category": "arroz",
+    "image": "images/carrefour/arroz_molinos_ala_largo_fino_00000_bolsa_500_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/890068-170-170?v=639167119942330000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Arroz integral Molinos Ala bolsa 500 g.",
+    "price": 1500.0,
+    "market": "zenith",
+    "category": "arroz",
+    "image": "images/carrefour/arroz_integral_molinos_ala_bolsa_500_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/890074-170-170?v=639167122275200000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Arroz largo fino Crucero 00000 1 kg.",
+    "price": 1500.0,
+    "market": "zenith",
+    "category": "arroz",
+    "image": "images/carrefour/arroz_largo_fino_crucero_00000_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/890114-170-170?v=639167133795800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Arroz largo fino 00000 Carrefour Classic en bolsa 1 kg.",
+    "price": 1690.0,
+    "market": "zenith",
+    "category": "arroz",
+    "image": "images/carrefour/arroz_largo_fino_00000_carrefour_classic_en_bolsa_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/537494-170-170?v=638549455207900000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Arroz parboil Gallo oro en bolsa 500 g",
+    "price": 1700.0,
+    "market": "zenith",
+    "category": "arroz",
+    "image": "images/carrefour/arroz_parboil_gallo_oro_en_bolsa_500_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/914012-170-170?v=639222228918870000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Arroz parboil Carrefour Classic en bolsa 1 kg.",
+    "price": 1870.6,
+    "market": "zenith",
+    "category": "arroz",
+    "image": "images/carrefour/arroz_parboil_carrefour_classic_en_bolsa_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/890089-170-170?v=639167125887400000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Arroz largo fino 00000 Dos Hermanos bolsa 1 kg.",
+    "price": 2099.0,
+    "market": "zenith",
+    "category": "arroz",
+    "image": "images/carrefour/arroz_largo_fino_00000_dos_hermanos_bolsa_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/890062-170-170?v=639167119017900000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Arroz largo fino Molinos Ala 1 kg.",
+    "price": 2200.0,
+    "market": "zenith",
+    "category": "arroz",
+    "image": "images/carrefour/arroz_largo_fino_molinos_ala_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/890067-170-170?v=639167119789670000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Arroz largo fino 00000 Lucchetti 1 kg.",
+    "price": 2200.0,
+    "market": "zenith",
+    "category": "arroz",
+    "image": "images/carrefour/arroz_largo_fino_00000_lucchetti_1_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/938811-170-170?v=639257815559570000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Arroz doble Gallo 500 g",
+    "price": 2225.0,
+    "market": "zenith",
+    "category": "arroz",
+    "image": "images/carrefour/arroz_doble_gallo_500_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/938810-170-170?v=639257815429330000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  }
+]

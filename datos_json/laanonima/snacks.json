@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Palitos Salados Nikitos x 120 g.",
+    "price": 1150.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/palitos_salados_nikitos_x_120_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13194.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Palitos de Maíz con Queso Nikitos x 100 g.",
+    "price": 1150.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/palitos_de_maiz_con_queso_nikitos_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13193.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Maní Tostado sin Sal Maní King x 100 g.",
+    "price": 1250.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/mani_tostado_sin_sal_mani_king_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000024000/24794.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Snacks Pizzitos sabor Jamón y Queso Nikitos x 100 g.",
+    "price": 1300.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/snacks_pizzitos_sabor_jamon_y_queso_nikitos_x_100_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000015000/15605.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Palitos Salados Krach-Itos x 70 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/palitos_salados_krach_itos_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000022000/22802.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Maní Tostado Salado Croppers x 105 g.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/mani_tostado_salado_croppers_x_105_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27665.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papas Fritas Clásicas Nikitos x 70 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/papas_fritas_clasicas_nikitos_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13191.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papas Fritas corte Americano Nikitos x 70 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/papas_fritas_corte_americano_nikitos_x_70_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13195.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Tubos de Maíz X-Treme Hot Krachitos x 45 g.",
+    "price": 1800.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/tubos_de_maiz_x_treme_hot_krachitos_x_45_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000029000/29562.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papas Fritas Corte Americano sabor Picante Limón Nikitos x 65 g.",
+    "price": 1800.0,
+    "market": "aura",
+    "category": "snacks",
+    "image": "images/laanonima/papas_fritas_corte_americano_sabor_picante_limon_nikitos_x_6.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30339.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

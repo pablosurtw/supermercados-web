@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Leche Chocolatada Tutti 200ml",
+    "price": 1019.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_chocolatada_tutti_200ml.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/306588-230-230?v=639280992229730000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Entera La Serenisima Fort C 200 Cc",
+    "price": 1409.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_entera_la_serenisima_fort_c_200_cc.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307824-230-230?v=638363829965170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Descremada Check Larga Vida 1l",
+    "price": 1599.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_descremada_check_larga_vida_1l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/315951-230-230?v=638884572394570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Entera Check Larga Vida 1 L",
+    "price": 1599.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_entera_check_larga_vida_1_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/355416-230-230?v=638841438251530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Uat Check 0% Lactosa 1l",
+    "price": 1599.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_uat_check_0_lactosa_1l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/388325-230-230?v=639190270687070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Entera Casanto 1 L",
+    "price": 2019.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_entera_casanto_1_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/311669-230-230?v=638774892436500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Entera La Serenísima Multivitaminas 3% 1 L",
+    "price": 2229.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_entera_la_serenisima_multivitaminas_3_1_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/266127-230-230?v=638736045324530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Descremada La Serenísima Multivitaminas 1% 1 L",
+    "price": 2229.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_descremada_la_serenisima_multivitaminas_1_1_l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/266097-230-230?v=638736079225830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Fresca La Serenisima Protein 1l",
+    "price": 2479.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_fresca_la_serenisima_protein_1l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/390421-230-230?v=639228498140930000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Fresca La Serenisima Zero Lactosa 1l",
+    "price": 2479.0,
+    "market": "terra",
+    "category": "leches",
+    "image": "images/changomas/leche_fresca_la_serenisima_zero_lactosa_1l.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/390407-230-230?v=639306024146270000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Alimento húmedo para perro Pedigree 100 g. adultos carne",
+    "price": 1000.0,
+    "market": "zenith",
+    "category": "perros",
+    "image": "images/carrefour/alimento_humedo_para_perro_pedigree_100_g_adultos_carne.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/273967-170-170?v=639122880150570000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento húmedo para perro Pedigree 100 g. adultos pequeños carne",
+    "price": 1000.0,
+    "market": "zenith",
+    "category": "perros",
+    "image": "images/carrefour/alimento_humedo_para_perro_pedigree_100_g_adultos_pequenos_c.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274113-170-170?v=639122880483930000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento húmedo para perro Pedigree 100 g. adultos pequeños pollo",
+    "price": 1000.0,
+    "market": "zenith",
+    "category": "perros",
+    "image": "images/carrefour/alimento_humedo_para_perro_pedigree_100_g_adultos_pequenos_p.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274217-170-170?v=639122881609000000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento húmedo para perro Pedigree 100 g. adultos pollo",
+    "price": 1000.0,
+    "market": "zenith",
+    "category": "perros",
+    "image": "images/carrefour/alimento_humedo_para_perro_pedigree_100_g_adultos_pollo.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/256070-170-170?v=639122880586970000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento húmedo para perro Carrefour 100 g. adultos carne",
+    "price": 1300.0,
+    "market": "zenith",
+    "category": "perros",
+    "image": "images/carrefour/alimento_humedo_para_perro_carrefour_100_g_adultos_carne.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/273949-170-170?v=639101475308130000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Snack para perros Pedigree Biscrok 100 g.",
+    "price": 1466.67,
+    "market": "zenith",
+    "category": "perros",
+    "image": "images/carrefour/snack_para_perros_pedigree_biscrok_100_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274929-170-170?v=638119715408930000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Snack para perros Pedigree Rodeo 4 u. carne",
+    "price": 1866.67,
+    "market": "zenith",
+    "category": "perros",
+    "image": "images/carrefour/snack_para_perros_pedigree_rodeo_4_u_carne.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/274930-170-170?v=638119716688900000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Snack para perros Pedigree Dentastix 7 u. razas medianas",
+    "price": 3600.0,
+    "market": "zenith",
+    "category": "perros",
+    "image": "images/carrefour/snack_para_perros_pedigree_dentastix_7_u_razas_medianas.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/161336-170-170?v=637467657194300000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento seco para perro Pedigree 3 kg. adultos pequeños",
+    "price": 9750.0,
+    "market": "zenith",
+    "category": "perros",
+    "image": "images/carrefour/alimento_seco_para_perro_pedigree_3_kg_adultos_pequenos.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/256210-170-170?v=639122880949530000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento seco para perro Voraz adultos sabor carne 15 kg",
+    "price": 27000.0,
+    "market": "zenith",
+    "category": "perros",
+    "image": "images/carrefour/alimento_seco_para_perro_voraz_adultos_sabor_carne_15_kg.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/218498-170-170?v=637701603647170000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

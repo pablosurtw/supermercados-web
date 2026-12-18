@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Isotonico Zero Fresa-kiwi 400 Ml Gatorade",
+    "price": 1272.0,
+    "market": "lumina",
+    "category": "gatos",
+    "image": "images/vea/isotonico_zero_fresa_kiwi_400_ml_gatorade.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/899167-230-138?v=639070476426700000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Isotonico Zero Moras 400 Ml Gatorade",
+    "price": 1272.0,
+    "market": "lumina",
+    "category": "gatos",
+    "image": "images/vea/isotonico_zero_moras_400_ml_gatorade.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/899166-230-138?v=639070476422700000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Isotónica Mountain Blast 500 Ml Powerade",
+    "price": 1553.5,
+    "market": "lumina",
+    "category": "isotonicas",
+    "image": "images/vea/bebida_isotonica_mountain_blast_500_ml_powerade.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/895513-230-138?v=639045288301400000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Isotonico Powerade Frutas Tropical 500cc",
+    "price": 1553.5,
+    "market": "lumina",
+    "category": "isotonicas",
+    "image": "images/vea/isotonico_powerade_frutas_tropical_500cc.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/927894-230-138?v=639245543518200000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Isotónica Sabor Manzana 500 Ml Powerade",
+    "price": 1553.5,
+    "market": "lumina",
+    "category": "isotonicas",
+    "image": "images/vea/bebida_isotonica_sabor_manzana_500_ml_powerade.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/895147-230-138?v=639033969998830000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Isotónica Sabor Uva 500 Ml Powerade",
+    "price": 1553.5,
+    "market": "lumina",
+    "category": "isotonicas",
+    "image": "images/vea/bebida_isotonica_sabor_uva_500_ml_powerade.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/926771-230-138?v=639240606244330000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Isotónica Sabor Mountain Blast 995 Cc Powerade",
+    "price": 1748.5,
+    "market": "lumina",
+    "category": "isotonicas",
+    "image": "images/vea/bebida_isotonica_sabor_mountain_blast_995_cc_powerade.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/895165-230-138?v=639033970076330000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Isotónica Sabor Frutas Tropicales 995 Ml Powerade",
+    "price": 1748.5,
+    "market": "lumina",
+    "category": "isotonicas",
+    "image": "images/vea/bebida_isotonica_sabor_frutas_tropicales_995_ml_powerade.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/895517-230-138?v=639045290475230000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Isotónica Gatorade Manzana Botella 500mlx1",
+    "price": 1752.0,
+    "market": "lumina",
+    "category": "gatos",
+    "image": "images/vea/isotonica_gatorade_manzana_botella_500mlx1.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/793459-230-138?v=638303241676900000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Isotónica Gatorade Cool Blue Botella 500mlx1",
+    "price": 1752.0,
+    "market": "lumina",
+    "category": "gatos",
+    "image": "images/vea/isotonica_gatorade_cool_blue_botella_500mlx1.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/793457-230-138?v=638303241669170000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

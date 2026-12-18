@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Esponja Lavavaj Pintada Lisa Virulana 1u",
+    "price": 558.35,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_lavavaj_pintada_lisa_virulana_1u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/350455-230-230?v=638786985445500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Multiuso Virulana 1 U",
+    "price": 597.35,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_multiuso_virulana_1_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/350453-230-230?v=638786984563770000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Virulana Cuadraditos 1u",
+    "price": 655.85,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_virulana_cuadraditos_1u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/350452-230-230?v=638786983695170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Esfrebom Teflón",
+    "price": 779.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_esfrebom_teflon.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/352615-230-230?v=638814568348330000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Check Ultrafina 1un",
+    "price": 809.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_check_ultrafina_1un.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/296154-230-230?v=638901936242100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Sed Metal Hogar Acero Inoxidable",
+    "price": 839.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_sed_metal_hogar_acero_inoxidable.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/277571-230-230?v=638158198224030000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja Task Multiuso",
+    "price": 879.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_task_multiuso.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/373808-230-230?v=639034764280400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Paño Multiuso Check Amarillo 1 U",
+    "price": 1149.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/pano_multiuso_check_amarillo_1_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/254716-230-230?v=638841456450430000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Trapo Piso Check Gris 47 X 50 Cm",
+    "price": 1199.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/trapo_piso_check_gris_47_x_50_cm.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/280126-230-230?v=638905356653100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Esponja De Acero Inoxidable Mortimer 1 Un",
+    "price": 1249.0,
+    "market": "terra",
+    "category": "limpieza",
+    "image": "images/changomas/esponja_de_acero_inoxidable_mortimer_1_un.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/252958-230-230?v=637935177826530000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

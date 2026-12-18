@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Aceite Mezcla Siglo de Oro x 900 cc.",
+    "price": 3300.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_mezcla_siglo_de_oro_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1511.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite Mezcla Cocinero x 900 cc.",
+    "price": 3647.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_mezcla_cocinero_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3781.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite de Girasol Legitimo x 900 cc.",
+    "price": 4350.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_de_girasol_legitimo_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000019000/19262.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite de Girasol Cocinero x 900 cc.",
+    "price": 4650.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_de_girasol_cocinero_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1961.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite de Girasol Cañuelas x 900 cc.",
+    "price": 4650.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_de_girasol_canuelas_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000012000/12455.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rocio Vegetal sin Manteca con Harina Mama Cocina x 150 cc.",
+    "price": 4650.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/rocio_vegetal_sin_manteca_con_harina_mama_cocina_x_150_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000010000/10462.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite de Girasol Natura x 900 cc.",
+    "price": 4750.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_de_girasol_natura_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2943.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rocío Vegetal de Aceite Girasol Natura x 126 cc.",
+    "price": 4850.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/rocio_vegetal_de_aceite_girasol_natura_x_126_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000000/407.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Aceite de Girasol Pureza x 900 cc.",
+    "price": 4850.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/aceite_de_girasol_pureza_x_900_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000011000/11390.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rocío Vegetal La Anónima x 120 g.",
+    "price": 5150.0,
+    "market": "aura",
+    "category": "aceite",
+    "image": "images/laanonima/rocio_vegetal_la_anonima_x_120_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27404.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

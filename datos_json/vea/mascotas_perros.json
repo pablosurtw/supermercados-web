@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Alimento Para Perro Humedo Pedigree Adulto Pequeño Pollo 100gr",
+    "price": 993.33,
+    "market": "lumina",
+    "category": "perros",
+    "image": "images/vea/alimento_para_perro_humedo_pedigree_adulto_pequeno_pollo_100.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/586408-230-138?v=637265784186270000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento para Perros Húmedo Sabor Carne Adulto 100 Grs Pedigree",
+    "price": 993.33,
+    "market": "lumina",
+    "category": "perros",
+    "image": "images/vea/alimento_para_perros_humedo_sabor_carne_adulto_100_grs_pedig.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/586400-230-138?v=637265784159370000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Para Perro Humedo Pedigree Adulto Pequeño Carne 100gr",
+    "price": 993.33,
+    "market": "lumina",
+    "category": "perros",
+    "image": "images/vea/alimento_para_perro_humedo_pedigree_adulto_pequeno_carne_100.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/586406-230-138?v=637265784180800000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento para Perros Húmedo Sabor Carne Adulto Senior 100 Grs Pedigree",
+    "price": 993.33,
+    "market": "lumina",
+    "category": "perros",
+    "image": "images/vea/alimento_para_perros_humedo_sabor_carne_adulto_senior_100_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/586440-230-138?v=637265784323230000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento para Perros Húmedo Sabor Pollo Adulto 100 Grs Pedigree",
+    "price": 993.33,
+    "market": "lumina",
+    "category": "perros",
+    "image": "images/vea/alimento_para_perros_humedo_sabor_pollo_adulto_100_grs_pedig.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/586401-230-138?v=637265784163730000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Para Perro Humedo Pedigree Cachorro Mediano Grande Carne 85gr",
+    "price": 993.33,
+    "market": "lumina",
+    "category": "perros",
+    "image": "images/vea/alimento_para_perro_humedo_pedigree_cachorro_mediano_grande.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/586407-230-138?v=637265784183170000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento para Perros Húmedo Sabor Carne Adultos 100 Grs King Food",
+    "price": 1190.0,
+    "market": "lumina",
+    "category": "perros",
+    "image": "images/vea/alimento_para_perros_humedo_sabor_carne_adultos_100_grs_king.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/554615-230-138?v=637087364334530000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Para Perro Humedo Pets Class Adulto Carne 100gr",
+    "price": 1290.0,
+    "market": "lumina",
+    "category": "perros",
+    "image": "images/vea/alimento_para_perro_humedo_pets_class_adulto_carne_100gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/685499-230-138?v=637786569876600000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Para Perro Humedo Pets Class Adulto Pollo 100gr",
+    "price": 1290.0,
+    "market": "lumina",
+    "category": "perros",
+    "image": "images/vea/alimento_para_perro_humedo_pets_class_adulto_pollo_100gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/554611-230-138?v=637087364316400000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Para Perro Sabrositos Cachorro Mediano/grande Carne, Cereales Y Vegetales 3kg",
+    "price": 9790.0,
+    "market": "lumina",
+    "category": "perros",
+    "image": "images/vea/alimento_para_perro_sabrositos_cachorro_mediano_grande_carne.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/918803-230-138?v=639173075938270000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Aperitivo sin alcohol Serrano Terma Cero 1,35 lts",
+    "price": 2490.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/aperitivo_sin_alcohol_serrano_terma_cero_1_35_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944074-170-170?v=639269023787500000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Aperitivo sin alcohol Pomelo Terma Cero 1,35 lts",
+    "price": 2490.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/aperitivo_sin_alcohol_pomelo_terma_cero_1_35_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944095-170-170?v=639269030176270000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Aperitivo sin alcohol Cuyano Terma Cero 1,35 lts",
+    "price": 2490.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/aperitivo_sin_alcohol_cuyano_terma_cero_1_35_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/822406-170-170?v=639083181749830000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Aperitivo sin alcohol Limón Terma Cero 1,35 lts",
+    "price": 2490.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/aperitivo_sin_alcohol_limon_terma_cero_1_35_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944085-170-170?v=639269027713100000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Aperitivo sin alcohol Pomelo Terma sin azúcar 1,35 lts",
+    "price": 2490.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/aperitivo_sin_alcohol_pomelo_terma_sin_azucar_1_35_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944097-170-170?v=639269030595430000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Aperitivo sin alcohol Gancia americano 0% en lata 473 ml",
+    "price": 3250.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/aperitivo_sin_alcohol_gancia_americano_0_en_lata_473_ml.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/821598-170-170?v=639087411295700000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Aperitivo sin alcohol Limón Terma Light 1,75 lts",
+    "price": 3500.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/aperitivo_sin_alcohol_limon_terma_light_1_75_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944082-170-170?v=639269025752070000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Aperitivo sin alcohol Serrano Terma 1,7 lts",
+    "price": 3500.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/aperitivo_sin_alcohol_serrano_terma_1_7_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944066-170-170?v=639269021698830000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Aperitivo sin alcohol Pomelo Rosado Terma 1,75 lts",
+    "price": 3500.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/aperitivo_sin_alcohol_pomelo_rosado_terma_1_75_lts.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/944078-170-170?v=639269024707270000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  },
+  {
+    "name": "Vermouth Carpano Rosso 950 cc.",
+    "price": 8385.0,
+    "market": "zenith",
+    "category": "cervezas",
+    "image": "images/carrefour/vermouth_carpano_rosso_950_cc.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/226760-170-170?v=637715449423800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-17"
+  }
+]

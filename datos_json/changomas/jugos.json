@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Jugo En Polvo Bc Manzana Roja 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_manzana_roja_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218315-230-230?v=637854287006100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Mango Y Naranja 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_mango_y_naranja_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218317-230-230?v=637854287013470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Naranja 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_naranja_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/217813-230-230?v=637854086543670000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Naranja Dulce 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_naranja_dulce_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218316-230-230?v=637854287010630000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Pomelo Rosado 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_pomelo_rosado_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218320-230-230?v=637854287023500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Mix Frutal 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_mix_frutal_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218324-230-230?v=637854287036600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Pomelo Amarillo 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_pomelo_amarillo_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218323-230-230?v=637854287033000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Frutilla Y Limón 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_frutilla_y_limon_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218321-230-230?v=637854287026300000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Bc Limonada 7g",
+    "price": 419.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_bc_limonada_7g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/218318-230-230?v=637854287017230000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Tang Naranja Dulce 15 G",
+    "price": 599.0,
+    "market": "terra",
+    "category": "jugos",
+    "image": "images/changomas/jugo_en_polvo_tang_naranja_dulce_15_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313507-230-230?v=638412970013970000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

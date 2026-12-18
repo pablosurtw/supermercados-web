@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Papel Higiénico Campanita Hoja Simple 4 U",
+    "price": 1290.0,
+    "market": "lumina",
+    "category": "papeles",
+    "image": "images/vea/papel_higienico_campanita_hoja_simple_4_u.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/884484-230-138?v=638943140251030000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rollo de Cocina Doble Hoja 19 Cm x 18.7 Cm x 3 Un Sol Mayor",
+    "price": 1390.0,
+    "market": "lumina",
+    "category": "papeles",
+    "image": "images/vea/rollo_de_cocina_doble_hoja_19_cm_x_18_7_cm_x_3_un_sol_mayor.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/687265-230-138?v=637795857659670000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higiénico Fresh Hoja Simple 30 Mts x 4 Un Higienol",
+    "price": 1890.0,
+    "market": "lumina",
+    "category": "papeles",
+    "image": "images/vea/papel_higienico_fresh_hoja_simple_30_mts_x_4_un_higienol.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/844203-230-138?v=638660829758530000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rollo De Cocina Elegante 3 U",
+    "price": 1990.0,
+    "market": "lumina",
+    "category": "papeles",
+    "image": "images/vea/rollo_de_cocina_elegante_3_u.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/809026-230-138?v=638430898874900000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rollo Cocina Doble Hoja 50 X 3 Un Home Care",
+    "price": 2190.0,
+    "market": "lumina",
+    "category": "papeles",
+    "image": "images/vea/rollo_cocina_doble_hoja_50_x_3_un_home_care.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/937438-230-138?v=639289659454570000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higienico Simple Hoja 4x30 M Family Care",
+    "price": 2290.0,
+    "market": "lumina",
+    "category": "papeles",
+    "image": "images/vea/papel_higienico_simple_hoja_4x30_m_family_care.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/825289-230-138?v=638530365676170000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel de Cocina Doble Hoja 200 Paños x 1 Un Sussex",
+    "price": 2450.0,
+    "market": "lumina",
+    "category": "papeles",
+    "image": "images/vea/papel_de_cocina_doble_hoja_200_panos_x_1_un_sussex.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/863782-230-138?v=638803497919000000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rollo Cocina Doble Hoja 200 Paños X 1 Un Home Care.",
+    "price": 2790.0,
+    "market": "lumina",
+    "category": "papeles",
+    "image": "images/vea/rollo_cocina_doble_hoja_200_panos_x_1_un_home_care.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/937437-230-138?v=639289659235500000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Papel Higienico Elegante Simple Hoja 4x30m",
+    "price": 2790.0,
+    "market": "lumina",
+    "category": "papeles",
+    "image": "images/vea/papel_higienico_elegante_simple_hoja_4x30m.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/809027-230-138?v=638430898878800000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Rollo Cocina Elegante Doble Hoja Gigante 1x200 Paños",
+    "price": 2890.0,
+    "market": "lumina",
+    "category": "papeles",
+    "image": "images/vea/rollo_cocina_elegante_doble_hoja_gigante_1x200_panos.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/809037-230-138?v=638430898914000000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

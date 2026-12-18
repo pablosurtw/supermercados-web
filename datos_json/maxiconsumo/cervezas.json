@@ -1,0 +1,92 @@
+[
+  {
+    "name": "CERVEZA ZEUS 473 CC",
+    "price": 1399.91,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_zeus_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28190_1753932956688ae49c567515.72263692.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA QUILMES 0.0 SIN ALCOHOL 473 CC",
+    "price": 1449.89,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_quilmes_0_0_sin_alcohol_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25859_1754971253689abc753d98d6.13910610.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA BRAHMA CHOPP 473 CC",
+    "price": 1699.91,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_brahma_chopp_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27864_17876292066a8d0e96ed0624.36899018.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA QUILMES STOUT 473 CC",
+    "price": 1799.9,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_quilmes_stout_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27221.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA QUILMES LATA 473 CC",
+    "price": 1799.9,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_quilmes_lata_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/4/2/4240_172265673666ada7e07926c0.00943357.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA SCHNEIDER AFA 473 CC",
+    "price": 1899.91,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_schneider_afa_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20774.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA ANDES ORIGEN ROJA 473 cc",
+    "price": 2049.9,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_andes_origen_roja_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25900_1719547587667e36c3a9fb96.18097114.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA BUDWEISER 710 CC",
+    "price": 2699.91,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_budweiser_710_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20247_1719547582667e36be1141b6.32054112.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA BRAHMA LATA 710 CC",
+    "price": 2999.0,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_brahma_lata_710_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/2375_1768880763696efa7b750604.77541425.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA STELLA ARTOIS 473 CC",
+    "price": 3115.01,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_stella_artois_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/4/24558.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

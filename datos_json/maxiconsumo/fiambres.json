@@ -1,0 +1,92 @@
+[
+  {
+    "name": "SALCHICHON 214 CON JAMON 280 GR",
+    "price": 3819.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/salchichon_214_con_jamon_280_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27194_17843457146a5af472896525.34811068.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FIAMBRE LA RESIDENCIA RECTANGULAR 1 kg",
+    "price": 5199.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/fiambre_la_residencia_rectangular_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27274.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FIAMBRE PARA EMPAREDADOS LA CASONA1 KG",
+    "price": 5199.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/fiambre_para_emparedados_la_casona1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26074_17704362516986b69be3afc6.71247756.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FIAMBRE DE CERDO MAROLIO PATA 1 KG",
+    "price": 9299.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/fiambre_de_cerdo_marolio_pata_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23609.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FIAMBRE DE CERDO SADIA 1 KG",
+    "price": 9899.91,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/fiambre_de_cerdo_sadia_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17242_1765424450693a3d426ba7c8.40650517.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "MORTADELA LA CASONA BOCHA CHICA 1 KG",
+    "price": 9949.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/mortadela_la_casona_bocha_chica_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26068_17704362516986b69bcfe468.85223306.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "PANCETA MAROLIO AHUMADA TIERNIZADA X 1 KG",
+    "price": 10949.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/panceta_marolio_ahumada_tiernizada_x_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/18054.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JAMON COCIDO MAROLIO 1 KG",
+    "price": 13299.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/jamon_cocido_marolio_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/18051.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JAMON COCIDO SADIA 1 KG",
+    "price": 14449.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/jamon_cocido_sadia_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17241_1765424450693a3d422cbf42.68151007.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SALAME MAROLIO MILAN 1/2 1 KG",
+    "price": 15399.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/salame_marolio_milan_1_2_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/18053.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

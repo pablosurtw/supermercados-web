@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Polvo para preparar Salsa Blanca Dos Anclas x 40 g.",
+    "price": 875.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/polvo_para_preparar_salsa_blanca_dos_anclas_x_40_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000007000/7726.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Ajo en Polvo Deshidratado Dos Anclas x 20 g.",
+    "price": 1438.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/ajo_en_polvo_deshidratado_dos_anclas_x_20_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000018000/18334.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Entrefina Paquete Dos Anclas x 500 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/sal_entrefina_paquete_dos_anclas_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30388.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Gruesa Paquete Dos Anclas x 500 g.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/sal_gruesa_paquete_dos_anclas_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30387.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Condimento para Pizza Dos Anclas x 25 g.",
+    "price": 1563.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/condimento_para_pizza_dos_anclas_x_25_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000006000/6918.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Gruesa Dos Anclas Estuche x 500 g.",
+    "price": 1600.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/sal_gruesa_dos_anclas_estuche_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000003000/3639.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Oregano Doy Pack Dos Anclas x 25 g.",
+    "price": 1625.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/oregano_doy_pack_dos_anclas_x_25_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000037000/37606.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Fina Paquete Dos Anclas x 500 g.",
+    "price": 1643.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/sal_fina_paquete_dos_anclas_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27748.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Sal Entrefina Parrillera Dos Anclas Estuche x 500 g.",
+    "price": 1750.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/sal_entrefina_parrillera_dos_anclas_estuche_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2411.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Perejil Deshidratado Dos Anclas x 25 g.",
+    "price": 2000.0,
+    "market": "aura",
+    "category": "sal",
+    "image": "images/laanonima/perejil_deshidratado_dos_anclas_x_25_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000018000/18592.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

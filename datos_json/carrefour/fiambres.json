@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Jamón cocido feteado Bulnez 150 grs",
+    "price": 2590.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/jamon_cocido_feteado_bulnez_150_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834054-170-170?v=639102204398870000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Paleta de cerdo feteado Bulnez 150 grs",
+    "price": 3140.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/paleta_de_cerdo_feteado_bulnez_150_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/882039-170-170?v=639155003530930000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jamón cocido Lario feteado 150 g.",
+    "price": 3520.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/jamon_cocido_lario_feteado_150_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843568-170-170?v=639106725221200000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leberwurst Paladini 250 g.",
+    "price": 3729.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/leberwurst_paladini_250_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843491-170-170?v=639106714908830000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jamón crudo feteado Bulnez 150 grs",
+    "price": 4500.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/jamon_crudo_feteado_bulnez_150_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/882033-170-170?v=639154992286900000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Salame tipo milán Lario picado fino feteado 150 g.",
+    "price": 4540.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/salame_tipo_milan_lario_picado_fino_feteado_150_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843563-170-170?v=639106724665700000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Lomo de cerdo feteado Paladini 120 g.",
+    "price": 4890.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/lomo_de_cerdo_feteado_paladini_120_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843505-170-170?v=639106716725470000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jamón cocido Puente de Ronda 200 grs",
+    "price": 5790.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/jamon_cocido_puente_de_ronda_200_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/937129-170-170?v=639253539426630000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jamón cocido feteado Paladini 200 g.",
+    "price": 5999.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/jamon_cocido_feteado_paladini_200_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843498-170-170?v=639106715761500000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jamón cocido Paladini 150 g.",
+    "price": 6005.0,
+    "market": "zenith",
+    "category": "fiambres",
+    "image": "images/carrefour/jamon_cocido_paladini_150_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/843507-170-170?v=639106716949570000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

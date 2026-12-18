@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Yogur firme La Serenísima entero sabor vainilla 120 grs",
+    "price": 941.85,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/yogur_firme_la_serenisima_entero_sabor_vainilla_120_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/849317-170-170?v=639119604531100000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Yogur cremoso La Serenísima descremado sabor vainilla 120 grs",
+    "price": 941.85,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/yogur_cremoso_la_serenisima_descremado_sabor_vainilla_120_gr.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/849305-170-170?v=639119595659930000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Yogur natural La Serenísima cremoso 120 grs",
+    "price": 941.85,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/yogur_natural_la_serenisima_cremoso_120_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/996276-170-170?v=639307857422730000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Yogur griego Yogurísimo sabor vainilla 140 grs",
+    "price": 1650.35,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/yogur_griego_yogurisimo_sabor_vainilla_140_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834043-170-170?v=639102196766400000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Yogur griego Yogurísimo sabor frutilla 140 grs",
+    "price": 1650.35,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/yogur_griego_yogurisimo_sabor_frutilla_140_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834064-170-170?v=639102209151830000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Yogur griego natural Yogurísimo sin endulzar 190 grs",
+    "price": 2332.85,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/yogur_griego_natural_yogurisimo_sin_endulzar_190_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834014-170-170?v=639102190831630000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Yogur batido Ser PRO+ 15 g de proteínas sabor natural 175 grs",
+    "price": 2434.25,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/yogur_batido_ser_pro_15_g_de_proteinas_sabor_natural_175_grs.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/978368-170-170?v=639289635357500000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Yogur batido Ser PRO+ 15 g de proteínas sabor frutos rojos 175 grs",
+    "price": 2434.25,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/yogur_batido_ser_pro_15_g_de_proteinas_sabor_frutos_rojos_17.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/978376-170-170?v=639289635617670000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Yogur bebible Ser PRO+ 15 g de proteínas sabor frutilla y arándanos 190 grs",
+    "price": 2434.25,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/yogur_bebible_ser_pro_15_g_de_proteinas_sabor_frutilla_y_ara.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/978384-170-170?v=639289635891130000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Yogur bebible Ser PRO+ 15 g de proteínas sabor vainilla 190 grs",
+    "price": 2434.25,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/yogur_bebible_ser_pro_15_g_de_proteinas_sabor_vainilla_190_g.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/978408-170-170?v=639289639333830000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

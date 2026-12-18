@@ -1,0 +1,92 @@
+[
+  {
+    "name": "CAFE ARLISTAN SUAVE 50 GR",
+    "price": 2399.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_arlistan_suave_50_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/0/600.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "MALTA EL POCILLO CON LECHE 125 GR",
+    "price": 2749.89,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/malta_el_pocillo_con_leche_125_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23141.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE LA VIRGINIA INSTANTANEO CLASICO 50 GR",
+    "price": 2799.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_la_virginia_instantaneo_clasico_50_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/7/3/734.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE LA VIRGINIA INSTANTANEO SUAVE 50 GR",
+    "price": 2799.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_la_virginia_instantaneo_suave_50_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/22162.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "MALTA MALTIFE DOYPACK 115 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/malta_maltife_doypack_115_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/2/628_175773484168c4e7b92d6449.02118640.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE BONAFIDE SENSACIONES SUAVE 125 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_bonafide_sensaciones_suave_125_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/6/6682_1754971240689abc6854a182.53985533.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE BONAFIDE SENSACIONES INTENSO 125 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_bonafide_sensaciones_intenso_125_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/6/6684_1754971240689abc686a3903.62049763.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE DOLCA SUAVE 50 GR",
+    "price": 3199.0,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_dolca_suave_50_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/9/19448_172498983266d14188cb19a4.58176744.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE LA MORENITA MOLIDO CLASICO 125 GR",
+    "price": 3249.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_la_morenita_molido_clasico_125_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/3/630.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE LA VIRGINIA MOLIDO 125 GR",
+    "price": 3299.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_la_virginia_molido_125_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/4/644.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

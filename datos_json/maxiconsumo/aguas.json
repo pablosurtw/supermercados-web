@@ -1,0 +1,92 @@
+[
+  {
+    "name": "AGUA CELLIER 600 ML",
+    "price": 499.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_cellier_600_ml.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27657_1679457638641a7d66d9a735.96530638.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA 401 2 LT",
+    "price": 749.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_401_2_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28854_177164555769992a7568b439.00222218.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA DASH BAJA SODIO 2 LT",
+    "price": 799.91,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_dash_baja_sodio_2_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/7/8/7880_177376475069b9808e36b0b1.29166651.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA CELLIER 2 LT",
+    "price": 899.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_cellier_2_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27656_1745380549680864c56204f8.59081383.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA BENEDICTINO 500 CC",
+    "price": 999.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_benedictino_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27980_17465040616819897dc87bc0.71426727.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA NESTLE PUREZA VITAL 1.5 LT",
+    "price": 1249.91,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_nestle_pureza_vital_1_5_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28480_174175116467d1037c591568.86230228.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA GLACIAR SIN GAS 500 cc",
+    "price": 1269.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_glaciar_sin_gas_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27113.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA VILLA DEL SUR 600 CC",
+    "price": 1369.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_villa_del_sur_600_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/2772.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA NESTLE PUREZA VITAL 2.25 LT",
+    "price": 1599.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_nestle_pureza_vital_2_25_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/3/13638.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA BENEDICTINO BIDON 6 LT",
+    "price": 2699.91,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_benedictino_bidon_6_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/22266_1746504067681989838933f0.54462086.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

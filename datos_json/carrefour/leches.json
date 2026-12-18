@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Leche liviana UAT clásica Bulnez 1 lt",
+    "price": 1890.0,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/leche_liviana_uat_clasica_bulnez_1_lt.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/848481-170-170?v=639118640899000000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche clásica UAT Bulnez 1 lt",
+    "price": 1890.0,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/leche_clasica_uat_bulnez_1_lt.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/848338-170-170?v=639118639766500000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche La Serenísima ultra entera multivit 3% sachet 1 lt",
+    "price": 2200.0,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/leche_la_serenisima_ultra_entera_multivit_3_sachet_1_lt.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/636129-170-170?v=638780811503630000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche La Serenísima ultra parc descremada multivit 1% sachet 1 lt",
+    "price": 2200.0,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/leche_la_serenisima_ultra_parc_descremada_multivit_1_sachet.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/636125-170-170?v=638780811046100000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche La serenisima liviana 1% 1L",
+    "price": 2269.0,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/leche_la_serenisima_liviana_1_1l.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/636143-170-170?v=638780813024830000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche La serenisima clásica 3% 1L",
+    "price": 2269.0,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/leche_la_serenisima_clasica_3_1l.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/636141-170-170?v=638780812788100000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche UAT parcialmente descremada Carrefour classic brik 1 lt.",
+    "price": 2290.0,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/leche_uat_parcialmente_descremada_carrefour_classic_brik_1_l.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386825-170-170?v=638318706171730000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche UAT entera Carrefour classic brik 1 lt.",
+    "price": 2290.0,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/leche_uat_entera_carrefour_classic_brik_1_lt.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/386693-170-170?v=638318705567600000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche parcialmente descremada UAT Carrefour classic tetra 1 lt.",
+    "price": 2290.0,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/leche_parcialmente_descremada_uat_carrefour_classic_tetra_1.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/834010-170-170?v=639102188081800000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Protein La Serenisima 1L",
+    "price": 2400.0,
+    "market": "zenith",
+    "category": "leches",
+    "image": "images/carrefour/leche_protein_la_serenisima_1l.webp",
+    "image_url": "https://carrefourar.vtexassets.com/arquivos/ids/884562-170-170?v=639160081152730000&width=170&height=170&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Queso Rallado La Serenísima Reggianito 35 G",
+    "price": 1969.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_rallado_la_serenisima_reggianito_35_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273109-230-230?v=639123022571970000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Untable Tonadita Gruyere 180 G",
+    "price": 2199.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_untable_tonadita_gruyere_180_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/283915-230-230?v=638206474567500000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Rallado La Paulina 40g",
+    "price": 2209.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_rallado_la_paulina_40g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/395270-230-230?v=639283573360070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Rallado La Quesera 100 G",
+    "price": 2449.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_rallado_la_quesera_100_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/329186-230-230?v=638573457679600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Crema Check 290 G",
+    "price": 2999.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_crema_check_290_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/320418-230-230?v=638884573770600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Crema Check Descremado 290 G",
+    "price": 2999.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_crema_check_descremado_290_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/320419-230-230?v=638884573697830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Crema La Paulina Tradicional 290 G",
+    "price": 3829.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_crema_la_paulina_tradicional_290_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/242213-230-230?v=639008950450030000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Crema La Paulina Light 290 G",
+    "price": 3829.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_crema_la_paulina_light_290_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/242234-230-230?v=639008950700000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Ricotta Tregar Light 290 G",
+    "price": 3999.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/ricotta_tregar_light_290_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/287053-230-230?v=638225481693630000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Queso Untable La Serenísima Cremón Light 280 G",
+    "price": 4329.0,
+    "market": "terra",
+    "category": "fiambres",
+    "image": "images/changomas/queso_untable_la_serenisima_cremon_light_280_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273078-230-230?v=639119623362830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

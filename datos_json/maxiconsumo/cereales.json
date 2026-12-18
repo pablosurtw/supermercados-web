@@ -1,0 +1,92 @@
+[
+  {
+    "name": "CEREAL NUTRIFOODS COPO MAIZ 150 gr",
+    "price": 1399.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_nutrifoods_copo_maiz_150_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25334.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL MAROLIO ARITOS FRUTADOS 160 gr",
+    "price": 1499.89,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_marolio_aritos_frutados_160_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/4/24152_174408365867f49aca092158.95352817.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL NUTRIFOODS COPO AZUCAR 200 gr",
+    "price": 1599.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_nutrifoods_copo_azucar_200_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25333.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL LASFOR BOLITAS CHOCOLATADAS 160/180 GR",
+    "price": 1799.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_lasfor_bolitas_chocolatadas_160_180_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26370.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL MAROLIO ALMOHADITAS CHOCOLATE 180 gr",
+    "price": 1799.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_marolio_almohaditas_chocolate_180_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23801_174408365767f49ac99459f5.57950595.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL MAROLIO ALMOHADITAS FRUTILLA 180 gr",
+    "price": 1799.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_marolio_almohaditas_frutilla_180_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23802_174408365767f49ac9b13d70.22745950.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL MAROLIO REDONDITOS CHOCOLATE 210 gr",
+    "price": 1829.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_marolio_redonditos_chocolate_210_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/4/24153_174408365867f49aca275dd4.94235362.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL KELLOGGS ZUCARITAS CHOCOLATE 240 GR",
+    "price": 2299.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_kelloggs_zucaritas_chocolate_240_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15407_1771991139699e7063ca1254.72642442.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL KELLOGGS FROOT LOOPS POUCH 195 GR",
+    "price": 3499.89,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_kelloggs_froot_loops_pouch_195_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23829_1771991140699e7064182be8.41116739.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL KELLOGGS CHOCOLATE KRISPIS 265 GR",
+    "price": 4999.89,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_kelloggs_chocolate_krispis_265_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/4/1/4130_1771991139699e70638022c6.27143739.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

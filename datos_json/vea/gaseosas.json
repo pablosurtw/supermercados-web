@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Gaseosa Pepsi Botella 500mlx1",
+    "price": 1460.0,
+    "market": "lumina",
+    "category": "gaseosas",
+    "image": "images/vea/gaseosa_pepsi_botella_500mlx1.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907114-230-138?v=639124043863970000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Pepsi Lata 354ml X 1u",
+    "price": 1460.0,
+    "market": "lumina",
+    "category": "gaseosas",
+    "image": "images/vea/gaseosa_pepsi_lata_354ml_x_1u.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907115-230-138?v=639124043868330000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Pepsi Black Botella 500 Ml",
+    "price": 1460.0,
+    "market": "lumina",
+    "category": "gaseosas",
+    "image": "images/vea/gaseosa_pepsi_black_botella_500_ml.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907120-230-138?v=639124043887900000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Coca-cola Sabor Original 354 Ml",
+    "price": 1860.0,
+    "market": "lumina",
+    "category": "gaseosas",
+    "image": "images/vea/gaseosa_coca_cola_sabor_original_354_ml.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/783037-230-138?v=638206690642200000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Coca-cola Zero 354 Ml",
+    "price": 1860.0,
+    "market": "lumina",
+    "category": "gaseosas",
+    "image": "images/vea/coca_cola_zero_354_ml.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/799921-230-138?v=638349573903630000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Mirinda Naranja Botella 2,25ltx1",
+    "price": 2031.5,
+    "market": "lumina",
+    "category": "gaseosas",
+    "image": "images/vea/gaseosa_mirinda_naranja_botella_2_25ltx1.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907122-230-138?v=639124043896400000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Sabor Original 600 Ml Coca-cola",
+    "price": 2325.0,
+    "market": "lumina",
+    "category": "gaseosas",
+    "image": "images/vea/gaseosa_sabor_original_600_ml_coca_cola.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/881792-230-138?v=638919058287300000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Zero Sabor Cola 600 Ml Coca Cola",
+    "price": 2325.0,
+    "market": "lumina",
+    "category": "gaseosas",
+    "image": "images/vea/gaseosa_zero_sabor_cola_600_ml_coca_cola.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/881791-230-138?v=638919058283530000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa 7 Up Sin Azucar 1.5lt",
+    "price": 2660.0,
+    "market": "lumina",
+    "category": "gaseosas",
+    "image": "images/vea/gaseosa_7_up_sin_azucar_1_5lt.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907127-230-138?v=639124043916370000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Gaseosa Paso De Los Toros Tónica Botella 1,5ltx1",
+    "price": 3192.0,
+    "market": "lumina",
+    "category": "gaseosas",
+    "image": "images/vea/gaseosa_paso_de_los_toros_tonica_botella_1_5ltx1.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/907118-230-138?v=639124043880030000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

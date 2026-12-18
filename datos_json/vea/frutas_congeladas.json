@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Frutillas Congeladas 250 Grs",
+    "price": 4790.0,
+    "market": "lumina",
+    "category": "all",
+    "image": "images/vea/frutillas_congeladas_250_grs.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/850345-230-138?v=638705759073570000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Frutillas Congeladas 300 Grs",
+    "price": 5092.5,
+    "market": "lumina",
+    "category": "all",
+    "image": "images/vea/frutillas_congeladas_300_grs.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/617326-230-138?v=637437282794770000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arándanos Congelados 300 Grs",
+    "price": 5392.5,
+    "market": "lumina",
+    "category": "all",
+    "image": "images/vea/arandanos_congelados_300_grs.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/814129-230-138?v=638451635074470000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Frutillas Green Life 400g",
+    "price": 5992.5,
+    "market": "lumina",
+    "category": "all",
+    "image": "images/vea/frutillas_green_life_400g.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/800476-230-138?v=638355730889430000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mix de 3 Berries Congeladas 300 Grs",
+    "price": 6742.5,
+    "market": "lumina",
+    "category": "all",
+    "image": "images/vea/mix_de_3_berries_congeladas_300_grs.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/489679-230-138?v=636749130514630000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arandano X 250 Gr Alif Agro",
+    "price": 8190.0,
+    "market": "lumina",
+    "category": "all",
+    "image": "images/vea/arandano_x_250_gr_alif_agro.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/850350-230-138?v=638705759092400000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mix Patagonico x 250 Grs Alif Agro",
+    "price": 8190.0,
+    "market": "lumina",
+    "category": "all",
+    "image": "images/vea/mix_patagonico_x_250_grs_alif_agro.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/921408-230-138?v=639195472256870000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Frambuesas Congeladas 400 Grs",
+    "price": 11917.5,
+    "market": "lumina",
+    "category": "all",
+    "image": "images/vea/frambuesas_congeladas_400_grs.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/789031-230-138?v=638258961805600000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Moras 550g Green Life",
+    "price": 13042.5,
+    "market": "lumina",
+    "category": "all",
+    "image": "images/vea/moras_550g_green_life.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/657130-230-138?v=637624881431570000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Frambuesas Congeladas 250 Grs",
+    "price": 14590.0,
+    "market": "lumina",
+    "category": "all",
+    "image": "images/vea/frambuesas_congeladas_250_grs.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/850348-230-138?v=638705759084370000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "YOGHURT GRAN COMPRA DESCREMADO FRUTILLA 120 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/yoghurt_gran_compra_descremado_frutilla_120_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25685_1754971253689abc75026286.55060729.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "YOGHURT GRAN COMPRA DESCREMADO VAINILLA 120 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/yoghurt_gran_compra_descremado_vainilla_120_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25684_1754971252689abc74ea0992.59157120.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "YOGHURT LA SERENISIMA FIRME ENTERO FRUTILLA 120 GR",
+    "price": 1269.9,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/yoghurt_la_serenisima_firme_entero_frutilla_120_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26222_177164555769992a75476876.90534352.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA LA PAULINA 200 CC",
+    "price": 2499.9,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_la_paulina_200_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/7/6/7668_17630922416916a71137b000.40626839.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA MILKAUT DOBLE 200 CC",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_milkaut_doble_200_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23951.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA LA PAULINA 350 CC",
+    "price": 3949.9,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_la_paulina_350_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/5/8/5843_17630922416916a7111c0f30.35641952.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA DE LECHE LAS 3 NIÑAS CLASICA PARA COCINAR 500 ML",
+    "price": 4499.89,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_de_leche_las_3_ninas_clasica_para_cocinar_500_ml.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26962_17879754116a9256f3a481b1.68416608.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA MILKAUT 330 CC",
+    "price": 4499.89,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_milkaut_330_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25538.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA DE LECHE LAS 3 NIÑAS CLASICA PARA BATIR 500 ML",
+    "price": 4799.9,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_de_leche_las_3_ninas_clasica_para_batir_500_ml.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26963_17879754116a9256f3d6e141.34135509.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA LA SERENISIMA VITAMINAS A y E 360 GR",
+    "price": 5199.89,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_la_serenisima_vitaminas_a_y_e_360_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20914.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

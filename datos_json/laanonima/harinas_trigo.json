@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Harina de Trigo 000 Morixe x 1 Kg.",
+    "price": 1050.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_000_morixe_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000002000/2045.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 000 Victoria x 1Kg.",
+    "price": 1050.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina de Trigo Tipo 000 Best x 1 Kg.",
+    "price": 1100.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_tipo_000_best_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30108.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina de Trigo 000 Catriel x 1 Kg.",
+    "price": 1150.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_000_catriel_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000001000/1399.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina de Trigo 000 Chacabuco x 1 Kg.",
+    "price": 1200.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_000_chacabuco_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000010/13.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina de Trigo 000 Favorita x 1000 g.",
+    "price": 1353.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_000_favorita_x_1000_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26512.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 000 Ultra Refinada Cañuelas x 1 Kg.",
+    "price": 1450.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_000_ultra_refinada_canuelas_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000014000/14030.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 0000 Victoria x 1 Kg.",
+    "price": 1450.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "image_url": "",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina de Trigo 000 La Anonima x 1 Kg.",
+    "price": 1500.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_000_la_anonima_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000028000/28696.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina de Trigo 0000 Chacabuco x 1 Kg.",
+    "price": 1500.0,
+    "market": "aura",
+    "category": "harinas",
+    "image": "images/laanonima/harina_de_trigo_0000_chacabuco_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000000010/14.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

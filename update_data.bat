@@ -1,5 +1,5 @@
 @echo off
-echo Actualizando datos del supermercado...
-python process_data.py
+echo Actualizando precios e imagenes (modo unificado JSON)...
+python scraper.py
 echo Proceso completado.
 pause

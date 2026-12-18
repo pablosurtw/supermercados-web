@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Bebida Láctea Frutilla Tetra La Serenísima x 200 cc.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/bebida_lactea_frutilla_tetra_la_serenisima_x_200_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26631.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Bebida Láctea Vainilla Tetra La Serenísima x 200 cc.",
+    "price": 1400.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/bebida_lactea_vainilla_tetra_la_serenisima_x_200_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26630.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche LV Entera Clásica Fortificada c/ Vitamina 3% La Serenísima x 200 cc.",
+    "price": 1550.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_lv_entera_clasica_fortificada_c_vitamina_3_la_serenisi.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000014000/14529.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Larga Vida Parcialmente Descremado 3% Las Tres Niñas x 200 cc.",
+    "price": 1600.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_larga_vida_parcialmente_descremado_3_las_tres_ninas_x.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40613.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche chocolatada Cindor 200 ml",
+    "price": 1625.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_chocolatada_cindor_200_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23154.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche chocolatada La Serenísima clásica 200 ml",
+    "price": 1650.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_chocolatada_la_serenisima_clasica_200_ml.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000025000/25969.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Larga Vida con Proteina Latte Caramel Ilolay x 200 cc.",
+    "price": 1850.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_larga_vida_con_proteina_latte_caramel_ilolay_x_200_cc.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000040000/40792.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Parcialmente Descremada Liviana 1 % La Serenísima x 1 Lt.",
+    "price": 1899.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_parcialmente_descremada_liviana_1_la_serenisima_x_1_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27577.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Entera Clásica 3 % La Serenísima x 1 Lt.",
+    "price": 1899.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_entera_clasica_3_la_serenisima_x_1_lt.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27579.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Leche Parcialmente Descremada Clásica Liviana 2 % La Serenísima x 1 Lt.",
+    "price": 1899.0,
+    "market": "aura",
+    "category": "leches",
+    "image": "images/laanonima/leche_parcialmente_descremada_clasica_liviana_2_la_serenisim.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27578.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

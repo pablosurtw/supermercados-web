@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Arroz Largo Fino 00000 Bolsa Vanguardia x 500 g.",
+    "price": 1050.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_largo_fino_00000_bolsa_vanguardia_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000022000/22008.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Parboilizado Bolsa Dos Hermanos x 500 g.",
+    "price": 1300.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_parboilizado_bolsa_dos_hermanos_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000018000/18514.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Largo Fino Maximo x 500 g.",
+    "price": 1350.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_largo_fino_maximo_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000013000/13241.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Integral Cañuelas x 500 g.",
+    "price": 1450.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_integral_canuelas_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000023000/23031.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Largo Fino Bolsa Lucchetti x 500 g.",
+    "price": 1500.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_largo_fino_bolsa_lucchetti_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000025000/25355.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Parboilizado Bolsa Lucchetti x 500 g.",
+    "price": 1650.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_parboilizado_bolsa_lucchetti_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000025000/25370.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Largo Fino 00000 Bolsa Vanguardia x 1 Kg.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_largo_fino_00000_bolsa_vanguardia_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000018000/18594.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Largo Fino Don Marcos x 1 Kg.",
+    "price": 1700.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_largo_fino_don_marcos_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30482.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Parboil Cañuelas x 500 g.",
+    "price": 1750.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_parboil_canuelas_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000019000/19396.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Parboil Bolsa Gallo x 500 g.",
+    "price": 1824.0,
+    "market": "aura",
+    "category": "arroz",
+    "image": "images/laanonima/arroz_parboil_bolsa_gallo_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26648.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

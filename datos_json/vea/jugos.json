@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Jugo En Polvo Arcor Naranja Dulce X 15 Gr",
+    "price": 210.0,
+    "market": "lumina",
+    "category": "jugos",
+    "image": "images/vea/jugo_en_polvo_arcor_naranja_dulce_x_15_gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/835185-230-138?v=638622057755500000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo en Polvo Sabor Limonada 15 Grs Arcor",
+    "price": 210.0,
+    "market": "lumina",
+    "category": "jugos",
+    "image": "images/vea/jugo_en_polvo_sabor_limonada_15_grs_arcor.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/843617-230-138?v=638658132365300000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo en Polvo Sabor Naranja y Mango 15 Grs Arcor",
+    "price": 210.0,
+    "market": "lumina",
+    "category": "jugos",
+    "image": "images/vea/jugo_en_polvo_sabor_naranja_y_mango_15_grs_arcor.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/835186-230-138?v=638622057759570000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Tang Naranja Dulce 15gr",
+    "price": 300.0,
+    "market": "lumina",
+    "category": "jugos",
+    "image": "images/vea/jugo_en_polvo_tang_naranja_dulce_15gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/806221-230-138?v=638400009867900000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Tang Naranja 15gr",
+    "price": 300.0,
+    "market": "lumina",
+    "category": "jugos",
+    "image": "images/vea/jugo_en_polvo_tang_naranja_15gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/806219-230-138?v=638400009860700000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Tang Manzana 15gr",
+    "price": 300.0,
+    "market": "lumina",
+    "category": "jugos",
+    "image": "images/vea/jugo_en_polvo_tang_manzana_15gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/806220-230-138?v=638400009864130000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Tang Limon Dulce 15gr",
+    "price": 300.0,
+    "market": "lumina",
+    "category": "jugos",
+    "image": "images/vea/jugo_en_polvo_tang_limon_dulce_15gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/806223-230-138?v=638400009874400000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Tang Multifruta 15gr",
+    "price": 300.0,
+    "market": "lumina",
+    "category": "jugos",
+    "image": "images/vea/jugo_en_polvo_tang_multifruta_15gr.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/806224-230-138?v=638400009878170000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Naranja Dulce 7,5 Grs Clight",
+    "price": 313.0,
+    "market": "lumina",
+    "category": "jugos",
+    "image": "images/vea/jugo_en_polvo_naranja_dulce_7_5_grs_clight.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/895190-230-138?v=639033970177600000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Jugo En Polvo Manzana Deliciosa 7 Grs Clight",
+    "price": 313.0,
+    "market": "lumina",
+    "category": "jugos",
+    "image": "images/vea/jugo_en_polvo_manzana_deliciosa_7_grs_clight.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/895188-230-138?v=639033970169970000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

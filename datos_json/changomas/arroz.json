@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Arroz Largo Fino Lucchetti 500 G",
+    "price": 1309.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_largo_fino_lucchetti_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/302291-230-230?v=638316093744370000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Check Largo Fino 1 Kg",
+    "price": 1399.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_check_largo_fino_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/324167-230-230?v=639293949832600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Lucchetti Parboil 500 G",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_lucchetti_parboil_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/304407-230-230?v=638337801742600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Molinos Ala Integral 500 Gr",
+    "price": 1619.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_molinos_ala_integral_500_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207138-230-230?v=637850837768600000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Largo Fino Dos Hermanos 1 Kg",
+    "price": 1784.15,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_largo_fino_dos_hermanos_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/225426-230-230?v=637855396563700000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Parboil Gallo Oro Selección 500 G",
+    "price": 1859.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_parboil_gallo_oro_seleccion_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313922-230-230?v=638416533797070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Gallo Integral 500 G",
+    "price": 1889.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_gallo_integral_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313926-230-230?v=638416533814470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Dos Hermanos Doble Carolina 500 G",
+    "price": 1969.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_dos_hermanos_doble_carolina_500_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/211400-230-230?v=637853214546170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Integral Dos Hermanos Non Gmo 1kg",
+    "price": 2099.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_integral_dos_hermanos_non_gmo_1kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/207097-230-230?v=637850837030100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Arroz Blanco Largo Fino Molinos Ala 1 Kg",
+    "price": 2239.0,
+    "market": "terra",
+    "category": "arroz",
+    "image": "images/changomas/arroz_blanco_largo_fino_molinos_ala_1_kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/235317-230-230?v=637860986983070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

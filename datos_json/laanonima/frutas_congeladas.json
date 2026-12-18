@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Frutillas Congeladas Karinat x 300 g.",
+    "price": 6200.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/frutillas_congeladas_karinat_x_300_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000012000/12681.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Frutillas Congeladas La Anónima x 300 g.",
+    "price": 6600.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/frutillas_congeladas_la_anonima_x_300_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000030000/30588.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Frutillas Enteras Congeladas Green Life x 400 g.",
+    "price": 8000.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/frutillas_enteras_congeladas_green_life_x_400_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000026000/26487.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mango Congelado en Cubos Biomac x 500 g.",
+    "price": 9250.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/mango_congelado_en_cubos_biomac_x_500_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000037000/37476.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mix Berries Congelados Karinat x 400 g.",
+    "price": 12750.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/mix_berries_congelados_karinat_x_400_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000012000/12682.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Frutilla Congelada Karinat x 1000 g.",
+    "price": 13850.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/frutilla_congelada_karinat_x_1000_g.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000027000/27376.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Mix Berries Congelados Karinat x 1 Kg.",
+    "price": 23650.0,
+    "market": "aura",
+    "category": "all",
+    "image": "images/laanonima/mix_berries_congelados_karinat_x_1_kg.webp",
+    "image_url": "https://d34zqip92wkcpm.cloudfront.net/web/images/productos/c/0000038000/38699.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

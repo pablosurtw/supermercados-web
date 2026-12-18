@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Espinazo Novillito",
+    "price": 3499.0,
+    "market": "lumina",
+    "category": "carnes",
+    "image": "images/vea/espinazo_novillito.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/676402-230-138?v=637726953850230000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Picada Comun Novillito",
+    "price": 6499.0,
+    "market": "lumina",
+    "category": "carnes",
+    "image": "images/vea/picada_comun_novillito.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/837281-230-138?v=638636637677000000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Falda Novillito",
+    "price": 7905.0,
+    "market": "lumina",
+    "category": "carnes",
+    "image": "images/vea/falda_novillito.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/676734-230-138?v=637728573742870000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Carnaza Comun Novillito",
+    "price": 7999.0,
+    "market": "lumina",
+    "category": "carnes",
+    "image": "images/vea/carnaza_comun_novillito.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/709489-230-138?v=637926429928700000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Osobuco Novillito",
+    "price": 7999.0,
+    "market": "lumina",
+    "category": "carnes",
+    "image": "images/vea/osobuco_novillito.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/676763-230-138?v=637728575952000000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Azotillo Novillito",
+    "price": 8899.0,
+    "market": "lumina",
+    "category": "carnes",
+    "image": "images/vea/azotillo_novillito.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/709503-230-138?v=637926430003430000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Matambre Vacuno",
+    "price": 11999.0,
+    "market": "lumina",
+    "category": "carnes",
+    "image": "images/vea/matambre_vacuno.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/767164-230-138?v=638112945791170000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Tapa De Bife Novillito Ev Al Vacio",
+    "price": 11999.0,
+    "market": "lumina",
+    "category": "carnes",
+    "image": "images/vea/tapa_de_bife_novillito_ev_al_vacio.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/884126-230-138?v=638941431903130000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Manta Parrillera Novillito",
+    "price": 13859.0,
+    "market": "lumina",
+    "category": "carnes",
+    "image": "images/vea/manta_parrillera_novillito.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/801507-230-138?v=638370526021600000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Roast Beef Churrasco Novillito",
+    "price": 13999.0,
+    "market": "lumina",
+    "category": "carnes",
+    "image": "images/vea/roast_beef_churrasco_novillito.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/672991-230-138?v=637708918023200000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

@@ -7,68 +7,132 @@ const supermarkets = [
     { id: 'maxiconsumo', name: 'MAXICONSUMO', logo: 'logos/maxiconsumo.png', theme: 'maxiconsumo', color: '#ed1c24' }
 ];
 
+const FALLBACK_IMAGE = 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80';
+const PAGE_SIZE = 24;
+const CART_STORAGE_KEY = 'superprecios_lista_v1';
+
 let products = [];
+let productsById = new Map();
+let categoryCache = new Map();
+let fullCatalogLoaded = false;
+let fullCatalogPromise = null;
 let latestScrapingDate = '';
 let currentCategory = 'all';
 let currentMarket = 'all';
 let searchQuery = '';
 let sortType = 'none';
+let visibleLimit = PAGE_SIZE;
 let priceChart = null;
+let cartIds = loadCartFromStorage();
 
-// CALCULAR LA FECHA MÁS RECIENTE DE LA BASE DE DATOS
-function calculateLatestScrapingDate() {
-    let maxDate = '';
-    products.forEach(p => {
+// HELPERS
+function escapeHtml(str) {
+    return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
+function formatPrice(value) {
+    const num = Number(value) || 0;
+    return '$' + num.toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+function formatDateAR(isoDate) {
+    if (!isoDate) return '';
+    const parts = isoDate.split('-');
+    return parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : isoDate;
+}
+
+function isSinTaccProduct(p) {
+    if (Array.isArray(p.tags) && p.tags.includes('sintacc')) return true;
+    const nl = (p.name || '').toLowerCase();
+    return nl.includes('sin tacc') || nl.includes('s/tacc') || nl.includes('s. tacc') || nl.includes('s tacc');
+}
+
+function getFallbackImgAttr(p) {
+    const remote = p.image_url ? escapeHtml(p.image_url) : '';
+    if (remote && remote !== p.image) {
+        return `onerror="this.onerror=function(){this.src='${FALLBACK_IMAGE}'};this.src='${remote}'"`;
+    }
+    return `onerror="this.onerror=null;this.src='${FALLBACK_IMAGE}'"`;
+}
+
+function indexProducts(list) {
+    list.forEach(p => {
+        if (p && p.id != null) productsById.set(p.id, p);
+    });
+}
+
+function loadCartFromStorage() {
+    try {
+        const raw = localStorage.getItem(CART_STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+    } catch {
+        return [];
+    }
+}
+
+function saveCartToStorage() {
+    try {
+        localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cartIds));
+    } catch {
+        // Ignore storage quota errors
+    }
+}
+
+// CALCULAR LA FECHA MÁS RECIENTE
+function calculateLatestScrapingDate(list) {
+    let maxDate = latestScrapingDate || '';
+    list.forEach(p => {
         if (p.history) {
             p.history.forEach(h => {
-                if (h.date > maxDate) {
-                    maxDate = h.date;
-                }
+                if (h.date > maxDate) maxDate = h.date;
             });
         }
     });
     latestScrapingDate = maxDate;
 }
 
+function updateLastUpdateBadge(dateStr) {
+    if (!dateStr) return;
+    const formattedDate = formatDateAR(dateStr);
+    const badge = document.getElementById('last-update-badge');
+    if (badge) {
+        badge.innerHTML = `
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" style="margin-right: 0.25rem;">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            Precios Actualizados: ${escapeHtml(formattedDate)}
+        `;
+    }
+}
+
 // OBTENER HISTORIAL REAL
 function getPriceHistory(productId) {
-    const product = products.find(p => p.id === productId);
+    const product = productsById.get(productId);
     if (!product) return [];
 
-    // Verificamos si existe el historial real que provee process_data.py
     if (product.history && product.history.length > 0) {
-        // Mapeamos para que el gráfico interprete las fechas más amigablemente
-        const mapped = product.history.map(item => {
-            // Convertir 'YYYY-MM-DD' a algo como 'D/M/YYYY' si es necesario
-            const parts = item.date.split('-');
-            let fDate = item.date;
-            if (parts.length === 3) {
-                fDate = `${parts[2]}/${parts[1]}/${parts[0]}`;
-            }
-            return {
-                date: fDate,
-                price: parseFloat(item.price)
-            };
-        });
+        const mapped = product.history.map(item => ({
+            date: formatDateAR(item.date),
+            price: parseFloat(item.price)
+        }));
 
-        // Si la última fecha de actualización del producto es anterior a la fecha global más reciente,
-        // añadimos un punto final con la fecha más reciente y el precio actual para mostrar que se mantuvo constante
         const lastEntry = product.history[product.history.length - 1];
         if (latestScrapingDate && lastEntry.date < latestScrapingDate) {
-            const parts = latestScrapingDate.split('-');
-            let fDate = latestScrapingDate;
-            if (parts.length === 3) {
-                fDate = `${parts[2]}/${parts[1]}/${parts[0]}`;
-            }
             mapped.push({
-                date: fDate,
+                date: formatDateAR(latestScrapingDate),
                 price: parseFloat(product.price)
             });
         }
         return mapped;
     }
 
-    // Si por algún motivo no hay historial, retornamos al menos el precio actual
     const today = new Date();
     return [{
         date: `${today.getDate()}/${today.getMonth() + 1}/${today.getFullYear()}`,
@@ -76,278 +140,310 @@ function getPriceHistory(productId) {
     }];
 }
 
-// CARGA DE PRODUCTOS
-async function loadAllProducts() {
+// CARGA RÁPIDA EN 2 ETAPAS (meta.json instantáneo + products.json en segundo plano)
+async function ensureFullCatalog() {
+    if (fullCatalogLoaded) return products;
+    if (fullCatalogPromise) return fullCatalogPromise;
+
+    fullCatalogPromise = fetch('products.json')
+        .then(res => {
+            if (!res.ok) throw new Error('No se pudo cargar products.json');
+            return res.json();
+        })
+        .then(data => {
+            products = data;
+            fullCatalogLoaded = true;
+            indexProducts(products);
+            calculateLatestScrapingDate(products);
+            updateLastUpdateBadge(latestScrapingDate);
+            renderCart();
+            return products;
+        });
+
+    return fullCatalogPromise;
+}
+
+async function fetchCategoryChunk(cat) {
+    if (fullCatalogLoaded) return products;
+    const safeCat = cat === 'pañales' ? 'panales' : cat;
+    if (categoryCache.has(safeCat)) return categoryCache.get(safeCat);
+
+    const res = await fetch(`data/categories/${encodeURIComponent(safeCat)}.json`);
+    if (!res.ok) return ensureFullCatalog();
+    const items = await res.json();
+    categoryCache.set(safeCat, items);
+    indexProducts(items);
+    return items;
+}
+
+async function loadInitialData() {
     const loader = document.getElementById('loader');
     const productList = document.getElementById('product-list');
 
-    if (loader) loader.style.display = 'flex';
-
     try {
-        if (typeof allProductsData !== 'undefined') {
-            products = allProductsData;
-        } else {
-            const response = await fetch('products.json');
-            if (!response.ok) throw new Error('No se pudo cargar products.json');
-            products = await response.json();
-        }
-
-        // Calcular fecha de última actualización
-        calculateLatestScrapingDate();
-        if (latestScrapingDate) {
-            const parts = latestScrapingDate.split('-');
-            const formattedDate = parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : latestScrapingDate;
-            const badge = document.getElementById('last-update-badge');
-            if (badge) {
-                badge.innerHTML = `
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" style="margin-right: 0.25rem;">
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <polyline points="12 6 12 12 16 14"></polyline>
-                    </svg>
-                    Precios Actualizados: ${formattedDate}
-                `;
+        // 1. Carga inmediata de metadatos y ofertas (~2 KB)
+        const metaRes = await fetch('data/meta.json');
+        if (metaRes.ok) {
+            const meta = await metaRes.json();
+            latestScrapingDate = meta.lastUpdate || '';
+            updateLastUpdateBadge(latestScrapingDate);
+            if (Array.isArray(meta.offers) && meta.offers.length > 0) {
+                indexProducts(meta.offers);
+                renderOffers(meta.offers);
             }
         }
 
-        updateDynamicOffers();
+        // 2. Carga del catálogo completo en segundo plano
+        await ensureFullCatalog();
+        if (!document.getElementById('offer-list')?.children.length) {
+            updateDynamicOffers();
+        }
         renderProducts();
     } catch (error) {
-        console.error("Error cargando productos:", error);
-        if (productList) {
-            productList.innerHTML = `<p class="error">Error al cargar productos. Por favor, reintenta.</p>`;
-        }
+        console.error('Error cargando datos:', error);
+        const isFileProtocol = window.location.protocol === 'file:';
+        const hint = isFileProtocol
+            ? `<div style="grid-column:1/-1;text-align:center;padding:3rem;" class="glass">
+                <h3 style="margin-bottom:0.75rem;">Abrí la web usando el servidor local</h3>
+                <p style="color:var(--text-muted);">Hacé doble clic en <code>iniciar_web.bat</code> para ver la página localmente sin bloqueos del navegador.</p>
+               </div>`
+            : `<p class="error">Error al cargar productos. Por favor, reintenta.</p>`;
+        if (productList) productList.innerHTML = hint;
+        const offerList = document.getElementById('offer-list');
+        if (offerList && isFileProtocol) offerList.innerHTML = hint;
     } finally {
         if (loader) loader.style.display = 'none';
     }
 }
 
-// OFERTAS DINÁMICAS (Algoritmo para encontrar las mejores ofertas)
-function updateDynamicOffers() {
+// OFERTAS DINÁMICAS
+function renderOffers(offers) {
     const offerList = document.getElementById('offer-list');
-    if (!offerList || products.length === 0) return;
+    if (!offerList || !offers.length) return;
 
-    // Filtramos productos que tengan precio real y una imagen que no parezca fallida
+    offerList.innerHTML = offers.slice(0, 4).map((prod, idx) => {
+        const market = supermarkets.find(m => m.id === prod.market);
+        const badgeLabel = idx < 3 ? '¡MEJOR PRECIO!' : 'OFERTA DESTACADA';
+        return `
+        <div class="offer-card" onclick="openProductDetail(${prod.id})">
+            <div class="offer-badge">${badgeLabel}</div>
+            <div class="offer-img-wrapper">
+                <img src="${escapeHtml(prod.image)}" alt="${escapeHtml(prod.name)}" ${getFallbackImgAttr(prod)}>
+            </div>
+            <div class="offer-overlay">
+                <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                    <img src="${escapeHtml(market?.logo || 'logos/carre.png')}" style="height: 15px; filter: brightness(0) invert(1);">
+                    <span style="color: var(--primary); font-weight: bold; font-size: 0.7rem; text-transform: uppercase;">${escapeHtml(market?.name || prod.market)}</span>
+                </div>
+                <h3>${escapeHtml(prod.name)}</h3>
+                <p class="product-price" style="color: white; font-size: 1.8rem;">${formatPrice(prod.price)}</p>
+            </div>
+        </div>
+    `;
+    }).join('');
+}
+
+function updateDynamicOffers() {
+    if (products.length === 0) return;
     const validProducts = products.filter(p => p.price > 0 && p.image && !p.image.includes('via.placeholder'));
-
-    // Si no hay suficientes válidos, usamos todos como respaldo
     const sourcePool = validProducts.length >= 4 ? validProducts : products;
 
-    let dynamicOffers = [];
+    const dynamicOffers = [];
     const usedIds = new Set();
-    
-    // Lista de categorías que nos interesan destacar
-    let categoriesToHighlight = ['aceite', 'leches', 'carnes', 'arroz', 'harinas', 'aguas', 'gaseosas', 'fideos', 'limpieza', 'snacks', 'cervezas', 'cereales', 'cafes'];
+    const categoriesToHighlight = ['aceite', 'leches', 'carnes', 'arroz', 'harinas', 'aguas', 'gaseosas', 'limpieza', 'snacks', 'cervezas', 'cereales', 'cafes']
+        .sort(() => 0.5 - Math.random());
 
-    // Barajamos aleatoriamente las categorías para que cambien en cada actualización/carga de la página
-    categoriesToHighlight = categoriesToHighlight.sort(() => 0.5 - Math.random());
-
-    // 1. Prioridad: Buscar uno de los mejores precios de cada categoría aleatoria hasta llegar a 4
     for (const cat of categoriesToHighlight) {
         if (dynamicOffers.length >= 4) break;
-        const catProds = sourcePool.filter(p => p.category === cat);
-        
+        const catProds = sourcePool.filter(p => p.category === cat).sort((a, b) => a.price - b.price);
         if (catProds.length > 0) {
-            // Ordenamos por precio para obtener los más baratos
-            const sortedCatProds = catProds.sort((a, b) => a.price - b.price);
-            
-            // Elegimos entre los 3 más baratos al azar (para dar rotación a los productos)
-            const topDeals = sortedCatProds.slice(0, 3);
+            const topDeals = catProds.slice(0, 3);
             const randomDeal = topDeals[Math.floor(Math.random() * topDeals.length)];
-
             if (!usedIds.has(randomDeal.id)) {
-                const market = supermarkets.find(m => m.id === randomDeal.market);
-                dynamicOffers.push({
-                    ...randomDeal,
-                    label: '¡MEJOR PRECIO!',
-                    badge: market?.name || randomDeal.market,
-                    marketLogo: market?.logo || 'logos/carre.png'
-                });
+                dynamicOffers.push(randomDeal);
                 usedIds.add(randomDeal.id);
             }
         }
     }
-
-    // 2. Relleno automático: Si aún no llegamos a 4, buscamos otras ofertas generales
-    if (dynamicOffers.length < 4) {
-        const others = [...sourcePool]
-            .filter(p => !usedIds.has(p.id))
-            .sort((a, b) => a.price - b.price);
-
-        // De los 20 más baratos restantes, tomamos al azar los que nos falten
-        const topOthersPool = others.slice(0, 20).sort(() => 0.5 - Math.random());
-        const needed = 4 - dynamicOffers.length;
-        
-        topOthersPool.slice(0, needed).forEach(o => {
-            const market = supermarkets.find(m => m.id === o.market);
-            dynamicOffers.push({
-                ...o,
-                label: 'OFERTA DESTACADA',
-                badge: market?.name || o.market,
-                marketLogo: market?.logo || 'logos/carre.png'
-            });
-            usedIds.add(o.id);
-        });
-    }
-
-    // Dibujar exactamente 4 ofertas
-    const finalOffers = dynamicOffers.slice(0, 4);
-
-    offerList.innerHTML = finalOffers.map(prod => `
-        <div class="offer-card" onclick="openProductDetail(${prod.id})">
-            <div class="offer-badge">${prod.label}</div>
-            <div class="offer-img-wrapper">
-                <img src="${prod.image}" alt="${prod.name}" onerror="this.src='https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80'">
-            </div>
-            <div class="offer-overlay">
-                <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
-                    <img src="${prod.marketLogo}" style="height: 15px; filter: brightness(0) invert(1);">
-                    <span style="color: var(--primary); font-weight: bold; font-size: 0.7rem; text-transform: uppercase;">${prod.badge}</span>
-                </div>
-                <h3>${prod.name}</h3>
-                <p class="product-price" style="color: white; font-size: 1.8rem;">$${Number(prod.price).toFixed(2)}</p>
-            </div>
-        </div>
-    `).join('');
+    renderOffers(dynamicOffers);
 }
 
-// RENDERIZADO DE PRODUCTOS CON FILTROS Y SORT
-function renderProducts() {
-    const productList = document.getElementById('product-list');
-    if (!productList) return;
-
-    let filtered = products.filter(p => {
+// FILTRADO Y RENDERIZADO CON PAGINACIÓN
+function getFilteredProducts(sourceList) {
+    const queryLower = searchQuery.trim().toLowerCase();
+    const filtered = sourceList.filter(p => {
         const matchCat = currentCategory === 'all' || p.category === currentCategory;
         let matchMarket = currentMarket === 'all' || p.market === currentMarket;
-        
-        // Lógica especial para el filtro SIN TACC
         if (currentMarket === 'sintacc') {
-            const nameLower = p.name.toLowerCase();
-            matchMarket = nameLower.includes('sin tacc') || 
-                          nameLower.includes('s/tacc') || 
-                          nameLower.includes('s. tacc') || 
-                          nameLower.includes('s tacc');
+            matchMarket = isSinTaccProduct(p);
         }
-
-        const matchSearch = p.name.toLowerCase().includes(searchQuery.toLowerCase());
+        const matchSearch = !queryLower || (p.name || '').toLowerCase().includes(queryLower);
         return matchCat && matchMarket && matchSearch;
     });
 
-    // Aplicar ordenamiento
     if (sortType === 'low') filtered.sort((a, b) => a.price - b.price);
     else if (sortType === 'high') filtered.sort((a, b) => b.price - a.price);
     else if (sortType === 'name') filtered.sort((a, b) => a.name.localeCompare(b.name));
 
+    return filtered;
+}
+
+async function renderProducts() {
+    const productList = document.getElementById('product-list');
+    const metaBox = document.getElementById('results-meta');
+    const loadMoreBox = document.getElementById('load-more-container');
+    if (!productList) return;
+
+    let sourceList = products;
+    if (!fullCatalogLoaded) {
+        if (currentCategory !== 'all') {
+            sourceList = await fetchCategoryChunk(currentCategory);
+        } else if (currentMarket === 'sintacc') {
+            sourceList = await fetchCategoryChunk('sintacc');
+        } else {
+            await ensureFullCatalog();
+            sourceList = products;
+        }
+    }
+
+    const filtered = getFilteredProducts(sourceList);
+
     if (filtered.length === 0) {
+        if (metaBox) metaBox.textContent = '';
+        if (loadMoreBox) loadMoreBox.innerHTML = '';
         productList.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 4rem;">
             <p style="color: var(--text-muted); font-size: 1.2rem;">No encontramos lo que buscas con esos filtros.</p>
         </div>`;
         return;
     }
 
-    productList.innerHTML = filtered.map((p, index) => {
+    const slice = filtered.slice(0, visibleLimit);
+    if (metaBox) {
+        metaBox.textContent = `Mostrando ${slice.length} de ${filtered.length} productos`;
+    }
+
+    productList.innerHTML = slice.map((p, index) => {
         const market = supermarkets.find(m => m.id === p.market);
-        const isSinTacc = p.name.toLowerCase().includes('sin tacc') || 
-                          p.name.toLowerCase().includes('s/tacc') || 
-                          p.name.toLowerCase().includes('s. tacc') || 
-                          p.name.toLowerCase().includes('s tacc');
-        const sinTaccBadge = isSinTacc ? '<div class="sintacc-badge">SIN TACC</div>' : '';
-        
+        const sinTaccBadge = isSinTaccProduct(p) ? '<div class="sintacc-badge">SIN TACC</div>' : '';
+        const inCart = cartIds.includes(p.id);
+
         return `
-        <div class="product-card animate-up" style="animation-delay: ${Math.min(index * 0.05, 1)}s">
+        <div class="product-card animate-up" style="animation-delay: ${Math.min((index % PAGE_SIZE) * 0.03, 0.5)}s">
             <div class="product-img-container" onclick="openProductDetail(${p.id})">
                 ${sinTaccBadge}
-                <img src="${p.image}" alt="${p.name}" class="product-image" loading="lazy" onerror="this.src='https://via.placeholder.com/400x300?text=Producto'">
+                <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" class="product-image" loading="lazy" ${getFallbackImgAttr(p)}>
             </div>
             <div class="product-info">
                 <div class="market-badge-container">
-                    <img src="${market?.logo}" alt="${market?.name}" class="market-mini-logo">
+                    <img src="${escapeHtml(market?.logo || '')}" alt="${escapeHtml(market?.name || p.market)}" class="market-mini-logo">
                 </div>
-                <h3 class="product-name">${p.name}</h3>
-                <p class="product-price">$${Number(p.price).toFixed(2)}</p>
+                <h3 class="product-name">${escapeHtml(p.name)}</h3>
+                <p class="product-price">${formatPrice(p.price)}</p>
                 <div class="product-actions">
-                    <button class="btn-icon" onclick="openProductDetail(${p.id})" title="Comparar precios" style="width: 100%;">
+                    <button class="btn-icon" onclick="openProductDetail(${p.id})" title="Comparar precios" style="flex: 1;">
                         <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"></path></svg>
-                        <span>Ver Comparativa</span>
+                        <span>Comparar</span>
+                    </button>
+                    <button class="btn-add-cart ${inCart ? 'in-cart' : ''}" onclick="toggleCartItem(${p.id})" title="${inCart ? 'Quitar de mi lista' : 'Agregar a mi lista'}">
+                        ${inCart ? '✓' : '+'}
                     </button>
                 </div>
             </div>
         </div>
-    `}).join('');
+    `;
+    }).join('');
+
+    if (loadMoreBox) {
+        const remaining = filtered.length - slice.length;
+        if (remaining > 0) {
+            loadMoreBox.innerHTML = `<button class="load-more-btn glass" id="btn-load-more">Mostrar más (${remaining} restantes)</button>`;
+            document.getElementById('btn-load-more')?.addEventListener('click', () => {
+                visibleLimit += PAGE_SIZE;
+                renderProducts();
+            });
+        } else {
+            loadMoreBox.innerHTML = '';
+        }
+    }
 }
 
-// MODAL DE DETALLE Y COMPARACIÓN
-function openProductDetail(productId) {
-    const product = products.find(p => p.id === productId);
-    if (!product) return;
-
-    const modal = document.getElementById('product-modal');
-    const modalBody = document.getElementById('modal-body');
-
-    // Algoritmo de Coincidencia Inteligente
-    const words = product.name.toLowerCase()
-        .replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g, "")
+// ALGORITMO DE COINCIDENCIA ENTRE SUPERMERCADOS (reutilizado en Modal y Changuito)
+function findComparisons(product) {
+    const words = (product.name || '')
+        .toLowerCase()
+        .replace(/[.,/#!$%^&*;:{}=\-_`~()]/g, '')
         .split(' ')
         .filter(w => w.length > 2);
 
-    const comparisons = supermarkets.map(m => {
-        if (m.id === product.market) return { supermarket: m, product: product, isOriginal: true };
+    const tail1 = (product.name || '').slice(-5).toLowerCase();
 
-        // Buscamos solo en la misma categoría del mismo mercado
+    return supermarkets.map(m => {
+        if (m.id === product.market) {
+            return { supermarket: m, product, isOriginal: true };
+        }
         const candidates = products.filter(p => p.market === m.id && p.category === product.category);
-
         let bestMatch = null;
         let highestScore = 0;
 
         candidates.forEach(cand => {
-            const candName = cand.name.toLowerCase();
+            const candName = (cand.name || '').toLowerCase();
             let score = 0;
-
-            // Puntuación por palabras coincidentes
             words.forEach(word => {
                 if (candName.includes(word)) score++;
             });
-
-            // Bonus si coincide el final (donde suele estar el tamaño ej: 1L, 900ml)
-            const tail1 = product.name.slice(-5).toLowerCase();
-            const tail2 = cand.name.slice(-5).toLowerCase();
-            if (tail1 === tail2) score += 2;
-
+            if (tail1 && candName.slice(-5) === tail1) score += 2;
             if (score > highestScore) {
                 highestScore = score;
                 bestMatch = cand;
             }
         });
 
-        // Solo aceptamos el match si hay suficiente coincidencia
-        return { supermarket: m, product: highestScore >= 1 ? bestMatch : null };
+        return { supermarket: m, product: highestScore >= 1 ? bestMatch : null, isOriginal: false };
     });
+}
 
+// MODAL DE DETALLE Y COMPARACIÓN
+async function openProductDetail(productId) {
+    let product = productsById.get(productId);
+    if (!fullCatalogLoaded) {
+        await ensureFullCatalog();
+        product = productsById.get(productId) || product;
+    }
+    if (!product) return;
+
+    const modal = document.getElementById('product-modal');
+    const modalBody = document.getElementById('modal-body');
+
+    const comparisons = findComparisons(product);
     const validComparisons = comparisons.filter(c => c.product);
     const cheapestPrice = validComparisons.length > 0
         ? Math.min(...validComparisons.map(c => c.product.price))
         : 0;
 
-    const isSinTacc = product.name.toLowerCase().includes('sin tacc') || 
-                      product.name.toLowerCase().includes('s/tacc') || 
-                      product.name.toLowerCase().includes('s. tacc') || 
-                      product.name.toLowerCase().includes('s tacc');
-    const sinTaccBadge = isSinTacc ? '<div class="sintacc-badge" style="top: 20px; right: 20px; font-size: 0.9rem; padding: 0.5rem 1rem;">✨ SIN TACC</div>' : '';
+    const sinTaccBadge = isSinTaccProduct(product)
+        ? '<div class="sintacc-badge" style="top: 20px; right: 20px; font-size: 0.9rem; padding: 0.5rem 1rem;">✨ SIN TACC</div>'
+        : '';
+    const marketObj = supermarkets.find(m => m.id === product.market);
+    const inCart = cartIds.includes(product.id);
 
     modalBody.innerHTML = `
         <div class="product-detail-hero">
             <div class="modal-product-img-container">
                 ${sinTaccBadge}
-                <img src="${product.image}" alt="${product.name}" class="modal-product-img">
+                <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" class="modal-product-img" ${getFallbackImgAttr(product)}>
             </div>
             <div>
                 <div class="market-badge-container">
-                    <img src="${supermarkets.find(m => m.id === product.market).logo}" class="market-mini-logo" style="height: 30px;">
+                    <img src="${escapeHtml(marketObj?.logo || '')}" class="market-mini-logo" style="height: 30px;">
                 </div>
-                <h2 style="font-size: 2.2rem; margin: 1rem 0; line-height: 1.2;">${product.name}</h2>
-                <div style="margin-bottom: 2rem;">
-                    <span style="font-size: 3rem; font-weight: 800; color: var(--primary);">$${Number(product.price).toFixed(2)}</span>
+                <h2 style="font-size: 2.2rem; margin: 1rem 0; line-height: 1.2;">${escapeHtml(product.name)}</h2>
+                <div style="margin-bottom: 1.5rem;">
+                    <span style="font-size: 3rem; font-weight: 800; color: var(--primary);">${formatPrice(product.price)}</span>
                 </div>
-                <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 1.1rem;">Comparamos automáticamente este producto con opciones similares en otros supermercados para garantizarte el mejor ahorro.</p>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.05rem;">Comparamos automáticamente este producto con opciones similares en otros supermercados para garantizarte el mejor ahorro.</p>
+                <button class="btn-icon ${inCart ? 'in-cart' : ''}" onclick="toggleCartItem(${product.id}); openProductDetail(${product.id});">
+                    <span>${inCart ? '✓ En Mi Lista (Quitar)' : '+ Agregar a Mi Lista'}</span>
+                </button>
             </div>
         </div>
         
@@ -369,12 +465,12 @@ function openProductDetail(productId) {
                     <div class="compare-card glass ${c.product ? 'available' : ''} ${c.product && !c.isOriginal ? 'clickable' : ''} ${c.product && c.product.price === cheapestPrice ? 'cheapest' : ''} ${c.isOriginal ? 'original-source' : ''}" 
                          ${c.product && !c.isOriginal ? `onclick="openProductDetail(${c.product.id})"` : ''}>
                         <div class="compare-header">
-                            <img src="${c.supermarket.logo}" class="compare-market-logo" style="height: 30px; object-fit: contain; margin-bottom: 1rem;">
+                            <img src="${escapeHtml(c.supermarket.logo)}" class="compare-market-logo" style="height: 30px; object-fit: contain; margin-bottom: 1rem;">
                         </div>
                         ${c.product ? `
                             <div class="compare-info">
-                                <p style="font-size: 0.85rem; color: var(--text-muted); height: 3.6rem; line-height: 1.4; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; margin-bottom: 0.5rem;" title="${c.product.name}">${c.product.name}</p>
-                                <p style="font-size: 1.3rem; font-weight: 700; margin: 0.5rem 0;">$${Number(c.product.price).toFixed(2)}</p>
+                                <p style="font-size: 0.85rem; color: var(--text-muted); height: 3.6rem; line-height: 1.4; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; margin-bottom: 0.5rem;" title="${escapeHtml(c.product.name)}">${escapeHtml(c.product.name)}</p>
+                                <p style="font-size: 1.3rem; font-weight: 700; margin: 0.5rem 0;">${formatPrice(c.product.price)}</p>
                                 ${c.product.price === cheapestPrice && !c.isOriginal ? '<span class="saving-badge">¡MÁS BARATO!</span>' : ''}
                                 ${c.isOriginal ? '<span style="font-size: 0.7rem; color: var(--primary); font-weight: 800; display: block; margin-top: 1rem;">TU PRODUCTO</span>' : ''}
                                 ${c.product && !c.isOriginal ? '<p style="font-size: 0.65rem; color: var(--primary); margin-top: 0.5rem; font-weight: 600;">Click para ver detalle</p>' : ''}
@@ -389,11 +485,7 @@ function openProductDetail(productId) {
     `;
 
     modal.style.display = 'flex';
-
-    // Renderizar gráfico después de que el modal sea visible
-    setTimeout(() => {
-        renderPriceHistoryChart(productId);
-    }, 100);
+    setTimeout(() => renderPriceHistoryChart(productId), 100);
 }
 
 function renderPriceHistoryChart(productId) {
@@ -401,8 +493,6 @@ function renderPriceHistoryChart(productId) {
     if (!ctx) return;
 
     const history = getPriceHistory(productId);
-    const product = products.find(p => p.id === productId);
-
     if (priceChart) priceChart.destroy();
 
     priceChart = new Chart(ctx, {
@@ -436,9 +526,7 @@ function renderPriceHistoryChart(productId) {
                     borderWidth: 1,
                     displayColors: false,
                     callbacks: {
-                        label: function (context) {
-                            return 'Precio: $' + context.parsed.y.toFixed(2);
-                        }
+                        label: context => 'Precio: ' + formatPrice(context.parsed.y)
                     }
                 }
             },
@@ -457,16 +545,112 @@ function renderPriceHistoryChart(productId) {
     });
 }
 
-// EVENTOS Y NAVEGACIÓN
+// MI LISTA DE COMPRAS (CHANGUITO)
+function toggleCartItem(productId) {
+    const idx = cartIds.indexOf(productId);
+    if (idx === -1) cartIds.push(productId);
+    else cartIds.splice(idx, 1);
+
+    saveCartToStorage();
+    renderCart();
+    renderProducts();
+}
+
+function clearCart() {
+    cartIds = [];
+    saveCartToStorage();
+    renderCart();
+    renderProducts();
+}
+
+function renderCart() {
+    const countEl = document.getElementById('cart-count');
+    const itemsBox = document.getElementById('cart-items');
+    const footerBox = document.getElementById('cart-footer');
+
+    const validItems = cartIds.map(id => productsById.get(id)).filter(Boolean);
+    if (countEl) countEl.textContent = String(validItems.length);
+    if (!itemsBox || !footerBox) return;
+
+    if (validItems.length === 0) {
+        itemsBox.innerHTML = `<p style="color: var(--text-muted); text-align: center; padding: 3rem 1rem;">Tu lista está vacía. Tocá <strong>+</strong> en cualquier producto para armar tu compra y comparar totales.</p>`;
+        footerBox.innerHTML = '';
+        return;
+    }
+
+    itemsBox.innerHTML = validItems.map(p => {
+        const market = supermarkets.find(m => m.id === p.market);
+        return `
+        <div class="cart-item">
+            <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" ${getFallbackImgAttr(p)}>
+            <div class="cart-item-info">
+                <h4>${escapeHtml(p.name)}</h4>
+                <small style="color:var(--text-muted);">${escapeHtml(market?.name || p.market)}</small>
+                <p>${formatPrice(p.price)}</p>
+            </div>
+            <button class="remove-item" onclick="toggleCartItem(${p.id})" title="Quitar">&times;</button>
+        </div>
+    `;
+    }).join('');
+
+    const total = validItems.reduce((sum, p) => sum + Number(p.price || 0), 0);
+
+    // Estimación comparativa por supermercado usando findComparisons
+    let marketTotalsHtml = '';
+    if (fullCatalogLoaded) {
+        const marketTotals = supermarkets.map(m => {
+            let sum = 0;
+            let matched = 0;
+            validItems.forEach(item => {
+                const comps = findComparisons(item);
+                const found = comps.find(c => c.supermarket.id === m.id && c.product);
+                if (found) {
+                    sum += Number(found.product.price || 0);
+                    matched++;
+                }
+            });
+            return { market: m, sum, matched };
+        }).filter(x => x.matched === validItems.length).sort((a, b) => a.sum - b.sum);
+
+        if (marketTotals.length > 0) {
+            marketTotalsHtml = `
+                <div class="cart-compare-box">
+                    <p style="font-size:0.78rem; color:var(--text-muted); margin-bottom:0.4rem;">Total estimado en cada súper (productos equivalentes):</p>
+                    ${marketTotals.map((mt, i) => `
+                        <div class="cart-compare-row ${i === 0 ? 'best' : ''}">
+                            <span>${escapeHtml(mt.market.name)}</span>
+                            <strong>${formatPrice(mt.sum)}</strong>
+                        </div>
+                    `).join('')}
+                </div>
+            `;
+        }
+    }
+
+    footerBox.innerHTML = `
+        <div class="cart-summary">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+                <span style="color:var(--text-muted);">Total seleccionado (${validItems.length}):</span>
+                <strong style="font-size:1.35rem; color:var(--primary);">${formatPrice(total)}</strong>
+            </div>
+            ${marketTotalsHtml}
+            <button class="clear-cart-btn" onclick="clearCart()">Vaciar lista</button>
+        </div>
+    `;
+}
+
+// NAVEGACIÓN Y EVENTOS
 function showHome() {
     currentCategory = 'all';
     currentMarket = 'all';
+    visibleLimit = PAGE_SIZE;
     document.getElementById('hero').style.display = 'block';
     document.getElementById('offers-wrapper').style.display = 'block';
     document.getElementById('products').style.display = 'none';
     document.getElementById('nav-home').classList.add('active');
     document.getElementById('nav-supermarkets').classList.remove('active');
     document.body.classList.remove('searching');
+    document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -481,9 +665,11 @@ function showSupermarkets() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    // Escuchar búsqueda y orden
+    renderCart();
+
     document.getElementById('product-search')?.addEventListener('input', (e) => {
         searchQuery = e.target.value;
+        visibleLimit = PAGE_SIZE;
         const productsTitle = document.getElementById('products-title');
 
         if (searchQuery.length > 0) {
@@ -494,37 +680,37 @@ document.addEventListener('DOMContentLoaded', () => {
             if (productsTitle) productsTitle.innerText = `Resultados para "${searchQuery}"`;
         } else {
             document.body.classList.remove('searching');
-            if (productsTitle) productsTitle.innerText = "Nuestros Productos";
+            if (productsTitle) productsTitle.innerText = 'Nuestros Productos';
         }
         renderProducts();
     });
 
     document.getElementById('price-sort')?.addEventListener('change', (e) => {
         sortType = e.target.value;
+        visibleLimit = PAGE_SIZE;
         renderProducts();
     });
 
-    // Categorías
     document.querySelectorAll('.cat-btn').forEach(btn => {
         btn.addEventListener('click', () => {
             currentCategory = btn.dataset.cat;
+            visibleLimit = PAGE_SIZE;
             document.querySelectorAll('.cat-btn').forEach(b => b.classList.toggle('active', b === btn));
-            if (currentCategory !== 'all') showSupermarkets();
-            renderProducts();
+            showSupermarkets();
         });
     });
 
-    // Supermercados
     document.querySelectorAll('.filter-btn').forEach(btn => {
         btn.addEventListener('click', () => {
             currentMarket = btn.dataset.filter;
+            visibleLimit = PAGE_SIZE;
             document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b === btn));
             renderProducts();
         });
     });
 
-    // Modal
-    document.querySelector('.close-modal')?.addEventListener('click', () => {
+    // Modal producto
+    document.querySelector('#product-modal .close-modal')?.addEventListener('click', () => {
         document.getElementById('product-modal').style.display = 'none';
     });
 
@@ -533,8 +719,20 @@ document.addEventListener('DOMContentLoaded', () => {
         if (event.target === modal) modal.style.display = 'none';
     };
 
+    // Sidebar Changuito
+    const cartSidebar = document.getElementById('cart-sidebar');
+    document.getElementById('open-cart-btn')?.addEventListener('click', () => {
+        cartSidebar?.classList.add('open');
+        cartSidebar?.setAttribute('aria-hidden', 'false');
+    });
+    document.getElementById('close-cart-btn')?.addEventListener('click', () => {
+        cartSidebar?.classList.remove('open');
+        cartSidebar?.setAttribute('aria-hidden', 'true');
+    });
+
     // Nav
     document.getElementById('nav-home')?.addEventListener('click', showHome);
+    document.getElementById('nav-logo-home')?.addEventListener('click', showHome);
     document.getElementById('nav-supermarkets')?.addEventListener('click', showSupermarkets);
     document.getElementById('nav-contact')?.addEventListener('click', () => {
         document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
@@ -543,11 +741,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Desplazamiento de categorías
     const categoryContainer = document.querySelector('.categories-container');
-    document.getElementById('scroll-left')?.addEventListener('click', () => categoryContainer.scrollBy({ left: -300, behavior: 'smooth' }));
-    document.getElementById('scroll-right')?.addEventListener('click', () => categoryContainer.scrollBy({ left: 300, behavior: 'smooth' }));
+    document.getElementById('scroll-left')?.addEventListener('click', () => categoryContainer?.scrollBy({ left: -300, behavior: 'smooth' }));
+    document.getElementById('scroll-right')?.addEventListener('click', () => categoryContainer?.scrollBy({ left: 300, behavior: 'smooth' }));
 
-    loadAllProducts().then(() => {
-        // Manejar búsqueda por URL (SEO)
+    loadInitialData().then(() => {
         const urlParams = new URLSearchParams(window.location.search);
         const query = urlParams.get('q');
         if (query) {

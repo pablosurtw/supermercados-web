@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Medallones De Carne Aliada 2 U 110 G",
+    "price": 2439.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/medallones_de_carne_aliada_2_u_110_g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/337842-230-230?v=638658345694070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallon De Carne Vacuna Express 110 G 2u",
+    "price": 2619.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/medallon_de_carne_vacuna_express_110_g_2u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/328665-230-230?v=638566113660570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesas De Carne Vacuna Check 110 G 2 U",
+    "price": 3299.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/hamburguesas_de_carne_vacuna_check_110_g_2_u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/307550-230-230?v=638938172325100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesas Paty 2u 160g",
+    "price": 3799.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/hamburguesas_paty_2u_160g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/399723-230-230?v=639318972717470000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallón De Pollo Jamón Y Queso Paladini 170 Gr",
+    "price": 3879.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/medallon_de_pollo_jamon_y_queso_paladini_170_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/201489-230-230?v=637844814848930000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallón Green Life De Espinaca Y Pimiento 380 G 4u",
+    "price": 5769.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/medallon_green_life_de_espinaca_y_pimiento_380_g_4u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/339079-230-230?v=638665065634070000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones De Carne Express 4u 276g",
+    "price": 6379.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/medallones_de_carne_express_4u_276g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/313008-230-230?v=638410377803930000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesas Swift Tipo Casera 240g 2u",
+    "price": 8019.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/hamburguesas_swift_tipo_casera_240g_2u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/273578-230-230?v=638120938314170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Hamburguesas Paty 72 4u 288g",
+    "price": 8919.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/hamburguesas_paty_72_4u_288g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/287353-230-230?v=639318972302170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Medallones De Carne Vacuna Goodmark Classic 320 G 4u",
+    "price": 9319.0,
+    "market": "terra",
+    "category": "hamburguesas",
+    "image": "images/changomas/medallones_de_carne_vacuna_goodmark_classic_320_g_4u.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/310556-230-230?v=638385429819170000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

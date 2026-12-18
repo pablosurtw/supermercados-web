@@ -48,8 +48,6 @@
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#10b981">
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
-
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 
@@ -77,6 +75,16 @@
                 <li><a href="#" class="active" id="nav-home">Inicio</a></li>
                 <li><a href="#supermarkets" id="nav-supermarkets">Supermercados</a></li>
                 <li><a href="#contact" id="nav-contact">Contacto</a></li>
+                <li>
+                    <button class="cart-btn-nav" id="open-cart-btn" title="Mi Lista de Compras" aria-label="Abrir lista de compras">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span id="cart-count">0</span>
+                    </button>
+                </li>
             </ul>
         </nav>
     </header>
@@ -130,6 +138,7 @@
                     <button class="cat-btn" data-cat="harinas">Harinas</button>
                     <button class="cat-btn" data-cat="isotonicas">Isotónicas</button>
                     <button class="cat-btn" data-cat="jugos">Jugos</button>
+                    <button class="cat-btn" data-cat="leches">Leches</button>
                     <button class="cat-btn" data-cat="limpieza">Limpieza</button>
                     <button class="cat-btn" data-cat="perros">Perros</button>
                     <button class="cat-btn" data-cat="gatos">Gatos</button>
@@ -208,11 +217,25 @@
                 <div class="spinner"></div>
                 <p>Cargando productos de los supermercados...</p>
             </div>
+            <div id="results-meta" class="results-meta"></div>
             <div class="product-grid" id="product-list">
                 <!-- Dynamically populated -->
             </div>
+            <div id="load-more-container" class="load-more-container"></div>
         </section>
     </main>
+
+    <aside id="cart-sidebar" class="cart-sidebar glass" aria-hidden="true">
+        <div class="cart-header">
+            <div>
+                <h3 style="font-size: 1.3rem;">Mi Lista</h3>
+                <p style="font-size: 0.8rem; color: var(--text-muted);">Compara el total de tu compra</p>
+            </div>
+            <button class="close-modal" id="close-cart-btn" style="position: static;">&times;</button>
+        </div>
+        <div class="cart-items-container" id="cart-items"></div>
+        <div class="cart-footer" id="cart-footer"></div>
+    </aside>
 
     <div id="product-modal" class="modal">
         <div class="modal-content glass animate-scale">
@@ -255,12 +278,11 @@
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2024 SuperPrecios. Elaborado con ❤️ para ayudarte a ahorrar.</p>
+                <p>&copy; 2026 SuperPrecios. Elaborado con ❤️ para ayudarte a ahorrar.</p>
             </div>
         </div>
     </footer>
 
-    <script src="products.js"></script>
     <script src="app.js"></script>
 </body>
 

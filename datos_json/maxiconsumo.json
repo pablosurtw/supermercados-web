@@ -1,0 +1,1847 @@
+[
+  {
+    "name": "ACEITE MAROLIO MEZCLA 900 CC",
+    "price": 2299.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_marolio_mezcla_900_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/3/0/304_174244293867db91ba4f5e08.35908608.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE COCINERO MEZCLA 900 CC",
+    "price": 2699.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_cocinero_mezcla_900_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/2/12096.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE MAROLIO GIRASOL 900 CC",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_marolio_girasol_900_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/3/2/328_174244293867db91ba60f9b1.81183213.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE LEGITIMO GIRASOL 900 CC",
+    "price": 3099.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_legitimo_girasol_900_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/5/3/531.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE CANUELAS GIRASOL 900 CC",
+    "price": 3149.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_canuelas_girasol_900_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/1/218.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE MOLTO MANTECA AEROSOL 120 CC",
+    "price": 3299.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_molto_manteca_aerosol_120_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23498_174244295367db91c99ab333.01162083.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE FRITOLIM AERO CLASIC 120 cc",
+    "price": 3499.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_fritolim_aero_clasic_120_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/7/2/72.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE NATURA AEROSOL 120 CC",
+    "price": 3699.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_natura_aerosol_120_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/187.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE MAROLIO MEZCLA PVC 1,5 LT",
+    "price": 3799.9,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_marolio_mezcla_pvc_1_5_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/0/10.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ACEITE MAZOLA ROCIO VEGETAL MAIZ 120 CC",
+    "price": 4049.89,
+    "market": "maxiconsumo",
+    "category": "aceite",
+    "image": "images/maxiconsumo/aceite_mazola_rocio_vegetal_maiz_120_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/3/1310.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA CELLIER 600 ML",
+    "price": 499.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_cellier_600_ml.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27657_1679457638641a7d66d9a735.96530638.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA 401 2 LT",
+    "price": 749.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_401_2_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28854_177164555769992a7568b439.00222218.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA DASH BAJA SODIO 2 LT",
+    "price": 799.91,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_dash_baja_sodio_2_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/7/8/7880_177376475069b9808e36b0b1.29166651.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA CELLIER 2 LT",
+    "price": 899.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_cellier_2_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27656_1745380549680864c56204f8.59081383.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA BENEDICTINO 500 CC",
+    "price": 999.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_benedictino_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27980_17465040616819897dc87bc0.71426727.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA NESTLE PUREZA VITAL 1.5 LT",
+    "price": 1249.91,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_nestle_pureza_vital_1_5_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28480_174175116467d1037c591568.86230228.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA GLACIAR SIN GAS 500 cc",
+    "price": 1269.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_glaciar_sin_gas_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27113.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA VILLA DEL SUR 600 CC",
+    "price": 1369.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_villa_del_sur_600_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/2772.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA NESTLE PUREZA VITAL 2.25 LT",
+    "price": 1599.9,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_nestle_pureza_vital_2_25_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/3/13638.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "AGUA BENEDICTINO BIDON 6 LT",
+    "price": 2699.91,
+    "market": "maxiconsumo",
+    "category": "aguas",
+    "image": "images/maxiconsumo/agua_benedictino_bidon_6_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/22266_1746504067681989838933f0.54462086.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ EL DIQUE \"0000\" 500 GR",
+    "price": 759.9,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_el_dique_0000_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17512_174244294467db91c07a1636.41535050.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ CAÑUELAS LARGO FINO 500 GR",
+    "price": 829.9,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_canuelas_largo_fino_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28757_175915836068daa058e21fa3.52005450.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ MAROLIO DOBLE 500 GR",
+    "price": 869.91,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_marolio_doble_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/9/19002_17465040726819898805d2a6.64871691.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ ALA LARGO 500 GR",
+    "price": 949.9,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_ala_largo_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/229.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ LUCCHETTI LARGO FINO 500 GR",
+    "price": 949.9,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_lucchetti_largo_fino_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/1/21118.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ MOLTO INTEGRAL 500 GR",
+    "price": 999.9,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_molto_integral_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/22072_174244295167db91c704e298.77233316.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ MOLTO LARGO FINO 500 GR",
+    "price": 999.9,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_molto_largo_fino_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/22074_174244295167db91c71f7dd3.85144172.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ LUCCHETTI PARBOIL 500 GR",
+    "price": 1049.91,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_lucchetti_parboil_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/222.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ MAROLIO PARBOLIZADO 500 GR",
+    "price": 1049.91,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_marolio_parbolizado_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/9/19030_174650407168198987e084d3.46294661.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ARROZ MOLTO DOBLE 500 GR",
+    "price": 1069.89,
+    "market": "maxiconsumo",
+    "category": "arroz",
+    "image": "images/maxiconsumo/arroz_molto_doble_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/22070_174244295067db91c6dfc332.68338820.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA GATOS PETS CLASS FRUTOS DE MAR 85 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_gatos_pets_class_frutos_de_mar_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28797_176300552169155451e33430.25247534.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA GATOS PETS CLASS SALMON ROSADO 85 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_gatos_pets_class_salmon_rosado_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28798_17628327626912b17ac6fb56.24769264.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA GATOS PETS CLASS CARNE 85 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_gatos_pets_class_carne_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28799_17628327626912b17abd4978.55736381.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA ANIMALES WHISKAS POUCH GATITOS CARNE 85 GR",
+    "price": 979.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_animales_whiskas_pouch_gatitos_carne_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28715_1754971260689abc7c9a1759.94252029.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA ANIMALES WHISKAS POUCH POLLO 85 GR",
+    "price": 979.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_animales_whiskas_pouch_pollo_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28716_1754971260689abc7ca48b73.68122041.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA ANIMALES WHISKAS POUCH SALMON 85 gr",
+    "price": 979.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_animales_whiskas_pouch_salmon_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26321.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA ANIMALES WHISKAS POUCH PAVO 85 gr",
+    "price": 979.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_animales_whiskas_pouch_pavo_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26322.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA GATOS WHISKAS POUCH CARNE 85 GR",
+    "price": 979.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_gatos_whiskas_pouch_carne_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23082.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA GATOS WHISKAS POUCH SARDINA 85 GR",
+    "price": 979.89,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_gatos_whiskas_pouch_sardina_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23083.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA GATOS WHISKAS CASTRADOS PESCADO 85 GR",
+    "price": 1199.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/alimento_para_gatos_whiskas_castrados_pescado_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28066_17854689106a6c17ee9de896.48577853.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA ANIMALES PEDIGREE DENTA STIX RAZAS MEDIANAS",
+    "price": 889.89,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_animales_pedigree_denta_stix_razas_medianas.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25781.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS PETS CLASS PERRO ADULTOS CARNE 100 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_pets_class_perro_adultos_carne_100_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28794_1763005522691554520c7c24.05284008.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS PETS CLASS CACHORROS POLLO Y LECHE 85 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_pets_class_cachorros_pollo_y_leche_85_g.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28795_176300552269155452032268.91739222.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS PETS CLASS ADULTOS POLLO 100 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_pets_class_adultos_pollo_100_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28796_176300552169155451ede2f1.84907029.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA ANIMALES PEDIGREE POUCH RAZAS PEQUEÑAS CARNE 100 gr",
+    "price": 1199.9,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_animales_pedigree_pouch_razas_pequenas_carne_1.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26316.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA ANIMALES PEDIGREE POUCH RAZAS PEQUEÑAS POLLO 100 gr",
+    "price": 1199.9,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_animales_pedigree_pouch_razas_pequenas_pollo_1.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26317.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS PEDIGREE POUCH CARNE ADULTO 100 GR",
+    "price": 1199.9,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_pedigree_pouch_carne_adulto_100_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23080.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS PEDIGREE POUCH CACHORRO 85 GR",
+    "price": 1199.9,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_pedigree_pouch_cachorro_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23081.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS DOG CHOW ADULTOS ALTO EN PROTEINAS 85 GR",
+    "price": 1499.9,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_dog_chow_adultos_alto_en_proteinas_85_g.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28348_17854689106a6c17eedfc673.36032773.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ALIMENTO PARA PERROS PETS CLASS PALITOS FORTIFICADOS 10 UN",
+    "price": 1999.9,
+    "market": "maxiconsumo",
+    "category": "perros",
+    "image": "images/maxiconsumo/alimento_para_perros_pets_class_palitos_fortificados_10_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28805_17628327626912b17a7b76e9.18757609.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "PAÑAL BABYSEC ULTRA REGULAR XX GRANDE 8 UN",
+    "price": 2499.9,
+    "market": "maxiconsumo",
+    "category": "pañales",
+    "image": "images/maxiconsumo/panal_babysec_ultra_regular_xx_grande_8_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/18064.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "PAÑAL BABYSEC ULTRA REGULAR GRANDE 8 UN",
+    "price": 2499.9,
+    "market": "maxiconsumo",
+    "category": "pañales",
+    "image": "images/maxiconsumo/panal_babysec_ultra_regular_grande_8_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/6/6639.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "TOALLITAS HUMEDAS ESTRELLA CUIDADO RELAJANTE 50 UN",
+    "price": 3199.91,
+    "market": "maxiconsumo",
+    "category": "pañales",
+    "image": "images/maxiconsumo/toallitas_humedas_estrella_cuidado_relajante_50_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/22536_16833456306455d0de17e8c2.70216798.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "PAÑAL ESTRELLA REGULAR MEDIANO 9 UN",
+    "price": 3599.9,
+    "market": "maxiconsumo",
+    "category": "pañales",
+    "image": "images/maxiconsumo/panal_estrella_regular_mediano_9_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23538_171280714466175ce81b3cd6.62677511.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "TOALLITAS HUMEDAS PAMPERS HIGIENE COMPLETA 48 UN",
+    "price": 5699.9,
+    "market": "maxiconsumo",
+    "category": "pañales",
+    "image": "images/maxiconsumo/toallitas_humedas_pampers_higiene_completa_48_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25240.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "PAÑAL BABYSEC ULTRA HIPERPACK MEDIANO 44/48 UN",
+    "price": 11499.9,
+    "market": "maxiconsumo",
+    "category": "pañales",
+    "image": "images/maxiconsumo/panal_babysec_ultra_hiperpack_mediano_44_48_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/6/16194.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "PAÑAL BABYSEC ULTRA HIPERPACK XG 32 UN",
+    "price": 11499.9,
+    "market": "maxiconsumo",
+    "category": "pañales",
+    "image": "images/maxiconsumo/panal_babysec_ultra_hiperpack_xg_32_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/6/16206_17804019316a1ec70b128050.13799447.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "PAÑAL BABYSEC ULTRA HIPERPACK XXG 26/30 UN",
+    "price": 11499.9,
+    "market": "maxiconsumo",
+    "category": "pañales",
+    "image": "images/maxiconsumo/panal_babysec_ultra_hiperpack_xxg_26_30_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/6/16207.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "PAÑAL BABYSEC PREMIUM HIPERPACK X GRANDE 32 UN",
+    "price": 13499.9,
+    "market": "maxiconsumo",
+    "category": "pañales",
+    "image": "images/maxiconsumo/panal_babysec_premium_hiperpack_x_grande_32_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/2/12363_16982913546539de9aa610a2.74541878.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "PAÑAL BABYSEC PREMIUM HIPERPACK MEDIANO 48 UN",
+    "price": 13499.9,
+    "market": "maxiconsumo",
+    "category": "pañales",
+    "image": "images/maxiconsumo/panal_babysec_premium_hiperpack_mediano_48_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/2/12358_16982913546539de9a92c6e2.87916132.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL NUTRIFOODS COPO MAIZ 150 gr",
+    "price": 1399.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_nutrifoods_copo_maiz_150_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25334.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL MAROLIO ARITOS FRUTADOS 160 gr",
+    "price": 1499.89,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_marolio_aritos_frutados_160_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/4/24152_174408365867f49aca092158.95352817.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL NUTRIFOODS COPO AZUCAR 200 gr",
+    "price": 1599.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_nutrifoods_copo_azucar_200_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25333.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL LASFOR BOLITAS CHOCOLATADAS 160/180 GR",
+    "price": 1799.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_lasfor_bolitas_chocolatadas_160_180_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26370.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL MAROLIO ALMOHADITAS CHOCOLATE 180 gr",
+    "price": 1799.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_marolio_almohaditas_chocolate_180_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23801_174408365767f49ac99459f5.57950595.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL MAROLIO ALMOHADITAS FRUTILLA 180 gr",
+    "price": 1799.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_marolio_almohaditas_frutilla_180_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23802_174408365767f49ac9b13d70.22745950.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL MAROLIO REDONDITOS CHOCOLATE 210 gr",
+    "price": 1829.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_marolio_redonditos_chocolate_210_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/4/24153_174408365867f49aca275dd4.94235362.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL KELLOGGS ZUCARITAS CHOCOLATE 240 GR",
+    "price": 2299.9,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_kelloggs_zucaritas_chocolate_240_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15407_1771991139699e7063ca1254.72642442.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL KELLOGGS FROOT LOOPS POUCH 195 GR",
+    "price": 3499.89,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_kelloggs_froot_loops_pouch_195_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23829_1771991140699e7064182be8.41116739.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREAL KELLOGGS CHOCOLATE KRISPIS 265 GR",
+    "price": 4999.89,
+    "market": "maxiconsumo",
+    "category": "cereales",
+    "image": "images/maxiconsumo/cereal_kelloggs_chocolate_krispis_265_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/4/1/4130_1771991139699e70638022c6.27143739.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA ZEUS 473 CC",
+    "price": 1399.91,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_zeus_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28190_1753932956688ae49c567515.72263692.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA QUILMES 0.0 SIN ALCOHOL 473 CC",
+    "price": 1449.89,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_quilmes_0_0_sin_alcohol_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25859_1754971253689abc753d98d6.13910610.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA BRAHMA CHOPP 473 CC",
+    "price": 1699.91,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_brahma_chopp_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27864_17876292066a8d0e96ed0624.36899018.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA QUILMES STOUT 473 CC",
+    "price": 1799.9,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_quilmes_stout_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27221.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA QUILMES LATA 473 CC",
+    "price": 1799.9,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_quilmes_lata_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/4/2/4240_172265673666ada7e07926c0.00943357.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA SCHNEIDER AFA 473 CC",
+    "price": 1899.91,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_schneider_afa_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20774.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA ANDES ORIGEN ROJA 473 cc",
+    "price": 2049.9,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_andes_origen_roja_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25900_1719547587667e36c3a9fb96.18097114.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA BUDWEISER 710 CC",
+    "price": 2699.91,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_budweiser_710_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20247_1719547582667e36be1141b6.32054112.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA BRAHMA LATA 710 CC",
+    "price": 2999.0,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_brahma_lata_710_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/2375_1768880763696efa7b750604.77541425.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CERVEZA STELLA ARTOIS 473 CC",
+    "price": 3115.01,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/cerveza_stella_artois_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/4/24558.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "APERITIVO FERCHO FERNET-COCA 1 LT",
+    "price": 1049.89,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/aperitivo_fercho_fernet_coca_1_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28857_177164555769992a758c7d74.40112663.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "APERITIVO 1882 POMELO 473 CC",
+    "price": 1449.91,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/aperitivo_1882_pomelo_473_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/9/29070_17833956106a4c751a848198.97131976.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FERNET BRANCA MINI 5 CC",
+    "price": 3499.9,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/fernet_branca_mini_5_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/5/9/593.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FERNET VITTONE 750 CC",
+    "price": 5899.89,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/fernet_vittone_750_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/5/5/552.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FERNET 1882 450 CC",
+    "price": 5999.88,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/fernet_1882_450_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/6/16540.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FERNET 1882 750 CC",
+    "price": 7999.9,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/fernet_1882_750_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/6/16539.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FERNET BUHERO 700 ML",
+    "price": 8499.9,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/fernet_buhero_700_ml.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27765_1748318485683539152e07b4.95997820.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FERNET BRANCA 450 CC",
+    "price": 12399.9,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/fernet_branca_450_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/5/2/524.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FERNET BRANCA 750 CC",
+    "price": 18799.89,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/fernet_branca_750_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/5/2/523.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FERNET BRANCA 1 LT",
+    "price": 24999.91,
+    "market": "maxiconsumo",
+    "category": "cervezas",
+    "image": "images/maxiconsumo/fernet_branca_1_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/5/2/529.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SALCHICHON 214 CON JAMON 280 GR",
+    "price": 3819.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/salchichon_214_con_jamon_280_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27194_17843457146a5af472896525.34811068.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FIAMBRE LA RESIDENCIA RECTANGULAR 1 kg",
+    "price": 5199.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/fiambre_la_residencia_rectangular_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27274.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FIAMBRE PARA EMPAREDADOS LA CASONA1 KG",
+    "price": 5199.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/fiambre_para_emparedados_la_casona1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26074_17704362516986b69be3afc6.71247756.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FIAMBRE DE CERDO MAROLIO PATA 1 KG",
+    "price": 9299.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/fiambre_de_cerdo_marolio_pata_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23609.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "FIAMBRE DE CERDO SADIA 1 KG",
+    "price": 9899.91,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/fiambre_de_cerdo_sadia_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17242_1765424450693a3d426ba7c8.40650517.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "MORTADELA LA CASONA BOCHA CHICA 1 KG",
+    "price": 9949.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/mortadela_la_casona_bocha_chica_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26068_17704362516986b69bcfe468.85223306.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "PANCETA MAROLIO AHUMADA TIERNIZADA X 1 KG",
+    "price": 10949.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/panceta_marolio_ahumada_tiernizada_x_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/18054.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JAMON COCIDO MAROLIO 1 KG",
+    "price": 13299.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/jamon_cocido_marolio_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/18051.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JAMON COCIDO SADIA 1 KG",
+    "price": 14449.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/jamon_cocido_sadia_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17241_1765424450693a3d422cbf42.68151007.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SALAME MAROLIO MILAN 1/2 1 KG",
+    "price": 15399.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/salame_marolio_milan_1_2_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/18053.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "DURAZNO MAROLIO MITAD 820 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/durazno_marolio_mitad_820_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/5/3/5363_174244294067db91bc3ea2c8.06872977.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "DURAZNO MOLTO MITADES 820 GR",
+    "price": 3099.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/durazno_molto_mitades_820_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/4/3/4355_174244293967db91bba25894.48622754.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "COCTEL DE FRUTAS MOLTO 4 FRUTAS 820 GR",
+    "price": 3499.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/coctel_de_frutas_molto_4_frutas_820_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20187_174244294967db91c5911c71.76637046.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ANANA GENTLEMAN 850 GR",
+    "price": 5399.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/anana_gentleman_850_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/5/7/576.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ANANA MOLTO RODAJA 565 GR",
+    "price": 5699.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/anana_molto_rodaja_565_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/18739_174175115767d103752f0e82.98153536.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREZAS DULCOR ALMIBAR 200 GR",
+    "price": 6299.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/cerezas_dulcor_almibar_200_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15591.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CEREZAS DULCOR ALMIBAR 410 GR",
+    "price": 10399.9,
+    "market": "maxiconsumo",
+    "category": "all",
+    "image": "images/maxiconsumo/cerezas_dulcor_almibar_410_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/1/21100.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA FANTA NARANJA ZERO 354 CC",
+    "price": 1499.89,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_fanta_naranja_zero_354_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/3/3/3393_17824449116a3df36fc70e09.80981119.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA COCA COLA ZERO 354 CC",
+    "price": 1499.89,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_coca_cola_zero_354_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25287_174650406568198981434ba4.49287078.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA SPRITE LATA 354 CC",
+    "price": 1499.9,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_sprite_lata_354_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/3/3/3390_17465040766819898c0c82d6.29878370.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA COCA COLA 600 CC",
+    "price": 1599.9,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_coca_cola_600_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/7/8/7830_17827908156a433a9f590723.27966582.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA COCA COLA ZERO 600 CC",
+    "price": 1599.9,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_coca_cola_zero_600_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15412_17867652056a7fdf95c3c9b9.07613959.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA FANTA NARANJA 600 CC",
+    "price": 1599.9,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_fanta_naranja_600_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20314_1754971240689abc68ddac16.47749367.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA CUNNINGTON CLASICA COLA 2.25 LT",
+    "price": 1899.89,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_cunnington_clasica_cola_2_25_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17513_1745380540680864bc5dbfe2.63604045.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA CUNNINGTON CLASICA LIMA LIMON 2.25 LT",
+    "price": 1899.89,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_cunnington_clasica_lima_limon_2_25_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17514_1745380540680864bc68b6b3.58495851.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA CUNNINGTON CLASICA POMELO 2.25 LT",
+    "price": 1899.89,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_cunnington_clasica_pomelo_2_25_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17515_1745380540680864bc72a294.91468896.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "GASEOSA CUNNINGTON CLASICA TONICA 2.25 LT",
+    "price": 1899.89,
+    "market": "maxiconsumo",
+    "category": "gaseosas",
+    "image": "images/maxiconsumo/gaseosa_cunnington_clasica_tonica_2_25_lt.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/7/17516_1745380540680864bc7be558.32651726.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "HAMBURGUESA UNION GANADERA FINITAS 2 UN",
+    "price": 2149.9,
+    "market": "maxiconsumo",
+    "category": "hamburguesas",
+    "image": "images/maxiconsumo/hamburguesa_union_ganadera_finitas_2_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27884_1754971256689abc78d8a083.32195972.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "MEDALLON PATY EXPRESS 2X55 GR",
+    "price": 2429.9,
+    "market": "maxiconsumo",
+    "category": "hamburguesas",
+    "image": "images/maxiconsumo/medallon_paty_express_2x55_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/1/21983_173889964367a580bb278ac3.13262478.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "MEDALLONES CHAMPION ESTUCHE 4 UN",
+    "price": 2629.9,
+    "market": "maxiconsumo",
+    "category": "hamburguesas",
+    "image": "images/maxiconsumo/medallones_champion_estuche_4_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26762_17843457146a5af47275b791.29172869.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "HAMBURGUESA PATY FINITA 2 UN",
+    "price": 3399.89,
+    "market": "maxiconsumo",
+    "category": "hamburguesas",
+    "image": "images/maxiconsumo/hamburguesa_paty_finita_2_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15814_3.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "MEDALLONES 214 ESTUCHE 4 un",
+    "price": 5299.9,
+    "market": "maxiconsumo",
+    "category": "hamburguesas",
+    "image": "images/maxiconsumo/medallones_214_estuche_4_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26761_17843457146a5af472694362.17736645.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "HAMBURGUESA PATY DE CANCHA 2X125 GR",
+    "price": 5799.89,
+    "market": "maxiconsumo",
+    "category": "hamburguesas",
+    "image": "images/maxiconsumo/hamburguesa_paty_de_cancha_2x125_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28249_17211894206697442cc077a0.00238795.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "HAMBURGUESA SWIFT CASERA 2 UN",
+    "price": 6399.9,
+    "market": "maxiconsumo",
+    "category": "hamburguesas",
+    "image": "images/maxiconsumo/hamburguesa_swift_casera_2_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26384_1.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "HAMBURGUESA UNION GANADERA PARRILLERAS 2 UN",
+    "price": 7499.89,
+    "market": "maxiconsumo",
+    "category": "hamburguesas",
+    "image": "images/maxiconsumo/hamburguesa_union_ganadera_parrilleras_2_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28377_177708932569ec3b2d0be2c5.36172307.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "HAMBURGUESA UNION GANADERA SUPER GIGANTES 2 UN",
+    "price": 7699.9,
+    "market": "maxiconsumo",
+    "category": "hamburguesas",
+    "image": "images/maxiconsumo/hamburguesa_union_ganadera_super_gigantes_2_un.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27886_177708932569ec3b2d48adf0.11559081.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "HAMBURGUESA PATY EST 4 UNID 72 GR",
+    "price": 7999.89,
+    "market": "maxiconsumo",
+    "category": "hamburguesas",
+    "image": "images/maxiconsumo/hamburguesa_paty_est_4_unid_72_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26771.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "HARINA DE MAIZ MAROLIO 500 GR",
+    "price": 719.89,
+    "market": "maxiconsumo",
+    "category": "harinas",
+    "image": "images/maxiconsumo/harina_de_maiz_marolio_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/4/24377_174244295567db91cb0ec805.32663573.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "POLENTA MAROLIO 500 GR",
+    "price": 739.89,
+    "market": "maxiconsumo",
+    "category": "harinas",
+    "image": "images/maxiconsumo/polenta_marolio_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/9/19064_174244294667db91c2221d95.70743281.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "POLENTA MAROLIO 750 gr",
+    "price": 1049.89,
+    "market": "maxiconsumo",
+    "category": "harinas",
+    "image": "images/maxiconsumo/polenta_marolio_750_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27358_174244295867db91ce2b7a83.48274216.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "HARINA DE MAIZ MAROLIO MAIZ 1 KG",
+    "price": 1349.9,
+    "market": "maxiconsumo",
+    "category": "harinas",
+    "image": "images/maxiconsumo/harina_de_maiz_marolio_maiz_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/4/24433_174244295567db91cb1b6718.90072576.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "POLENTA PRESTO PRONTA VEGETALES 250 GR",
+    "price": 1549.89,
+    "market": "maxiconsumo",
+    "category": "harinas",
+    "image": "images/maxiconsumo/polenta_presto_pronta_vegetales_250_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27187_17872839136a87c9c95f9b12.80735581.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "POLENTA PRESTOPRONTA ESPINACA 250 gr",
+    "price": 1549.89,
+    "market": "maxiconsumo",
+    "category": "harinas",
+    "image": "images/maxiconsumo/polenta_prestopronta_espinaca_250_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15447.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "POLENTA PRESTOPRONTA 490 GR",
+    "price": 1699.89,
+    "market": "maxiconsumo",
+    "category": "harinas",
+    "image": "images/maxiconsumo/polenta_prestopronta_490_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/1/1168_1728964552670de7c8de3aa9.20495264.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "POLENTA PRESTOPRONTA 730 GR",
+    "price": 2399.89,
+    "market": "maxiconsumo",
+    "category": "harinas",
+    "image": "images/maxiconsumo/polenta_prestopronta_730_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/1/1169.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA UP GRADE FRUTOS ROJOS 750 CC",
+    "price": 999.9,
+    "market": "maxiconsumo",
+    "category": "isotonicas",
+    "image": "images/maxiconsumo/isotonica_up_grade_frutos_rojos_750_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28859_177164555769992a75a230d4.38036289.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA POWERADE MOUNTAIN BLAST PET 500 CC",
+    "price": 1049.91,
+    "market": "maxiconsumo",
+    "category": "isotonicas",
+    "image": "images/maxiconsumo/isotonica_powerade_mountain_blast_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20870_17465040696819898582c334.47870436.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA POWERADE MANZANA PET 500 CC",
+    "price": 1049.91,
+    "market": "maxiconsumo",
+    "category": "isotonicas",
+    "image": "images/maxiconsumo/isotonica_powerade_manzana_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20871_17465040696819898558d4f7.74093182.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE NARANJA PET 500 CC",
+    "price": 1849.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_naranja_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/4/14922_175626571868ae7cf6cf0058.13155751.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE MANZANA PET 500 CC",
+    "price": 1849.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_manzana_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/4/14924_175626571868ae7cf6dd3be4.93213569.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE COOL BLUE PET 500 CC",
+    "price": 1849.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_cool_blue_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15279_175626571968ae7cf70333e7.61395868.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE UVA PET 500 CC",
+    "price": 1849.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_uva_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15280.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE FRUTAS TROPICALES PET 500 CC",
+    "price": 1849.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_frutas_tropicales_pet_500_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/5/15281.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE COOL BLUE PET 750 CC",
+    "price": 1999.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_cool_blue_pet_750_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23535.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "ISOTONICA GATORADE MANZANA PET 750 CC",
+    "price": 1999.9,
+    "market": "maxiconsumo",
+    "category": "gatos",
+    "image": "images/maxiconsumo/isotonica_gatorade_manzana_pet_750_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23991.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR MANGO NARANJA 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_mango_naranja_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23564.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR ANANA 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_anana_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20221.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR NARANJA DULCE 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_naranja_dulce_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20169.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR MULTIFRUTA 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_multifruta_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20168_1728964559670de7cf4feb45.42761387.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR NARANJA 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_naranja_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20167_1728964559670de7cf402b77.93356196.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR NARANJA DURAZNO 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_naranja_durazno_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20166_1728964559670de7cf2f19b2.70704443.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR MANZANA 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_manzana_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20165_1728964559670de7cf1fc297.13087976.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO ARCOR NARANJA BANANA 15 GR",
+    "price": 349.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_arcor_naranja_banana_15_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/1/21900.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO TANG MANZANA 20 GR",
+    "price": 379.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_tang_manzana_20_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/2/6273_1719547574667e36b61d2817.58734795.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "JUGO CLIGHT ANANA 7 GR",
+    "price": 379.9,
+    "market": "maxiconsumo",
+    "category": "jugos",
+    "image": "images/maxiconsumo/jugo_clight_anana_7_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/8/18287.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "YOGHURT GRAN COMPRA DESCREMADO FRUTILLA 120 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/yoghurt_gran_compra_descremado_frutilla_120_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25685_1754971253689abc75026286.55060729.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "YOGHURT GRAN COMPRA DESCREMADO VAINILLA 120 GR",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/yoghurt_gran_compra_descremado_vainilla_120_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25684_1754971252689abc74ea0992.59157120.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "YOGHURT LA SERENISIMA FIRME ENTERO FRUTILLA 120 GR",
+    "price": 1269.9,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/yoghurt_la_serenisima_firme_entero_frutilla_120_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26222_177164555769992a75476876.90534352.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA LA PAULINA 200 CC",
+    "price": 2499.9,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_la_paulina_200_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/7/6/7668_17630922416916a71137b000.40626839.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA MILKAUT DOBLE 200 CC",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_milkaut_doble_200_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23951.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA LA PAULINA 350 CC",
+    "price": 3949.9,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_la_paulina_350_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/5/8/5843_17630922416916a7111c0f30.35641952.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA DE LECHE LAS 3 NIÑAS CLASICA PARA COCINAR 500 ML",
+    "price": 4499.89,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_de_leche_las_3_ninas_clasica_para_cocinar_500_ml.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26962_17879754116a9256f3a481b1.68416608.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA MILKAUT 330 CC",
+    "price": 4499.89,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_milkaut_330_cc.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25538.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA DE LECHE LAS 3 NIÑAS CLASICA PARA BATIR 500 ML",
+    "price": 4799.9,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_de_leche_las_3_ninas_clasica_para_batir_500_ml.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26963_17879754116a9256f3d6e141.34135509.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CREMA LA SERENISIMA VITAMINAS A y E 360 GR",
+    "price": 5199.89,
+    "market": "maxiconsumo",
+    "category": "leches",
+    "image": "images/maxiconsumo/crema_la_serenisima_vitaminas_a_y_e_360_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20914.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "QUESO MILKAUT UNTABLE AZUL 190 GR",
+    "price": 3199.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/queso_milkaut_untable_azul_190_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25537_1754971252689abc745ad856.92705668.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "QUESO MILKAUT UNTABLE JAMON 190 GR",
+    "price": 3199.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/queso_milkaut_untable_jamon_190_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25536_1754971252689abc744e2e20.65019945.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "QUESO ILOLAY CREM CLASICO 290 GR",
+    "price": 3299.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/queso_ilolay_crem_clasico_290_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23666.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "QUESO ADLER DAMBO 144 GR",
+    "price": 3499.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/queso_adler_dambo_144_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23953.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "QUESO ADLER CHEDDAR 144 GR",
+    "price": 3499.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/queso_adler_cheddar_144_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23954.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "QUESO LA PAULINA CIBOULETTE 250 GR",
+    "price": 3599.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/queso_la_paulina_ciboulette_250_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25426_17630922386916a70e668434.30383854.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "QUESO MILKAUT CREMATTO CLASICO 285 GR",
+    "price": 3699.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/queso_milkaut_crematto_clasico_285_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25194.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "QUESO LA PAULINA DOBLE CREMA 280 GR",
+    "price": 3899.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/queso_la_paulina_doble_crema_280_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25425.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "QUESO CASANCREM CLASICO 290 GR",
+    "price": 4399.9,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/queso_casancrem_clasico_290_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/6/16332_1754971242689abc6adabad8.52547585.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "QUESO LA PAULINA DAMBO FETAS 180 gr",
+    "price": 4699.89,
+    "market": "maxiconsumo",
+    "category": "fiambres",
+    "image": "images/maxiconsumo/queso_la_paulina_dambo_fetas_180_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25625_17630922416916a711821ba7.31936580.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SAL EL DIQUE FINA 500 GR",
+    "price": 599.89,
+    "market": "maxiconsumo",
+    "category": "sal",
+    "image": "images/maxiconsumo/sal_el_dique_fina_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/4/14640.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SAL DOS ESTRELLAS FINA 500 gr",
+    "price": 619.9,
+    "market": "maxiconsumo",
+    "category": "sal",
+    "image": "images/maxiconsumo/sal_dos_estrellas_fina_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/5/25663_1732076457673d63a9bbb5f6.45601778.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SAL MAROLIO FINA PAQUETE 500 GR",
+    "price": 679.9,
+    "market": "maxiconsumo",
+    "category": "sal",
+    "image": "images/maxiconsumo/sal_marolio_fina_paquete_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/4/14650_174244294367db91bf5b58c4.30276333.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SAL MAROLIO FINA ESTUCHE 500 GR",
+    "price": 679.9,
+    "market": "maxiconsumo",
+    "category": "sal",
+    "image": "images/maxiconsumo/sal_marolio_fina_estuche_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/9/19645_174244294967db91c526a2f4.39732379.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SAL COLOSAL GRUESA DOYPACK 500 GR",
+    "price": 799.89,
+    "market": "maxiconsumo",
+    "category": "sal",
+    "image": "images/maxiconsumo/sal_colosal_gruesa_doypack_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26597_1738295459679c48a3c49f98.12763793.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SAL COLOSAL ENTREFINA DOYPACK 500 GR",
+    "price": 849.89,
+    "market": "maxiconsumo",
+    "category": "sal",
+    "image": "images/maxiconsumo/sal_colosal_entrefina_doypack_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26598_1738295459679c48a3d35752.33176097.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SAL COLOSAL FINA DOYPACK 250 GR",
+    "price": 849.89,
+    "market": "maxiconsumo",
+    "category": "sal",
+    "image": "images/maxiconsumo/sal_colosal_fina_doypack_250_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26596_1728964560670de7d0340d92.04837452.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SAL EL DIQUE GRUESA 1 KG",
+    "price": 899.89,
+    "market": "maxiconsumo",
+    "category": "sal",
+    "image": "images/maxiconsumo/sal_el_dique_gruesa_1_kg.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/4/14642.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SAL DOS ANCLAS FINA ESTUCHE 500 GR",
+    "price": 899.9,
+    "market": "maxiconsumo",
+    "category": "sal",
+    "image": "images/maxiconsumo/sal_dos_anclas_fina_estuche_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/6/1647.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SAL DOS ANCLAS FINA PAQUETE 500 GR",
+    "price": 899.9,
+    "market": "maxiconsumo",
+    "category": "sal",
+    "image": "images/maxiconsumo/sal_dos_anclas_fina_paquete_500_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/4/3/4381.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK ALA JAMON 80 GR",
+    "price": 1699.89,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_ala_jamon_80_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27501_17963562086b12387028c724.82121863.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK TAKIS ORIGINAL 85 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_takis_original_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28725_176170893069018b82d08c98.74290908.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK TAKIS XPLOSION 85 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_takis_xplosion_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28726_176170893069018b82da40e9.96305618.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK TAKIS FUEGO 85 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_takis_fuego_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/8/28727_176170893069018b82e42e41.21569271.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK 3D QUESO 85 GR",
+    "price": 3599.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_3d_queso_85_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20775_177285572969aba1b1781254.38848208.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK DORITOS QUESO 77 GR",
+    "price": 3599.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_doritos_queso_77_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/6/26602_175773484168c4e7b961e3e8.46783838.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK TOSTITOS ROUNDED 160 GR",
+    "price": 3999.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_tostitos_rounded_160_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27055_1765597241693ce0396fbba5.51741143.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK MAICITOS PEHUAMAR 265 GR",
+    "price": 4999.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_maicitos_pehuamar_265_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/4/3/4313_16982913536539de99db7ad5.84495191.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK DORITOS QUESO 129 GR",
+    "price": 5399.89,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_doritos_queso_129_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/0/20779_174382444367f0a63b0ae113.78088657.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "SNACK 3D QUESO 143 GR",
+    "price": 5499.9,
+    "market": "maxiconsumo",
+    "category": "snacks",
+    "image": "images/maxiconsumo/snack_3d_queso_143_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/7/27577_170684582465bc668079e994.33966733.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE ARLISTAN SUAVE 50 GR",
+    "price": 2399.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_arlistan_suave_50_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/0/600.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "MALTA EL POCILLO CON LECHE 125 GR",
+    "price": 2749.89,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/malta_el_pocillo_con_leche_125_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/3/23141.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE LA VIRGINIA INSTANTANEO CLASICO 50 GR",
+    "price": 2799.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_la_virginia_instantaneo_clasico_50_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/7/3/734.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE LA VIRGINIA INSTANTANEO SUAVE 50 GR",
+    "price": 2799.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_la_virginia_instantaneo_suave_50_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/2/2/22162.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "MALTA MALTIFE DOYPACK 115 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/malta_maltife_doypack_115_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/2/628_175773484168c4e7b92d6449.02118640.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE BONAFIDE SENSACIONES SUAVE 125 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_bonafide_sensaciones_suave_125_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/6/6682_1754971240689abc6854a182.53985533.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE BONAFIDE SENSACIONES INTENSO 125 GR",
+    "price": 2899.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_bonafide_sensaciones_intenso_125_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/6/6684_1754971240689abc686a3903.62049763.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE DOLCA SUAVE 50 GR",
+    "price": 3199.0,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_dolca_suave_50_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/1/9/19448_172498983266d14188cb19a4.58176744.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE LA MORENITA MOLIDO CLASICO 125 GR",
+    "price": 3249.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_la_morenita_molido_clasico_125_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/3/630.jpg",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "CAFE LA VIRGINIA MOLIDO 125 GR",
+    "price": 3299.9,
+    "market": "maxiconsumo",
+    "category": "cafes",
+    "image": "images/maxiconsumo/cafe_la_virginia_molido_125_gr.webp",
+    "image_url": "https://www.maxiconsumo.com/media/catalog/product/cache/092e30bb2eaafa6a7c07f420783df0d8/6/4/644.jpg",
+    "scraped_at": "2026-12-18"
+  }
+]

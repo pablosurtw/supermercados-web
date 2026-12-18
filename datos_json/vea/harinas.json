@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Harina De Trigo 000 X 1 Kg Valle Fertil",
+    "price": 790.0,
+    "market": "lumina",
+    "category": "harinas",
+    "image": "images/vea/harina_de_trigo_000_x_1_kg_valle_fertil.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/901257-230-138?v=639084189673830000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina De Trigo Tipo 000 Mp 1kg Maxima",
+    "price": 990.0,
+    "market": "lumina",
+    "category": "harinas",
+    "image": "images/vea/harina_de_trigo_tipo_000_mp_1kg_maxima.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/900895-230-138?v=639191118430530000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 000 Morixe 1 Kg",
+    "price": 1190.0,
+    "market": "lumina",
+    "category": "harinas",
+    "image": "images/vea/harina_000_morixe_1_kg.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/504011-230-138?v=636815766627170000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina Caserita 000 1 Kg",
+    "price": 1190.0,
+    "market": "lumina",
+    "category": "harinas",
+    "image": "images/vea/harina_caserita_000_1_kg.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/656100-230-138?v=637620021108200000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina De Trigo Tipo 0000 Mp 1kg Maxima",
+    "price": 1190.0,
+    "market": "lumina",
+    "category": "harinas",
+    "image": "images/vea/harina_de_trigo_tipo_0000_mp_1kg_maxima.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/900898-230-138?v=639191118211500000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 0000 Maxima Mp",
+    "price": 1190.0,
+    "market": "lumina",
+    "category": "harinas",
+    "image": "images/vea/harina_0000_maxima_mp.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/578506-230-138?v=637203570548770000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 000 Vit X 1 Kg Favorita",
+    "price": 1290.0,
+    "market": "lumina",
+    "category": "harinas",
+    "image": "images/vea/harina_000_vit_x_1_kg_favorita.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/923604-230-138?v=639219713469930000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina Leudante Fort Blancaflor 1 Kg",
+    "price": 1390.0,
+    "market": "lumina",
+    "category": "harinas",
+    "image": "images/vea/harina_leudante_fort_blancaflor_1_kg.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/801840-230-138?v=638373341252730000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina Leudante Mp 1k Maxima",
+    "price": 1390.0,
+    "market": "lumina",
+    "category": "harinas",
+    "image": "images/vea/harina_leudante_mp_1k_maxima.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/900900-230-138?v=639191118586100000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Harina 0000 Morixe 1 Kg",
+    "price": 1490.0,
+    "market": "lumina",
+    "category": "harinas",
+    "image": "images/vea/harina_0000_morixe_1_kg.webp",
+    "image_url": "https://veaargentina.vtexassets.com/arquivos/ids/504009-230-138?v=636815766619200000&width=230&height=138&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]

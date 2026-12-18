@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Alimento Humedo Perro Carne Pets Class X 100 Grs",
+    "price": 1399.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_humedo_perro_carne_pets_class_x_100_grs.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/191936-230-230?v=637841673450400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Perro Razas Grandes Carne Pedigree 100 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_perro_razas_grandes_carne_pedigree_100_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289920-230-230?v=638242762701270000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Perro Razas Grandes Pollo Pedigree 100 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_perro_razas_grandes_pollo_pedigree_100_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289910-230-230?v=638242762659100000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Adulto Raza Peq Carne Pouch Pedigree 100 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_adulto_raza_peq_carne_pouch_pedigree_100_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289916-230-230?v=638242762684400000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Adulto Raza Peq Pollo Pedigree Pouch 100 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_adulto_raza_peq_pollo_pedigree_pouch_100_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289917-230-230?v=638242762688000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Humedo Perro Pouch Adulto Pedigree 100 Gr",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_humedo_perro_pouch_adulto_pedigree_100_gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/289914-230-230?v=638242762677200000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Perro Pedigree Adultos Salmón 100g",
+    "price": 1519.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_perro_pedigree_adultos_salmon_100g.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/391509-230-230?v=639232692491000000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Snack Dentastix Razas Medianas Pedigree X 7un",
+    "price": 5399.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/snack_dentastix_razas_medianas_pedigree_x_7un.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/236388-230-230?v=637861308075830000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Snack Biscrok Multi Pedigree X 500gr",
+    "price": 8369.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/snack_biscrok_multi_pedigree_x_500gr.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/236392-230-230?v=637861308103800000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  },
+  {
+    "name": "Alimento Perro Raza Adultos Carne 3kg",
+    "price": 8499.0,
+    "market": "terra",
+    "category": "perros",
+    "image": "images/changomas/alimento_perro_raza_adultos_carne_3kg.webp",
+    "image_url": "https://masonlineprod.vtexassets.com/arquivos/ids/283230-230-230?v=638198805897570000&width=230&height=230&aspect=true",
+    "scraped_at": "2026-12-18"
+  }
+]
